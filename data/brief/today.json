@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T16:11:09Z",
+  "generated_at": "2026-11-28T14:48:17Z",
   "transitions": [],
   "top_moves": [
     {
@@ -527,7 +527,7 @@
   "verdict": {
     "status": "watch",
     "shape": "contained-pressure",
-    "sentence": "Pressure is real but contained: household finances are stretched thin and energy and commodity costs are squeezing budgets; meanwhile banks are solid.",
+    "sentence": "Most of the economy is on solid footing \u2014 banks are solid \u2014 but household finances are stretched thin and energy and commodity costs are squeezing budgets.",
     "short": "Holding up, but household finances are stretched thin."
   },
   "watching": [
