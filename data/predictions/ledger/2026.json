@@ -30730,7 +30730,7 @@
       "direction_hit": false,
       "status_hit": false,
       "naive_error": 31.02000000000001,
-      "revised_to": null
+      "revised_to": 188.77
     },
     "prev_period": "2026-09"
   },
@@ -37127,5 +37127,44 @@
     },
     "now_value": 1616.72,
     "now_date": "2026-11-20"
+  },
+  {
+    "id": "global/global-uncertainty/us-epu@2026-11",
+    "key": "global/global-uncertainty/us-epu",
+    "category": "global",
+    "lens": "global-uncertainty",
+    "indicator": "us-epu",
+    "series_id": "USEPU",
+    "horizon": "next-print",
+    "target_period": "2026-11",
+    "due": "2026-12-15",
+    "made_at": "2026-10-30T11:54:35Z",
+    "model": "ets-seasonal@1",
+    "point": 205.9543,
+    "lo": 134.4044,
+    "hi": 278.6768,
+    "unit": "",
+    "value_format": "thousands",
+    "prev_value": 187.92,
+    "why": "US uncertainty: down 5 straight months. This projects the recent trend with the usual seasonal pattern for the month.",
+    "implied_status": "elevated",
+    "current_status": "watch",
+    "descriptive": false,
+    "market_price": false,
+    "title": "U.S. Economic Policy Uncertainty",
+    "short": "US uncertainty",
+    "lens_title": "Uncertainty & Risk",
+    "href": "/dashboards/global/uncertainty.html",
+    "grade": {
+      "actual": 236.4,
+      "graded_at": "2026-11-29T21:13:48Z",
+      "hit": true,
+      "abs_error": 30.445700000000016,
+      "direction_hit": true,
+      "status_hit": true,
+      "naive_error": 48.48000000000002,
+      "revised_to": null
+    },
+    "prev_period": "2026-10"
   }
 ]

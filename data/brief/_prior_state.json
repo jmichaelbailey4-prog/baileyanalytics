@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-25T16:37:31Z",
+  "captured_at": "2026-11-29T21:13:53Z",
   "statuses": {
     "recession-watch": "ok",
     "cost-of-money": "watch",
@@ -33,6 +33,6 @@
     "global-dollar-currencies": "ok",
     "global-growth": "ok",
     "global-trade-supply": "elevated",
-    "global-uncertainty": "watch"
+    "global-uncertainty": "elevated"
   }
 }
