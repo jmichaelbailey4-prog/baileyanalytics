@@ -2,7 +2,7 @@
   "id": "bank-concentrations-funding",
   "title": "Concentrations & Funding",
   "accent": "#A78BFA",
-  "last_updated": "2026-11-23T18:59:39Z",
+  "last_updated": "2026-11-30T19:58:07Z",
   "status": "watch",
   "headline_read": "Some concentration and funding risks are building.",
   "recessions": [],
@@ -292,7 +292,7 @@
         },
         {
           "date": "2023-06-30",
-          "value": "39.0794"
+          "value": "39.0795"
         },
         {
           "date": "2023-09-30",
@@ -316,7 +316,7 @@
         },
         {
           "date": "2024-12-31",
-          "value": "39.3092"
+          "value": "39.3091"
         },
         {
           "date": "2025-03-31",
@@ -328,34 +328,38 @@
         },
         {
           "date": "2025-09-30",
-          "value": "39.8557"
+          "value": "39.8556"
         },
         {
           "date": "2025-12-31",
-          "value": "40.2287"
+          "value": "40.2286"
         },
         {
           "date": "2026-03-31",
-          "value": "40.4797"
+          "value": "40.4855"
         },
         {
           "date": "2026-06-30",
-          "value": "41.6410"
+          "value": "41.6468"
+        },
+        {
+          "date": "2026-09-30",
+          "value": "42.0497"
         }
       ],
       "latest": {
-        "date": "2026-06-30",
-        "value": "41.6410"
+        "date": "2026-09-30",
+        "value": "42.0497"
       },
       "context": "The share of deposits above the $250k FDIC insurance cap \u2014 the money most likely to flee in a panic, as it did at Silicon Valley Bank.",
-      "read": "41.6% of deposits sit above the FDIC insurance cap \u2014 flight-prone if confidence cracks.",
+      "read": "42.0% of deposits sit above the FDIC insurance cap \u2014 flight-prone if confidence cracks.",
       "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 84.1,
+        "p": 85.5,
         "since": 2006
       },
-      "scale_now": 41.641
+      "scale_now": 42.0497
     },
     {
       "id": "loans-deposits",
@@ -678,7 +682,7 @@
         },
         {
           "date": "2025-09-30",
-          "value": "65.8989"
+          "value": "65.8988"
         },
         {
           "date": "2025-12-31",
@@ -686,26 +690,30 @@
         },
         {
           "date": "2026-03-31",
-          "value": "65.7590"
+          "value": "65.7587"
         },
         {
           "date": "2026-06-30",
           "value": "66.3579"
+        },
+        {
+          "date": "2026-09-30",
+          "value": "67.0658"
         }
       ],
       "latest": {
-        "date": "2026-06-30",
-        "value": "66.3579"
+        "date": "2026-09-30",
+        "value": "67.0658"
       },
       "context": "How much of deposits banks have lent out \u2014 a gauge of how stretched the system's funding is.",
-      "read": "Banks have lent out 66% of deposits \u2014 comfortable funding headroom.",
+      "read": "Banks have lent out 67% of deposits \u2014 comfortable funding headroom.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 29.3,
+        "p": 30.1,
         "since": 2006
       },
-      "scale_now": 66.3579
+      "scale_now": 67.0658
     },
     {
       "id": "cre-concentration",
@@ -984,7 +992,7 @@
         },
         {
           "date": "2022-12-31",
-          "value": "107.7476"
+          "value": "107.7475"
         },
         {
           "date": "2023-03-31",
@@ -996,15 +1004,15 @@
         },
         {
           "date": "2023-09-30",
-          "value": "107.4692"
+          "value": "107.4705"
         },
         {
           "date": "2023-12-31",
-          "value": "105.8547"
+          "value": "105.8562"
         },
         {
           "date": "2024-03-31",
-          "value": "105.6580"
+          "value": "105.6595"
         },
         {
           "date": "2024-06-30",
@@ -1020,42 +1028,46 @@
         },
         {
           "date": "2025-03-31",
-          "value": "100.6047"
+          "value": "100.6048"
         },
         {
           "date": "2025-06-30",
-          "value": "99.0529"
+          "value": "99.0530"
         },
         {
           "date": "2025-09-30",
-          "value": "98.1638"
+          "value": "98.1640"
         },
         {
           "date": "2025-12-31",
-          "value": "98.7871"
+          "value": "98.7878"
         },
         {
           "date": "2026-03-31",
-          "value": "98.8082"
+          "value": "98.8113"
         },
         {
           "date": "2026-06-30",
-          "value": "99.3950"
+          "value": "99.3981"
+        },
+        {
+          "date": "2026-09-30",
+          "value": "102.7986"
         }
       ],
       "latest": {
-        "date": "2026-06-30",
-        "value": "99.3950"
+        "date": "2026-09-30",
+        "value": "102.7986"
       },
       "context": "Commercial real-estate loans measured against capital. Above ~300% is the level bank supervisors flag as a concentration risk.",
-      "read": "Commercial real estate is 99% of capital \u2014 a manageable share.",
+      "read": "Commercial real estate is 103% of capital \u2014 a manageable share.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 84.1,
+        "p": 89.2,
         "since": 2006
       },
-      "scale_now": 99.395
+      "scale_now": 102.7986
     }
   ],
   "tiers": {
@@ -1076,11 +1088,11 @@
         "tier": "Community (<$10B)",
         "values": [
           {
-            "value": "30.98%",
+            "value": "31.32%",
             "status": "ok"
           },
           {
-            "value": "82.97%",
+            "value": "83.43%",
             "status": "ok"
           }
         ]
@@ -1089,11 +1101,11 @@
         "tier": "Regional ($10B\u2013$250B)",
         "values": [
           {
-            "value": "36.86%",
+            "value": "36.23%",
             "status": "ok"
           },
           {
-            "value": "79.27%",
+            "value": "78.07%",
             "status": "ok"
           }
         ]
@@ -1102,11 +1114,11 @@
         "tier": "Large (>$250B)",
         "values": [
           {
-            "value": "46.00%",
+            "value": "47.00%",
             "status": "watch"
           },
           {
-            "value": "57.41%",
+            "value": "58.62%",
             "status": "ok"
           }
         ]
@@ -1123,70 +1135,70 @@
           "name": "HINGHAM INST FOR SVG",
           "location": "HINGHAM, MA",
           "asset": "$4.6B",
-          "value": "149.33%",
-          "status": "watch"
-        },
-        {
-          "name": "COMENITY BANK",
-          "location": "WILMINGTON, DE",
-          "asset": "$7.4B",
-          "value": "139.51%",
+          "value": "149.63%",
           "status": "watch"
         },
         {
           "name": "MASPETH FS&LA",
           "location": "MASPETH, NY",
           "asset": "$2.2B",
-          "value": "138.78%",
+          "value": "138.23%",
           "status": "watch"
         },
         {
-          "name": "BLUE FOUNDRY BANK",
-          "location": "RUTHERFORD, NJ",
-          "asset": "$1.9B",
-          "value": "134.55%",
-          "status": "watch"
-        },
-        {
-          "name": "MIDFIRST BANK",
-          "location": "OKLAHOMA CITY, OK",
-          "asset": "$42.8B",
-          "value": "131.50%",
-          "status": "watch"
-        },
-        {
-          "name": "MALAGA BANK FSB",
-          "location": "PALOS VERDES PEN, CA",
-          "asset": "$1.4B",
-          "value": "131.44%",
+          "name": "BANKERS BANK",
+          "location": "MADISON, WI",
+          "asset": "$1.5B",
+          "value": "131.52%",
           "status": "watch"
         },
         {
           "name": "FEDERAL SAVINGS BANK",
           "location": "CHICAGO, IL",
-          "asset": "$1.1B",
-          "value": "129.86%",
+          "asset": "$1.3B",
+          "value": "131.33%",
           "status": "watch"
         },
         {
-          "name": "NORTHPOINTE BANK",
-          "location": "GRAND RAPIDS, MI",
-          "asset": "$7.5B",
-          "value": "129.10%",
+          "name": "STATE BANK OF INDIA",
+          "location": "CHICAGO, IL",
+          "asset": "$4.6B",
+          "value": "131.12%",
           "status": "watch"
         },
         {
-          "name": "INSTITUTION SVG NEWBURYPORT&",
-          "location": "NEWBURYPORT, MA",
-          "asset": "$5.6B",
-          "value": "126.06%",
+          "name": "COMENITY BANK",
+          "location": "WILMINGTON, DE",
+          "asset": "$7.6B",
+          "value": "130.26%",
+          "status": "watch"
+        },
+        {
+          "name": "MIDFIRST BANK",
+          "location": "OKLAHOMA CITY, OK",
+          "asset": "$43.8B",
+          "value": "128.56%",
           "status": "watch"
         },
         {
           "name": "PONCE BANK NATIONAL ASSN",
           "location": "BRONX, NY",
-          "asset": "$3.5B",
-          "value": "126.05%",
+          "asset": "$3.7B",
+          "value": "128.39%",
+          "status": "watch"
+        },
+        {
+          "name": "MALAGA BANK FSB",
+          "location": "PALOS VERDES PEN, CA",
+          "asset": "$1.5B",
+          "value": "128.27%",
+          "status": "watch"
+        },
+        {
+          "name": "NORTHPOINTE BANK",
+          "location": "GRAND RAPIDS, MI",
+          "asset": "$7.7B",
+          "value": "127.32%",
           "status": "watch"
         }
       ]

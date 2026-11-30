@@ -2,7 +2,7 @@
   "id": "bank-asset-quality",
   "title": "Asset Quality",
   "accent": "#FBBF24",
-  "last_updated": "2026-11-23T18:59:39Z",
+  "last_updated": "2026-11-30T19:58:07Z",
   "status": "ok",
   "headline_read": "Bank loan quality is strong \u2014 few loans are going bad.",
   "recessions": [],
@@ -328,7 +328,7 @@
         },
         {
           "date": "2025-09-30",
-          "value": "0.9477"
+          "value": "0.9478"
         },
         {
           "date": "2025-12-31",
@@ -336,26 +336,30 @@
         },
         {
           "date": "2026-03-31",
-          "value": "0.9769"
+          "value": "0.9771"
         },
         {
           "date": "2026-06-30",
           "value": "0.9274"
+        },
+        {
+          "date": "2026-09-30",
+          "value": "0.9306"
         }
       ],
       "latest": {
-        "date": "2026-06-30",
-        "value": "0.9274"
+        "date": "2026-09-30",
+        "value": "0.9306"
       },
       "context": "The share of all bank loans that are 90+ days late or no longer accruing interest \u2014 the broadest gauge of credit going bad.",
       "read": "Just 0.93% of loans are 90+ days past due \u2014 low by historical standards.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 25.6,
+        "p": 26.5,
         "since": 2006
       },
-      "scale_now": 0.9274
+      "scale_now": 0.9306
     },
     {
       "id": "charge-offs",
@@ -686,26 +690,30 @@
         },
         {
           "date": "2026-03-31",
-          "value": "0.5673"
+          "value": "0.5679"
         },
         {
           "date": "2026-06-30",
-          "value": "0.5606"
+          "value": "0.5610"
+        },
+        {
+          "date": "2026-09-30",
+          "value": "0.5509"
         }
       ],
       "latest": {
-        "date": "2026-06-30",
-        "value": "0.5606"
+        "date": "2026-09-30",
+        "value": "0.5509"
       },
       "context": "Loans banks have given up on and written off as losses, as a share of total loans \u2014 money that's gone, not just late.",
-      "read": "Banks are writing off 0.56% of loans as losses \u2014 a benign level.",
+      "read": "Banks are writing off 0.55% of loans as losses \u2014 a benign level.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 57.3,
+        "p": 56.6,
         "since": 2006
       },
-      "scale_now": 0.5606
+      "scale_now": 0.5509
     }
   ],
   "tiers": {
@@ -726,11 +734,11 @@
         "tier": "Community (<$10B)",
         "values": [
           {
-            "value": "0.88%",
+            "value": "1.00%",
             "status": "ok"
           },
           {
-            "value": "0.24%",
+            "value": "0.26%",
             "status": "ok"
           }
         ]
@@ -739,11 +747,11 @@
         "tier": "Regional ($10B\u2013$250B)",
         "values": [
           {
-            "value": "1.10%",
+            "value": "1.06%",
             "status": "watch"
           },
           {
-            "value": "0.56%",
+            "value": "0.54%",
             "status": "ok"
           }
         ]
@@ -752,11 +760,11 @@
         "tier": "Large (>$250B)",
         "values": [
           {
-            "value": "0.85%",
+            "value": "0.83%",
             "status": "ok"
           },
           {
-            "value": "0.67%",
+            "value": "0.65%",
             "status": "watch"
           }
         ]
@@ -772,71 +780,71 @@
         {
           "name": "MIDFIRST BANK",
           "location": "OKLAHOMA CITY, OK",
-          "asset": "$42.8B",
-          "value": "19.86%",
+          "asset": "$43.8B",
+          "value": "19.63%",
           "status": "alert"
         },
         {
           "name": "BARRINGTON B&T CO NA",
           "location": "BARRINGTON, IL",
-          "asset": "$5.2B",
-          "value": "10.39%",
+          "asset": "$5.1B",
+          "value": "11.67%",
+          "status": "alert"
+        },
+        {
+          "name": "NEWTEK BANK NATIONAL ASSN",
+          "location": "MIAMI, FL",
+          "asset": "$2.8B",
+          "value": "9.61%",
+          "status": "alert"
+        },
+        {
+          "name": "TBK BANK SSB",
+          "location": "DALLAS, TX",
+          "asset": "$7.7B",
+          "value": "8.44%",
+          "status": "alert"
+        },
+        {
+          "name": "MUTUALONE BANK",
+          "location": "FRAMINGHAM, MA",
+          "asset": "$1.1B",
+          "value": "7.51%",
+          "status": "alert"
+        },
+        {
+          "name": "INDUSTRIAL&COMMERCIAL BK CHI",
+          "location": "NEW YORK, NY",
+          "asset": "$2.8B",
+          "value": "7.22%",
+          "status": "alert"
+        },
+        {
+          "name": "FLAGSTAR BANK NATIONAL ASSN",
+          "location": "HICKSVILLE, NY",
+          "asset": "$87.4B",
+          "value": "7.13%",
           "status": "alert"
         },
         {
           "name": "EMIGRANT BANK",
           "location": "MIAMI, FL",
           "asset": "$5.7B",
-          "value": "8.71%",
+          "value": "6.97%",
           "status": "alert"
         },
         {
-          "name": "INDUSTRIAL&COMMERCIAL BK CHI",
-          "location": "NEW YORK, NY",
-          "asset": "$2.9B",
-          "value": "7.47%",
+          "name": "STEARNS BANK NATIONAL ASSN",
+          "location": "SAINT CLOUD, MN",
+          "asset": "$3.3B",
+          "value": "5.89%",
           "status": "alert"
         },
         {
-          "name": "MUTUALONE BANK",
-          "location": "FRAMINGHAM, MA",
-          "asset": "$1.2B",
-          "value": "7.40%",
-          "status": "alert"
-        },
-        {
-          "name": "FLAGSTAR BANK NATIONAL ASSN",
-          "location": "HICKSVILLE, NY",
-          "asset": "$87.7B",
-          "value": "6.89%",
-          "status": "alert"
-        },
-        {
-          "name": "NEWTEK BANK NATIONAL ASSN",
-          "location": "MIAMI, FL",
-          "asset": "$2.5B",
-          "value": "6.71%",
-          "status": "alert"
-        },
-        {
-          "name": "NORTHWEST BANK",
-          "location": "BOISE, ID",
-          "asset": "$1.5B",
-          "value": "5.19%",
-          "status": "alert"
-        },
-        {
-          "name": "LINCOLN SAVINGS BANK",
-          "location": "REINBECK, IA",
-          "asset": "$1.7B",
-          "value": "4.93%",
-          "status": "alert"
-        },
-        {
-          "name": "CFG BANK",
-          "location": "LUTHERVILLE, MD",
-          "asset": "$6.1B",
-          "value": "4.80%",
+          "name": "CORNERSTONE CAPITAL BANK SSB",
+          "location": "HOUSTON, TX",
+          "asset": "$3.4B",
+          "value": "5.56%",
           "status": "alert"
         }
       ]

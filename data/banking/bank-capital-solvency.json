@@ -2,7 +2,7 @@
   "id": "bank-capital-solvency",
   "title": "Capital & Solvency",
   "accent": "#38BDF8",
-  "last_updated": "2026-11-23T18:59:39Z",
+  "last_updated": "2026-11-30T19:58:07Z",
   "status": "ok",
   "headline_read": "Banks are well-capitalized.",
   "recessions": [],
@@ -336,26 +336,30 @@
         },
         {
           "date": "2026-03-31",
-          "value": "15.1603"
+          "value": "15.1594"
         },
         {
           "date": "2026-06-30",
-          "value": "14.9368"
+          "value": "14.9358"
+        },
+        {
+          "date": "2026-09-30",
+          "value": "14.5867"
         }
       ],
       "latest": {
-        "date": "2026-06-30",
-        "value": "14.9368"
+        "date": "2026-09-30",
+        "value": "14.5867"
       },
       "context": "Capital measured against risk-weighted assets \u2014 the regulators' headline solvency gauge. Banks are 'well-capitalized' above 10%.",
-      "read": "The total risk-based capital ratio is 14.9% \u2014 comfortably 'well-capitalized'.",
+      "read": "The total risk-based capital ratio is 14.6% \u2014 comfortably 'well-capitalized'.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 30.5,
+        "p": 18.1,
         "since": 2006
       },
-      "scale_now": 14.9368
+      "scale_now": 14.5867
     },
     {
       "id": "equity-assets",
@@ -650,7 +654,7 @@
         },
         {
           "date": "2023-12-31",
-          "value": "9.6343"
+          "value": "9.6344"
         },
         {
           "date": "2024-03-31",
@@ -686,26 +690,30 @@
         },
         {
           "date": "2026-03-31",
-          "value": "9.9745"
+          "value": "9.9744"
         },
         {
           "date": "2026-06-30",
           "value": "9.8614"
+        },
+        {
+          "date": "2026-09-30",
+          "value": "9.5705"
         }
       ],
       "latest": {
-        "date": "2026-06-30",
-        "value": "9.8614"
+        "date": "2026-09-30",
+        "value": "9.5705"
       },
       "context": "Shareholder equity as a share of total assets \u2014 a simpler, unweighted view of the cushion between losses and insolvency.",
-      "read": "Equity is 9.9% of assets \u2014 a healthy capital cushion.",
+      "read": "Equity is 9.6% of assets \u2014 a healthy capital cushion.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 14.6,
+        "p": 10.8,
         "since": 2006
       },
-      "scale_now": 9.8614
+      "scale_now": 9.5705
     }
   ],
   "tiers": {
@@ -726,11 +734,11 @@
         "tier": "Community (<$10B)",
         "values": [
           {
-            "value": "13.53%",
+            "value": "13.33%",
             "status": "ok"
           },
           {
-            "value": "11.34%",
+            "value": "11.14%",
             "status": "ok"
           }
         ]
@@ -739,11 +747,11 @@
         "tier": "Regional ($10B\u2013$250B)",
         "values": [
           {
-            "value": "15.20%",
+            "value": "15.53%",
             "status": "ok"
           },
           {
-            "value": "10.56%",
+            "value": "10.20%",
             "status": "ok"
           }
         ]
@@ -752,12 +760,12 @@
         "tier": "Large (>$250B)",
         "values": [
           {
-            "value": "15.14%",
+            "value": "14.49%",
             "status": "ok"
           },
           {
-            "value": "9.28%",
-            "status": "ok"
+            "value": "8.98%",
+            "status": "watch"
           }
         ]
       }
@@ -773,70 +781,70 @@
           "name": "BRANNEN BANK",
           "location": "INVERNESS, FL",
           "asset": "$1.0B",
-          "value": "3.59%",
+          "value": "3.27%",
           "status": "elevated"
         },
         {
           "name": "CITIZENS BANK&TRUST",
           "location": "FROSTPROOF, FL",
           "asset": "$1.5B",
-          "value": "4.11%",
+          "value": "3.27%",
+          "status": "elevated"
+        },
+        {
+          "name": "FIRST AMERICAN TRUST FSB",
+          "location": "SANTA ANA, CA",
+          "asset": "$8.6B",
+          "value": "3.49%",
           "status": "elevated"
         },
         {
           "name": "BANK OF LABOR",
           "location": "OVERLAND PARK, KS",
           "asset": "$1.1B",
-          "value": "4.61%",
+          "value": "3.68%",
+          "status": "elevated"
+        },
+        {
+          "name": "AMERIPRISE BANK FSB",
+          "location": "MINNEAPOLIS, MN",
+          "asset": "$24.7B",
+          "value": "3.80%",
+          "status": "elevated"
+        },
+        {
+          "name": "CB&S BANK INC",
+          "location": "RUSSELLVILLE, AL",
+          "asset": "$3.1B",
+          "value": "4.57%",
           "status": "elevated"
         },
         {
           "name": "PRINCIPAL BANK",
           "location": "DES MOINES, IA",
-          "asset": "$9.8B",
-          "value": "5.02%",
+          "asset": "$9.7B",
+          "value": "4.59%",
+          "status": "elevated"
+        },
+        {
+          "name": "AMERICAN NB OF TEXAS",
+          "location": "TERRELL, TX",
+          "asset": "$5.5B",
+          "value": "5.40%",
           "status": "elevated"
         },
         {
           "name": "USAA FEDERAL SAVINGS BANK",
           "location": "PHOENIX, AZ",
-          "asset": "$106.2B",
-          "value": "5.48%",
-          "status": "elevated"
-        },
-        {
-          "name": "FIRST AMERICAN TRUST FSB",
-          "location": "SANTA ANA, CA",
-          "asset": "$9.2B",
-          "value": "5.56%",
-          "status": "elevated"
-        },
-        {
-          "name": "BESSEMER TRUST CO",
-          "location": "WOODBRIDGE, NJ",
-          "asset": "$2.4B",
-          "value": "5.57%",
+          "asset": "$103.9B",
+          "value": "5.51%",
           "status": "elevated"
         },
         {
           "name": "CITIZENS BK PHILADELPHIA MS",
           "location": "PHILADELPHIA, MS",
           "asset": "$1.6B",
-          "value": "5.58%",
-          "status": "elevated"
-        },
-        {
-          "name": "GREEN DOT BK DBA BONNEVILLE",
-          "location": "PROVO, UT",
-          "asset": "$5.4B",
-          "value": "5.82%",
-          "status": "elevated"
-        },
-        {
-          "name": "AMERIPRISE BANK FSB",
-          "location": "MINNEAPOLIS, MN",
-          "asset": "$25.5B",
-          "value": "5.84%",
+          "value": "5.52%",
           "status": "elevated"
         }
       ]

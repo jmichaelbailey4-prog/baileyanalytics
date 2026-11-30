@@ -2,7 +2,7 @@
   "id": "bank-profitability",
   "title": "Bank Profitability",
   "accent": "#34D399",
-  "last_updated": "2026-11-23T18:59:39Z",
+  "last_updated": "2026-11-30T19:58:07Z",
   "status": "ok",
   "headline_read": "Banks are solidly profitable.",
   "recessions": [],
@@ -340,22 +340,26 @@
         },
         {
           "date": "2026-06-30",
-          "value": "3.2723"
+          "value": "3.2722"
+        },
+        {
+          "date": "2026-09-30",
+          "value": "3.3014"
         }
       ],
       "latest": {
-        "date": "2026-06-30",
-        "value": "3.2723"
+        "date": "2026-09-30",
+        "value": "3.3014"
       },
       "context": "The spread banks earn between what they make on loans and pay on deposits, relative to assets \u2014 the core engine of bank earnings.",
-      "read": "Net interest margin is 3.27% \u2014 a healthy spread on lending.",
+      "read": "Net interest margin is 3.30% \u2014 a healthy spread on lending.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 50.0,
+        "p": 61.4,
         "since": 2006
       },
-      "scale_now": 3.2723
+      "scale_now": 3.3014
     },
     {
       "id": "roa",
@@ -686,26 +690,30 @@
         },
         {
           "date": "2026-03-31",
-          "value": "1.2549"
+          "value": "1.2545"
         },
         {
           "date": "2026-06-30",
-          "value": "1.3162"
+          "value": "1.3160"
+        },
+        {
+          "date": "2026-09-30",
+          "value": "1.3037"
         }
       ],
       "latest": {
-        "date": "2026-06-30",
-        "value": "1.3162"
+        "date": "2026-09-30",
+        "value": "1.3037"
       },
       "context": "Industry profit measured against total assets \u2014 the standard yardstick for how efficiently banks turn assets into earnings.",
-      "read": "Banks earned 1.32% on their assets \u2014 solid profitability.",
+      "read": "Banks earned 1.30% on their assets \u2014 solid profitability.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 86.6,
+        "p": 83.1,
         "since": 2006
       },
-      "scale_now": 1.3162
+      "scale_now": 1.3037
     }
   ],
   "tiers": {
@@ -722,7 +730,7 @@
         "tier": "Community (<$10B)",
         "values": [
           {
-            "value": "1.43%",
+            "value": "1.45%",
             "status": "ok"
           }
         ]
@@ -731,7 +739,7 @@
         "tier": "Regional ($10B\u2013$250B)",
         "values": [
           {
-            "value": "1.33%",
+            "value": "1.31%",
             "status": "ok"
           }
         ]
@@ -740,7 +748,7 @@
         "tier": "Large (>$250B)",
         "values": [
           {
-            "value": "1.29%",
+            "value": "1.27%",
             "status": "ok"
           }
         ]
@@ -756,71 +764,71 @@
         {
           "name": "YELLOWSTONE BANK",
           "location": "LAUREL, MT",
-          "asset": "$1.3B",
-          "value": "2.99%",
+          "asset": "$1.4B",
+          "value": "2.97%",
           "status": "ok"
         },
         {
           "name": "BCORP BANK NATIONAL ASSN",
           "location": "SIOUX FALLS, SD",
-          "asset": "$9.2B",
-          "value": "2.94%",
+          "asset": "$9.4B",
+          "value": "2.97%",
+          "status": "ok"
+        },
+        {
+          "name": "BANK OF STOCKTON",
+          "location": "STOCKTON, CA",
+          "asset": "$4.9B",
+          "value": "2.95%",
           "status": "ok"
         },
         {
           "name": "FIRST AMERICAN BANK",
           "location": "ARTESIA, NM",
           "asset": "$1.9B",
-          "value": "2.89%",
+          "value": "2.86%",
           "status": "ok"
         },
         {
           "name": "INTERNATIONAL BK OF COM",
           "location": "LAREDO, TX",
-          "asset": "$10.2B",
-          "value": "2.82%",
-          "status": "ok"
-        },
-        {
-          "name": "PATHWARD NATIONAL ASSN",
-          "location": "SIOUX FALLS, SD",
-          "asset": "$7.3B",
-          "value": "2.81%",
-          "status": "ok"
-        },
-        {
-          "name": "FIRST NB OF AMERICA",
-          "location": "EAST LANSING, MI",
-          "asset": "$6.8B",
-          "value": "2.79%",
-          "status": "ok"
-        },
-        {
-          "name": "SALLIE MAE BANK",
-          "location": "SALT LAKE CITY, UT",
-          "asset": "$28.5B",
-          "value": "2.77%",
+          "asset": "$9.8B",
+          "value": "2.85%",
           "status": "ok"
         },
         {
           "name": "CEDAR RAPIDS BANK&TRUST CO",
           "location": "CEDAR RAPIDS, IA",
-          "asset": "$2.9B",
-          "value": "2.72%",
+          "asset": "$3.0B",
+          "value": "2.78%",
+          "status": "ok"
+        },
+        {
+          "name": "DR BANK",
+          "location": "DARIEN, CT",
+          "asset": "$1.1B",
+          "value": "2.74%",
+          "status": "ok"
+        },
+        {
+          "name": "FIRST NB OF AMERICA",
+          "location": "EAST LANSING, MI",
+          "asset": "$7.0B",
+          "value": "2.71%",
+          "status": "ok"
+        },
+        {
+          "name": "PIONEER BANK",
+          "location": "ROSWELL, NM",
+          "asset": "$1.0B",
+          "value": "2.70%",
           "status": "ok"
         },
         {
           "name": "HNB NATIONAL BANK",
           "location": "HANNIBAL, MO",
           "asset": "$1.3B",
-          "value": "2.66%",
-          "status": "ok"
-        },
-        {
-          "name": "FIRST SAVINGS BANK",
-          "location": "BERESFORD, SD",
-          "asset": "$1.6B",
-          "value": "2.61%",
+          "value": "2.69%",
           "status": "ok"
         }
       ]
