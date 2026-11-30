@@ -2,9 +2,9 @@
   "id": "global-uncertainty",
   "title": "Uncertainty & Risk",
   "accent": "#A78BFA",
-  "last_updated": "2026-11-29T21:13:08Z",
-  "status": "elevated",
-  "headline_read": "Policy uncertainty is high \u2014 what governments do next is a major source of risk.",
+  "last_updated": "2026-11-30T17:52:05Z",
+  "status": "watch",
+  "headline_read": "Policy uncertainty is above its historical norm.",
   "recessions": [
     {
       "start": "1948-12-01",
@@ -6150,26 +6150,22 @@
         },
         {
           "date": "2026-10",
-          "value": "188.77"
-        },
-        {
-          "date": "2026-11",
-          "value": "236.40"
+          "value": "187.92"
         }
       ],
       "latest": {
-        "date": "2026-11",
-        "value": "236.40"
+        "date": "2026-10",
+        "value": "187.92"
       },
       "context": "The Baker/Bloom/Davis index of U.S. economic policy uncertainty, built by counting newspaper coverage of policy-driven economic uncertainty. The long-run norm is about 100; it spikes around elections, debt-ceiling standoffs, trade wars, and crises.",
-      "read": "U.S. policy uncertainty is at 236 \u2014 far above its long-run norm of about 100.",
-      "signal_status": "elevated",
+      "read": "U.S. policy uncertainty is at 188 \u2014 above its long-run norm of about 100.",
+      "signal_status": "watch",
       "value_format": "thousands",
       "percentile": {
-        "p": 97.5,
+        "p": 95.0,
         "since": 1900
       },
-      "scale_now": 236.4
+      "scale_now": 187.92
     },
     {
       "id": "gepu",

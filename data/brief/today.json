@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-29T21:13:53Z",
+  "generated_at": "2026-11-30T17:54:51Z",
   "transitions": [
     {
       "lens_id": "global-uncertainty",
       "lens_title": "Uncertainty & Risk",
       "category": "global",
       "href": "/dashboards/global/uncertainty.html",
-      "from_status": "watch",
-      "to_status": "elevated",
-      "direction": "worsening",
-      "headline": "Policy uncertainty is high \u2014 what governments do next is a major source of risk."
+      "from_status": "elevated",
+      "to_status": "watch",
+      "direction": "improving",
+      "headline": "Policy uncertainty is above its historical norm."
     }
   ],
   "top_moves": [
@@ -21,7 +21,6 @@
       "headline": "How capital is rotating across the crypto market.",
       "accent": "#818CF8",
       "sparkline": [
-        59.578936101289614,
         59.4784334384993,
         59.423370306541955,
         59.58451211734067,
@@ -60,13 +59,14 @@
         57.88064984613403,
         57.72174421471304,
         57.723108916895846,
-        58.65830059611358
+        58.65830059611358,
+        57.58379171876099
       ],
       "stat_label": "BTC dominance",
-      "stat_value": "58.66%",
-      "delta": "0.94%",
-      "dir": "up",
-      "why": "BTC dominance: its sharpest jump in this view."
+      "stat_value": "57.58%",
+      "delta": "1.07%",
+      "dir": "down",
+      "why": "BTC dominance: its lowest in this view \u2014 its sharpest drop in this view."
     },
     {
       "lens_id": "housing-supply-construction",
@@ -496,21 +496,21 @@
       "lens_title": "Uncertainty & Risk",
       "category": "global",
       "href": "/dashboards/global/uncertainty.html",
-      "status": "elevated",
-      "headline": "Policy uncertainty is high \u2014 what governments do next is a major source of risk."
+      "status": "watch",
+      "headline": "Policy uncertainty is above its historical norm."
     }
   ],
   "status_counts": {
     "ok": 15,
-    "watch": 10,
-    "elevated": 4,
+    "watch": 11,
+    "elevated": 3,
     "alert": 2,
     "neutral": 2
   },
   "verdict": {
     "status": "watch",
     "shape": "contained-pressure",
-    "sentence": "Most of the economy is on solid footing \u2014 banks are solid \u2014 but household finances are stretched thin and energy and commodity costs are squeezing budgets.",
+    "sentence": "Pressure is real but contained: household finances are stretched thin and energy and commodity costs are squeezing budgets; meanwhile banks are solid.",
     "short": "Holding up, but household finances are stretched thin."
   },
   "watching": [
@@ -599,14 +599,6 @@
       "headline": "Global trade is under real strain \u2014 supply chains or import costs are stressed."
     },
     {
-      "lens_id": "global-uncertainty",
-      "lens_title": "Uncertainty & Risk",
-      "category": "global",
-      "href": "/dashboards/global/uncertainty.html",
-      "status": "elevated",
-      "headline": "Policy uncertainty is high \u2014 what governments do next is a major source of risk."
-    },
-    {
       "lens_id": "cost-of-money",
       "lens_title": "The Cost of Money",
       "category": "economic",
@@ -685,6 +677,14 @@
       "href": "/dashboards/housing/supply-construction.html",
       "status": "watch",
       "headline": "Housing supply is shifting \u2014 construction and inventory bear watching."
+    },
+    {
+      "lens_id": "global-uncertainty",
+      "lens_title": "Uncertainty & Risk",
+      "category": "global",
+      "href": "/dashboards/global/uncertainty.html",
+      "status": "watch",
+      "headline": "Policy uncertainty is above its historical norm."
     }
   ],
   "categories": [
