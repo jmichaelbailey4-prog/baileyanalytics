@@ -5,6 +5,17 @@
 <atom:link href="https://baileyanalytics.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily plain-English status changes and movers across the Bailey Analytics economic dashboards.</description>
 <item>
+<title>Today's Brief — 2 alert · 4 elevated · 10 on watch</title>
+<link>https://baileyanalytics.com/dashboards/brief.html</link>
+<guid isPermaLink="false">brief-2026-12-01</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Uncertainty &amp; Risk: watch → elevated — Policy uncertainty is high — what governments do next is a major source of risk.
+Supply &amp; Construction: Months' supply 8.00 months (▼1.30 months)
+Recession Watch: Yield curve 0.19% (▼0.06%)
+Household Income &amp; Savings: Saving rate 4.10% (▲0.50%)
+Capital &amp; Solvency: Risk-based capital 14.59% (▼0.35%)</description>
+</item>
+<item>
 <title>Today's Brief — 2 alert · 3 elevated · 11 on watch</title>
 <link>https://baileyanalytics.com/dashboards/brief.html</link>
 <guid isPermaLink="false">brief-2026-11-30</guid>
@@ -320,16 +331,5 @@ Natural Gas: Henry Hub $2.76 (▲$0.24)
 Business Credit: Baa spread 1.48% (▼0.16%)
 Concentrations &amp; Funding: Uninsured dep. 41.64% (▲1.16%)
 The Cost of Money: Fed funds 3.75% (▲0.12%)</description>
-</item>
-<item>
-<title>Today's Brief — 2 alert · 4 elevated · 9 on watch</title>
-<link>https://baileyanalytics.com/dashboards/brief.html</link>
-<guid isPermaLink="false">brief-2026-10-31</guid>
-<pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-<description>Natural Gas: Henry Hub $2.76 (▲$0.24)
-Business Credit: Baa spread 1.48% (▼0.16%)
-Concentrations &amp; Funding: Uninsured dep. 41.64% (▲1.16%)
-The Cost of Money: Fed funds 3.75% (▲0.12%)
-The Cost of Living: CPI 3.72% (▲0.36%)</description>
 </item>
 </channel></rss>

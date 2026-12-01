@@ -2,7 +2,7 @@
   "id": "global-dollar-currencies",
   "title": "The Dollar & Currencies",
   "accent": "#38BDF8",
-  "last_updated": "2026-11-24T00:40:28Z",
+  "last_updated": "2026-12-01T03:43:47Z",
   "status": "ok",
   "headline_read": "Currency markets are calm \u2014 the dollar is near where it was a year ago.",
   "recessions": [
@@ -65,8 +65,8 @@
       "series_id": "DTWEXBGS",
       "observations": [
         {
-          "date": "2016-12-05",
-          "value": "4.26978"
+          "date": "2016-12-12",
+          "value": "3.69306"
         },
         {
           "date": "2017-01-02",
@@ -303,10 +303,6 @@
         {
           "date": "2021-11-01",
           "value": "-1.74593"
-        },
-        {
-          "date": "2021-11-22",
-          "value": "1.66437"
         },
         {
           "date": "2021-11-29",
@@ -933,24 +929,8 @@
           "value": "5.28152"
         },
         {
-          "date": "2024-11-20",
-          "value": "5.13738"
-        },
-        {
-          "date": "2024-11-21",
-          "value": "."
-        },
-        {
-          "date": "2024-11-22",
-          "value": "6.03999"
-        },
-        {
           "date": "2024-11-25",
           "value": "5.67665"
-        },
-        {
-          "date": "2024-11-26",
-          "value": "6.55546"
         },
         {
           "date": "2024-11-27",
@@ -3023,21 +3003,41 @@
         {
           "date": "2026-11-20",
           "value": "1.42165"
+        },
+        {
+          "date": "2026-11-23",
+          "value": "1.74159"
+        },
+        {
+          "date": "2026-11-24",
+          "value": "1.94543"
+        },
+        {
+          "date": "2026-11-25",
+          "value": "2.35864"
+        },
+        {
+          "date": "2026-11-26",
+          "value": "."
+        },
+        {
+          "date": "2026-11-27",
+          "value": "2.42489"
         }
       ],
       "latest": {
-        "date": "2026-11-20",
-        "value": "1.42165"
+        "date": "2026-11-27",
+        "value": "2.42489"
       },
       "context": "How fast the trade-weighted dollar is rising or falling versus a year ago. Big moves in either direction are destabilizing: a surging dollar squeezes the world's dollar borrowers and crushes emerging markets; a sliding one imports inflation.",
-      "read": "The dollar is up 1.4% against major currencies over the past year \u2014 a normal drift.",
+      "read": "The dollar is up 2.4% against major currencies over the past year \u2014 a normal drift.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 55.5,
+        "p": 62.0,
         "since": 2016
       },
-      "scale_now": 1.4217
+      "scale_now": 2.4249
     },
     {
       "id": "euro",
@@ -3048,8 +3048,8 @@
       "series_id": "DEXUSEU",
       "observations": [
         {
-          "date": "2016-12-05",
-          "value": "1.0723"
+          "date": "2016-12-06",
+          "value": "1.0717"
         },
         {
           "date": "2017-01-02",
@@ -3288,8 +3288,8 @@
           "value": "1.1591"
         },
         {
-          "date": "2021-11-22",
-          "value": "1.126"
+          "date": "2021-11-23",
+          "value": "1.1265"
         },
         {
           "date": "2021-11-29",
@@ -3914,18 +3914,6 @@
         {
           "date": "2024-11-18",
           "value": "1.0586"
-        },
-        {
-          "date": "2024-11-20",
-          "value": "1.0521"
-        },
-        {
-          "date": "2024-11-21",
-          "value": "1.0475"
-        },
-        {
-          "date": "2024-11-22",
-          "value": "1.0399"
         },
         {
           "date": "2024-11-25",
@@ -6006,14 +5994,18 @@
         {
           "date": "2026-11-20",
           "value": "1.0981"
+        },
+        {
+          "date": "2026-11-23",
+          "value": "1.0894"
         }
       ],
       "latest": {
-        "date": "2026-11-20",
-        "value": "1.0981"
+        "date": "2026-11-23",
+        "value": "1.0894"
       },
       "context": "How many dollars one euro buys. The world's second currency \u2014 a rising number means a stronger euro (and a weaker dollar) \u2014 and the cleanest mirror on dollar strength.",
-      "read": "The euro has weakened 4.8% against the dollar over the past year.",
+      "read": "The euro has weakened 5.3% against the dollar over the past year.",
       "signal_status": "info",
       "value_format": "decimal",
       "no_severity_reason": "A market price has no inherent good-or-bad level \u2014 higher or lower isn't itself better or worse."
@@ -6027,8 +6019,8 @@
       "series_id": "DEXJPUS",
       "observations": [
         {
-          "date": "2016-12-05",
-          "value": "114.1000"
+          "date": "2016-12-06",
+          "value": "113.9800"
         },
         {
           "date": "2017-01-02",
@@ -6267,8 +6259,8 @@
           "value": "114.19"
         },
         {
-          "date": "2021-11-22",
-          "value": "114.69"
+          "date": "2021-11-23",
+          "value": "114.98"
         },
         {
           "date": "2021-11-29",
@@ -6893,18 +6885,6 @@
         {
           "date": "2024-11-18",
           "value": "154.78"
-        },
-        {
-          "date": "2024-11-20",
-          "value": "155.38"
-        },
-        {
-          "date": "2024-11-21",
-          "value": "154.66"
-        },
-        {
-          "date": "2024-11-22",
-          "value": "154.73"
         },
         {
           "date": "2024-11-25",
@@ -8985,14 +8965,18 @@
         {
           "date": "2026-11-20",
           "value": "158.76"
+        },
+        {
+          "date": "2026-11-23",
+          "value": "159.28"
         }
       ],
       "latest": {
-        "date": "2026-11-20",
-        "value": "158.76"
+        "date": "2026-11-23",
+        "value": "159.28"
       },
       "context": "How many yen one dollar buys \u2014 a rising number means a WEAKER yen. Japan's currency anchors Asia's funding markets; a violent yen move tends to ripple through global markets.",
-      "read": "The yen is little changed against the dollar over the past year.",
+      "read": "The yen has weakened 1.7% against the dollar over the past year.",
       "signal_status": "info",
       "value_format": "decimal",
       "no_severity_reason": "A market price has no inherent good-or-bad level \u2014 higher or lower isn't itself better or worse."
@@ -9006,8 +8990,8 @@
       "series_id": "DEXCHUS",
       "observations": [
         {
-          "date": "2016-12-05",
-          "value": "6.8775"
+          "date": "2016-12-06",
+          "value": "6.8790"
         },
         {
           "date": "2017-01-02",
@@ -9246,8 +9230,8 @@
           "value": "6.3972"
         },
         {
-          "date": "2021-11-22",
-          "value": "6.3842"
+          "date": "2021-11-23",
+          "value": "6.391"
         },
         {
           "date": "2021-11-29",
@@ -9872,18 +9856,6 @@
         {
           "date": "2024-11-18",
           "value": "7.2364"
-        },
-        {
-          "date": "2024-11-20",
-          "value": "7.2459"
-        },
-        {
-          "date": "2024-11-21",
-          "value": "7.2368"
-        },
-        {
-          "date": "2024-11-22",
-          "value": "7.2455"
         },
         {
           "date": "2024-11-25",
@@ -11964,14 +11936,18 @@
         {
           "date": "2026-11-20",
           "value": "6.677"
+        },
+        {
+          "date": "2026-11-23",
+          "value": "6.6643"
         }
       ],
       "latest": {
-        "date": "2026-11-20",
-        "value": "6.677"
+        "date": "2026-11-23",
+        "value": "6.6643"
       },
       "context": "How many yuan one dollar buys \u2014 a rising number means a WEAKER yuan. Beijing manages this rate; a deliberate slide makes Chinese exports cheaper and tends to escalate trade tensions.",
-      "read": "The yuan has strengthened 6.1% against the dollar over the past year.",
+      "read": "The yuan has strengthened 6.2% against the dollar over the past year.",
       "signal_status": "info",
       "value_format": "decimal",
       "no_severity_reason": "A market price has no inherent good-or-bad level \u2014 higher or lower isn't itself better or worse."

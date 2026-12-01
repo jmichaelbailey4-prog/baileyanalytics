@@ -1,62 +1,18 @@
 {
-  "generated_at": "2026-11-30T19:58:07Z",
-  "transitions": [],
-  "top_moves": [
+  "generated_at": "2026-12-01T03:47:37Z",
+  "transitions": [
     {
-      "lens_id": "crypto-structure",
-      "lens_title": "Crypto Market Structure",
-      "category": "markets",
-      "href": "/dashboards/markets/crypto-structure.html",
-      "headline": "How capital is rotating across the crypto market.",
-      "accent": "#818CF8",
-      "sparkline": [
-        59.4784334384993,
-        59.423370306541955,
-        59.58451211734067,
-        60.078745191079044,
-        59.45156796069945,
-        59.41464730693722,
-        59.47833555428429,
-        59.48788041660327,
-        59.19490291848072,
-        59.238953529587015,
-        59.981338508491824,
-        59.19090796941588,
-        59.29690453676692,
-        59.54558593154458,
-        59.1781120150993,
-        59.18895692218384,
-        59.307938201319175,
-        60.01701127440765,
-        59.66002965852522,
-        59.72409832666532,
-        59.86204502639665,
-        59.48082970809458,
-        58.941235923938606,
-        58.91111489219932,
-        59.33660438549077,
-        58.70454866006833,
-        58.46327942954175,
-        57.989737113562136,
-        57.89246763554904,
-        57.837640585057194,
-        57.9667167407755,
-        58.7501761260077,
-        57.98100555836751,
-        57.83572638002672,
-        57.82490478769532,
-        57.88064984613403,
-        57.72174421471304,
-        57.723108916895846,
-        58.65830059611358,
-        57.58379171876099
-      ],
-      "stat_label": "BTC dominance",
-      "stat_value": "57.58%",
-      "delta": "1.07%",
-      "dir": "down",
-      "why": "BTC dominance: its lowest in this view \u2014 its sharpest drop in this view."
-    },
+      "lens_id": "global-uncertainty",
+      "lens_title": "Uncertainty & Risk",
+      "category": "global",
+      "href": "/dashboards/global/uncertainty.html",
+      "from_status": "watch",
+      "to_status": "elevated",
+      "direction": "worsening",
+      "headline": "Policy uncertainty is high \u2014 what governments do next is a major source of risk."
+    }
+  ],
+  "top_moves": [
     {
       "lens_id": "housing-supply-construction",
       "lens_title": "Supply & Construction",
@@ -111,6 +67,61 @@
       "delta": "1.30 months",
       "dir": "down",
       "why": ""
+    },
+    {
+      "lens_id": "recession-watch",
+      "lens_title": "Recession Watch",
+      "category": "economic",
+      "href": "/dashboards/recession-watch.html",
+      "headline": "The economy looks steady \u2014 no major recession signals right now.",
+      "accent": "#F87171",
+      "sparkline": [
+        0.46,
+        0.45,
+        0.47,
+        0.48,
+        0.51,
+        0.47,
+        0.44,
+        0.42,
+        0.37,
+        0.33,
+        0.35,
+        0.38,
+        0.33,
+        0.32,
+        0.31,
+        0.31,
+        0.32,
+        0.29,
+        0.38,
+        0.37,
+        0.38,
+        0.32,
+        0.34,
+        0.32,
+        0.38,
+        0.35,
+        0.32,
+        0.25,
+        0.24,
+        0.27,
+        0.29,
+        0.3,
+        0.27,
+        0.28,
+        0.29,
+        0.29,
+        0.28,
+        0.24,
+        0.25,
+        0.19
+      ],
+      "stat_label": "Yield curve",
+      "stat_value": "0.19%",
+      "delta": "0.06%",
+      "dir": "down",
+      "why": "Yield curve: its lowest in this view."
     },
     {
       "lens_id": "consumer-income-savings",
@@ -221,34 +232,6 @@
       "delta": "0.35%",
       "dir": "down",
       "why": "Risk-based capital: down 6 readings in a row."
-    },
-    {
-      "lens_id": "housing-affordability",
-      "lens_title": "Affordability & Financing",
-      "category": "housing",
-      "href": "/dashboards/housing/affordability.html",
-      "headline": "Housing affordability is badly stretched.",
-      "accent": "#FBBF24",
-      "sparkline": [
-        107.3,
-        109.1,
-        111.4,
-        116.6,
-        116.5,
-        112.5,
-        108.6,
-        104.6,
-        101.4,
-        102.7,
-        103.7,
-        105.2,
-        100.7
-      ],
-      "stat_label": "Affordability",
-      "stat_value": "100.70",
-      "delta": "4.50",
-      "dir": "down",
-      "why": "Affordability: its lowest in this view."
     }
   ],
   "lenses": [
@@ -513,21 +496,21 @@
       "lens_title": "Uncertainty & Risk",
       "category": "global",
       "href": "/dashboards/global/uncertainty.html",
-      "status": "watch",
-      "headline": "Policy uncertainty is above its historical norm."
+      "status": "elevated",
+      "headline": "Policy uncertainty is high \u2014 what governments do next is a major source of risk."
     }
   ],
   "status_counts": {
     "ok": 15,
-    "watch": 11,
-    "elevated": 3,
+    "watch": 10,
+    "elevated": 4,
     "alert": 2,
     "neutral": 2
   },
   "verdict": {
     "status": "watch",
     "shape": "contained-pressure",
-    "sentence": "Pressure is real but contained: household finances are stretched thin and energy and commodity costs are squeezing budgets; meanwhile banks are solid.",
+    "sentence": "Most of the economy is on solid footing \u2014 banks are solid \u2014 but household finances are stretched thin and energy and commodity costs are squeezing budgets.",
     "short": "Holding up, but household finances are stretched thin."
   },
   "watching": [
@@ -616,6 +599,14 @@
       "headline": "Global trade is under real strain \u2014 supply chains or import costs are stressed."
     },
     {
+      "lens_id": "global-uncertainty",
+      "lens_title": "Uncertainty & Risk",
+      "category": "global",
+      "href": "/dashboards/global/uncertainty.html",
+      "status": "elevated",
+      "headline": "Policy uncertainty is high \u2014 what governments do next is a major source of risk."
+    },
+    {
       "lens_id": "cost-of-money",
       "lens_title": "The Cost of Money",
       "category": "economic",
@@ -694,14 +685,6 @@
       "href": "/dashboards/housing/supply-construction.html",
       "status": "watch",
       "headline": "Housing supply is shifting \u2014 construction and inventory bear watching."
-    },
-    {
-      "lens_id": "global-uncertainty",
-      "lens_title": "Uncertainty & Risk",
-      "category": "global",
-      "href": "/dashboards/global/uncertainty.html",
-      "status": "watch",
-      "headline": "Policy uncertainty is above its historical norm."
     }
   ],
   "categories": [
