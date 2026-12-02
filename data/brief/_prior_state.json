@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-02T00:47:14Z",
+  "captured_at": "2026-12-02T11:46:28Z",
   "statuses": {
     "recession-watch": "ok",
     "cost-of-money": "watch",
@@ -19,6 +19,7 @@
     "business-investment": "ok",
     "business-credit": "watch",
     "market-risk-sentiment": "watch",
+    "market-scoreboard": "neutral",
     "market-liquidity": "ok",
     "crypto-structure": "neutral",
     "energy-oil-fuels": "alert",

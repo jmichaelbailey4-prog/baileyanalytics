@@ -9436,7 +9436,7 @@
       "direction_hit": true,
       "status_hit": true,
       "naive_error": 90818.0,
-      "revised_to": 3423607.0
+      "revised_to": 3424309.0
     },
     "prev_period": "2026-04"
   },
@@ -16891,7 +16891,7 @@
       "direction_hit": true,
       "status_hit": true,
       "naive_error": 48977.0,
-      "revised_to": 3382520.0
+      "revised_to": 3382882.0
     },
     "prev_period": "2026-05"
   },
@@ -23794,7 +23794,7 @@
       "direction_hit": true,
       "status_hit": true,
       "naive_error": 155394.0,
-      "revised_to": 3537746.0
+      "revised_to": 3537912.0
     },
     "prev_period": "2026-06"
   },

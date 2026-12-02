@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-02T00:47:14Z",
-  "transitions": [
-    {
-      "lens_id": "energy-commodities",
-      "lens_title": "Commodities & Materials",
-      "category": "energy",
-      "href": "/dashboards/energy/commodities.html",
-      "from_status": "watch",
-      "to_status": "elevated",
-      "direction": "worsening",
-      "headline": "Commodity and food costs are well above last year."
-    }
-  ],
+  "generated_at": "2026-12-02T11:46:28Z",
+  "transitions": [],
   "top_moves": [
     {
       "lens_id": "housing-supply-construction",
@@ -232,6 +221,34 @@
       "delta": "0.35%",
       "dir": "down",
       "why": "Risk-based capital: down 6 readings in a row."
+    },
+    {
+      "lens_id": "housing-affordability",
+      "lens_title": "Affordability & Financing",
+      "category": "housing",
+      "href": "/dashboards/housing/affordability.html",
+      "headline": "Housing affordability is badly stretched.",
+      "accent": "#FBBF24",
+      "sparkline": [
+        107.3,
+        109.1,
+        111.4,
+        116.6,
+        116.5,
+        112.5,
+        108.6,
+        104.6,
+        101.4,
+        102.7,
+        103.7,
+        105.2,
+        100.7
+      ],
+      "stat_label": "Affordability",
+      "stat_value": "100.70",
+      "delta": "4.50",
+      "dir": "down",
+      "why": "Affordability: its lowest in this view."
     }
   ],
   "lenses": [
@@ -380,6 +397,14 @@
       "headline": "A few cracks are showing \u2014 sentiment is no longer all calm."
     },
     {
+      "lens_id": "market-scoreboard",
+      "lens_title": "Asset-Class Scoreboard",
+      "category": "markets",
+      "href": "/dashboards/markets/scoreboard.html",
+      "status": "neutral",
+      "headline": "How the major asset classes are moving right now."
+    },
+    {
       "lens_id": "market-liquidity",
       "lens_title": "Liquidity & the Fed",
       "category": "markets",
@@ -497,7 +522,7 @@
     "watch": 9,
     "elevated": 5,
     "alert": 2,
-    "neutral": 1
+    "neutral": 2
   },
   "verdict": {
     "status": "watch",
