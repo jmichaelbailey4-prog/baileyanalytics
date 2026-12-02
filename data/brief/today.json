@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T03:47:37Z",
+  "generated_at": "2026-12-02T00:47:14Z",
   "transitions": [
     {
-      "lens_id": "global-uncertainty",
-      "lens_title": "Uncertainty & Risk",
-      "category": "global",
-      "href": "/dashboards/global/uncertainty.html",
+      "lens_id": "energy-commodities",
+      "lens_title": "Commodities & Materials",
+      "category": "energy",
+      "href": "/dashboards/energy/commodities.html",
       "from_status": "watch",
       "to_status": "elevated",
       "direction": "worsening",
-      "headline": "Policy uncertainty is high \u2014 what governments do next is a major source of risk."
+      "headline": "Commodity and food costs are well above last year."
     }
   ],
   "top_moves": [
@@ -380,14 +380,6 @@
       "headline": "A few cracks are showing \u2014 sentiment is no longer all calm."
     },
     {
-      "lens_id": "market-scoreboard",
-      "lens_title": "Asset-Class Scoreboard",
-      "category": "markets",
-      "href": "/dashboards/markets/scoreboard.html",
-      "status": "neutral",
-      "headline": "How the major asset classes are moving right now."
-    },
-    {
       "lens_id": "market-liquidity",
       "lens_title": "Liquidity & the Fed",
       "category": "markets",
@@ -432,8 +424,8 @@
       "lens_title": "Commodities & Materials",
       "category": "energy",
       "href": "/dashboards/energy/commodities.html",
-      "status": "watch",
-      "headline": "Commodity costs are climbing."
+      "status": "elevated",
+      "headline": "Commodity and food costs are well above last year."
     },
     {
       "lens_id": "housing-home-prices",
@@ -502,16 +494,16 @@
   ],
   "status_counts": {
     "ok": 15,
-    "watch": 10,
-    "elevated": 4,
+    "watch": 9,
+    "elevated": 5,
     "alert": 2,
-    "neutral": 2
+    "neutral": 1
   },
   "verdict": {
     "status": "watch",
     "shape": "contained-pressure",
-    "sentence": "Most of the economy is on solid footing \u2014 banks are solid \u2014 but household finances are stretched thin and energy and commodity costs are squeezing budgets.",
-    "short": "Holding up, but household finances are stretched thin."
+    "sentence": "The economy is holding up, but not without strain: energy and commodity costs are squeezing budgets and household finances are stretched thin, while banks are solid.",
+    "short": "Holding up, but energy and commodity costs are squeezing budgets."
   },
   "watching": [
     {
@@ -581,6 +573,14 @@
       "href": "/dashboards/fiscal-health.html",
       "status": "elevated",
       "headline": "The U.S. is borrowing heavily \u2014 debt and interest costs are climbing."
+    },
+    {
+      "lens_id": "energy-commodities",
+      "lens_title": "Commodities & Materials",
+      "category": "energy",
+      "href": "/dashboards/energy/commodities.html",
+      "status": "elevated",
+      "headline": "Commodity and food costs are well above last year."
     },
     {
       "lens_id": "housing-affordability",
@@ -671,14 +671,6 @@
       "headline": "A few cracks are showing \u2014 sentiment is no longer all calm."
     },
     {
-      "lens_id": "energy-commodities",
-      "lens_title": "Commodities & Materials",
-      "category": "energy",
-      "href": "/dashboards/energy/commodities.html",
-      "status": "watch",
-      "headline": "Commodity costs are climbing."
-    },
-    {
       "lens_id": "housing-supply-construction",
       "lens_title": "Supply & Construction",
       "category": "housing",
@@ -746,7 +738,7 @@
     }
   ],
   "synthesis": {
-    "cooccurrence": "Three of today's pressure points are about the cost of living \u2014 fuel, overall inflation, and food and commodities.",
+    "cooccurrence": "Three of today's pressure points are about the cost of living \u2014 fuel, food and commodities, and overall inflation.",
     "relationships": [
       "Real income is pay measured after inflation \u2014 so when the cost of living climbs faster than wages, real incomes fall by definition."
     ]

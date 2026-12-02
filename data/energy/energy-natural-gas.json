@@ -2,7 +2,7 @@
   "id": "energy-natural-gas",
   "title": "Natural Gas",
   "accent": "#60A5FA",
-  "last_updated": "2026-12-01T03:43:26Z",
+  "last_updated": "2026-12-02T00:45:55Z",
   "status": "ok",
   "headline_read": "Natural gas costs are stable or easing.",
   "recessions": [
@@ -2406,7 +2406,7 @@
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 73.6,
+        "p": 82.6,
         "since": 2023
       },
       "scale_now": -20.4819

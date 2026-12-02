@@ -361,16 +361,16 @@
       "prev_period": "2026-10-01"
     },
     {
-      "id": "business/business-credit/delinquency@2026-07-01",
+      "id": "business/business-credit/delinquency@2026-10-01",
       "key": "business/business-credit/delinquency",
       "category": "business",
       "lens": "business-credit",
       "indicator": "delinquency",
       "series_id": "DRBLACBS",
       "horizon": "next-print",
-      "target_period": "2026-07-01",
-      "due": "2026-10-28",
-      "made_at": "2026-08-26T06:39:48Z",
+      "target_period": "2026-10-01",
+      "due": "2027-01-28",
+      "made_at": "2026-12-02T00:47:14Z",
       "model": "naive@1",
       "point": 1.27,
       "lo": 1.181,
@@ -378,7 +378,7 @@
       "unit": "%",
       "value_format": "decimal",
       "prev_value": 1.27,
-      "why": "Delinquency: down 2 straight quarters. We expect roughly the last value \u2014 this series rarely rewards cleverness.",
+      "why": "Delinquency: down 3 straight quarters. We expect roughly the last value \u2014 this series rarely rewards cleverness.",
       "implied_status": "ok",
       "current_status": "ok",
       "descriptive": false,
@@ -388,7 +388,7 @@
       "lens_title": "Business Credit",
       "href": "/dashboards/business/credit.html",
       "grade": null,
-      "prev_period": "2026-04-01"
+      "prev_period": "2026-07-01"
     },
     {
       "id": "business/business-credit/ci-loan-growth@2026-11-01",

@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-01T03:47:37Z",
+  "captured_at": "2026-12-02T00:47:14Z",
   "statuses": {
     "recession-watch": "ok",
     "cost-of-money": "watch",
@@ -19,13 +19,12 @@
     "business-investment": "ok",
     "business-credit": "watch",
     "market-risk-sentiment": "watch",
-    "market-scoreboard": "neutral",
     "market-liquidity": "ok",
     "crypto-structure": "neutral",
     "energy-oil-fuels": "alert",
     "energy-natural-gas": "ok",
     "energy-electricity": "ok",
-    "energy-commodities": "watch",
+    "energy-commodities": "elevated",
     "housing-home-prices": "ok",
     "housing-affordability": "elevated",
     "housing-supply-construction": "watch",

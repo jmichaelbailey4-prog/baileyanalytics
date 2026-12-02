@@ -2,7 +2,7 @@
   "id": "job-market",
   "title": "The Job Market",
   "accent": "#38BDF8",
-  "last_updated": "2026-11-06T19:53:38Z",
+  "last_updated": "2026-12-02T00:45:02Z",
   "status": "ok",
   "headline_read": "The job market is healthy \u2014 hiring and pay are holding up.",
   "recessions": [
@@ -3915,10 +3915,6 @@
           "value": "3.6"
         },
         {
-          "date": "2011-09-01",
-          "value": "3.8"
-        },
-        {
           "date": "2011-10-01",
           "value": "3.6"
         },
@@ -4637,21 +4633,25 @@
         {
           "date": "2026-09-01",
           "value": "7.5"
+        },
+        {
+          "date": "2026-10-01",
+          "value": "7.7"
         }
       ],
       "latest": {
-        "date": "2026-09-01",
-        "value": "7.5"
+        "date": "2026-10-01",
+        "value": "7.7"
       },
       "context": "The number of unfilled positions employers are trying to hire for \u2014 a direct read on how strong labor demand is.",
-      "read": "7.5 million open jobs, holding roughly steady.",
+      "read": "7.7 million open jobs, rising as employers compete for workers.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 84.5,
+        "p": 87.1,
         "since": 2000
       },
-      "scale_now": 7.5
+      "scale_now": 7.7
     },
     {
       "id": "wage-growth",
@@ -5665,10 +5665,6 @@
           "value": "1.5"
         },
         {
-          "date": "2011-09-01",
-          "value": "1.5"
-        },
-        {
           "date": "2011-10-01",
           "value": "1.5"
         },
@@ -6386,11 +6382,15 @@
         },
         {
           "date": "2026-09-01",
+          "value": "2.2"
+        },
+        {
+          "date": "2026-10-01",
           "value": "2.1"
         }
       ],
       "latest": {
-        "date": "2026-09-01",
+        "date": "2026-10-01",
         "value": "2.1"
       },
       "context": "The share of workers who voluntarily quit each month (since 2000). People quit when they're confident they can find something better \u2014 so a falling quits rate is the insiders' read on a cooling market.",
@@ -6398,7 +6398,7 @@
       "signal_status": "info",
       "value_format": "decimal",
       "percentile": {
-        "p": 52.3,
+        "p": 52.1,
         "since": 2000
       },
       "no_severity_reason": "The quits rate tends to track workers' confidence in finding another job \u2014 shown for context; the verdict is carried by unemployment, payrolls, and openings."

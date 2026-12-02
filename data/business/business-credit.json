@@ -2,7 +2,7 @@
   "id": "business-credit",
   "title": "Business Credit",
   "accent": "#F87171",
-  "last_updated": "2026-11-21T13:56:14Z",
+  "last_updated": "2026-12-02T00:46:14Z",
   "status": "watch",
   "headline_read": "Business credit bears watching \u2014 conditions are tightening at the margin.",
   "recessions": [
@@ -2940,7 +2940,7 @@
         },
         {
           "date": "2023-04-01",
-          "value": "1.0"
+          "value": "1.01"
         },
         {
           "date": "2023-07-01",
@@ -2968,7 +2968,7 @@
         },
         {
           "date": "2025-01-01",
-          "value": "1.28"
+          "value": "1.29"
         },
         {
           "date": "2025-04-01",
@@ -2988,11 +2988,15 @@
         },
         {
           "date": "2026-04-01",
+          "value": "1.28"
+        },
+        {
+          "date": "2026-07-01",
           "value": "1.27"
         }
       ],
       "latest": {
-        "date": "2026-04-01",
+        "date": "2026-07-01",
         "value": "1.27"
       },
       "context": "The share of commercial & industrial loans at banks that are past due (quarterly) \u2014 where business credit stress stops being a forecast and shows up as missed payments. The 2009 peak was about 4.4%.",
@@ -3000,7 +3004,7 @@
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 28.5,
+        "p": 28.3,
         "since": 1987
       },
       "scale_now": 1.27

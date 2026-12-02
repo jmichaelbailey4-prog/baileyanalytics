@@ -2,7 +2,7 @@
   "id": "housing-affordability",
   "title": "Affordability & Financing",
   "accent": "#FBBF24",
-  "last_updated": "2026-11-25T22:17:54Z",
+  "last_updated": "2026-12-02T00:46:02Z",
   "status": "elevated",
   "headline_read": "Housing affordability is badly stretched.",
   "recessions": [
@@ -988,7 +988,7 @@
         },
         {
           "date": "1994-10-01",
-          "value": "2.06"
+          "value": "2.05"
         },
         {
           "date": "1995-01-01",
@@ -1088,7 +1088,7 @@
         },
         {
           "date": "2001-01-01",
-          "value": "2.34"
+          "value": "2.35"
         },
         {
           "date": "2001-04-01",
@@ -1256,7 +1256,7 @@
         },
         {
           "date": "2011-07-01",
-          "value": "10.50"
+          "value": "10.49"
         },
         {
           "date": "2011-10-01",
@@ -1300,15 +1300,15 @@
         },
         {
           "date": "2014-04-01",
-          "value": "7.43"
+          "value": "7.42"
         },
         {
           "date": "2014-07-01",
-          "value": "7.05"
+          "value": "7.04"
         },
         {
           "date": "2014-10-01",
-          "value": "6.52"
+          "value": "6.53"
         },
         {
           "date": "2015-01-01",
@@ -1368,7 +1368,7 @@
         },
         {
           "date": "2018-07-01",
-          "value": "2.98"
+          "value": "2.99"
         },
         {
           "date": "2018-10-01",
@@ -1408,7 +1408,7 @@
         },
         {
           "date": "2021-01-01",
-          "value": "2.68"
+          "value": "2.67"
         },
         {
           "date": "2021-04-01",
@@ -1428,11 +1428,11 @@
         },
         {
           "date": "2022-04-01",
-          "value": "1.96"
+          "value": "1.95"
         },
         {
           "date": "2022-07-01",
-          "value": "1.84"
+          "value": "1.85"
         },
         {
           "date": "2022-10-01",
@@ -1448,7 +1448,7 @@
         },
         {
           "date": "2023-07-01",
-          "value": "1.72"
+          "value": "1.73"
         },
         {
           "date": "2023-10-01",
@@ -1456,11 +1456,11 @@
         },
         {
           "date": "2024-01-01",
-          "value": "1.71"
+          "value": "1.7"
         },
         {
           "date": "2024-04-01",
-          "value": "1.73"
+          "value": "1.72"
         },
         {
           "date": "2024-07-01",
@@ -1468,7 +1468,7 @@
         },
         {
           "date": "2024-10-01",
-          "value": "1.77"
+          "value": "1.78"
         },
         {
           "date": "2025-01-01",
@@ -1480,11 +1480,11 @@
         },
         {
           "date": "2025-07-01",
-          "value": "1.78"
+          "value": "1.79"
         },
         {
           "date": "2025-10-01",
-          "value": "1.79"
+          "value": "1.8"
         },
         {
           "date": "2026-01-01",
@@ -1492,22 +1492,26 @@
         },
         {
           "date": "2026-04-01",
-          "value": "1.86"
+          "value": "1.85"
+        },
+        {
+          "date": "2026-07-01",
+          "value": "1.81"
         }
       ],
       "latest": {
-        "date": "2026-04-01",
-        "value": "1.86"
+        "date": "2026-07-01",
+        "value": "1.81"
       },
       "context": "The share of single-family mortgages at commercial banks that are past due (quarterly) \u2014 where affordability stress turns into credit stress.",
-      "read": "Just 1.9% of mortgages are delinquent \u2014 homeowners are keeping up.",
+      "read": "Just 1.8% of mortgages are delinquent \u2014 homeowners are keeping up.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 19.7,
+        "p": 18.2,
         "since": 1991
       },
-      "scale_now": 1.86
+      "scale_now": 1.81
     },
     {
       "id": "mortgage-rate",

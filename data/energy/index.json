@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27T21:52:09Z",
+  "last_updated": "2026-12-02T00:45:55Z",
   "status": "elevated",
   "lenses": [
     {
@@ -11,19 +11,18 @@
       "key_stats": [
         {
           "k": "Gasoline",
-          "v": "$3.64",
-          "d": "$0.16",
+          "v": "$3.50",
+          "d": "$0.14",
           "dir": "down"
         },
         {
           "k": "Diesel",
-          "v": "$5.70",
-          "d": "$0.24",
+          "v": "$5.47",
+          "d": "$0.22",
           "dir": "down"
         }
       ],
       "sparkline": [
-        2.937,
         3.015,
         3.502,
         3.72,
@@ -62,7 +61,8 @@
         4.153,
         3.995,
         3.805,
-        3.642
+        3.642,
+        3.505
       ]
     },
     {
@@ -195,14 +195,14 @@
       "id": "energy-commodities",
       "title": "Commodities & Materials",
       "accent": "#A3E635",
-      "status": "watch",
-      "headline_read": "Commodity costs are climbing.",
+      "status": "elevated",
+      "headline_read": "Commodity and food costs are well above last year.",
       "key_stats": [
         {
           "k": "Global food",
-          "v": "8.30%",
-          "d": "1.30%",
-          "dir": "down"
+          "v": "13.10%",
+          "d": "1.90%",
+          "dir": "up"
         },
         {
           "k": "Groceries",
@@ -212,7 +212,6 @@
         }
       ],
       "sparkline": [
-        -12.9,
         -5.3,
         -6.4,
         -3.2,
@@ -249,9 +248,10 @@
         7.8,
         7.9,
         4.4,
-        6.3,
+        5.5,
         9.6,
-        8.3
+        11.2,
+        13.1
       ]
     }
   ]

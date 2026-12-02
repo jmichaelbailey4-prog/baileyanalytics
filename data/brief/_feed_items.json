@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "Today's Brief \u2014 2 alert \u00b7 5 elevated \u00b7 9 on watch",
+    "description": "Commodities & Materials: watch \u2192 elevated \u2014 Commodity and food costs are well above last year.\nSupply & Construction: Months' supply 8.00 months (\u25bc1.30 months)\nRecession Watch: Yield curve 0.19% (\u25bc0.06%)\nHousehold Income & Savings: Saving rate 4.10% (\u25b20.50%)\nCapital & Solvency: Risk-based capital 14.59% (\u25bc0.35%)"
+  },
+  {
     "date": "2026-12-01",
     "title": "Today's Brief \u2014 2 alert \u00b7 4 elevated \u00b7 10 on watch",
     "description": "Uncertainty & Risk: watch \u2192 elevated \u2014 Policy uncertainty is high \u2014 what governments do next is a major source of risk.\nSupply & Construction: Months' supply 8.00 months (\u25bc1.30 months)\nRecession Watch: Yield curve 0.19% (\u25bc0.06%)\nHousehold Income & Savings: Saving rate 4.10% (\u25b20.50%)\nCapital & Solvency: Risk-based capital 14.59% (\u25bc0.35%)"
@@ -143,10 +148,5 @@
     "date": "2026-11-02",
     "title": "Today's Brief \u2014 2 alert \u00b7 4 elevated \u00b7 9 on watch",
     "description": "Asset-Class Scoreboard: S&P 500 7,580 (\u25bc140)\nCrypto Market Structure: BTC dominance 59.19% (\u25bc0.79%)\nNatural Gas: Henry Hub $2.76 (\u25b2$0.24)\nRisk Sentiment: VIX 19.42 (\u25b22.22)\nConcentrations & Funding: Uninsured dep. 41.64% (\u25b21.16%)"
-  },
-  {
-    "date": "2026-11-01",
-    "title": "Today's Brief \u2014 2 alert \u00b7 4 elevated \u00b7 9 on watch",
-    "description": "Crypto Market Structure: BTC dominance 59.98% (\u25b20.74%)\nNatural Gas: Henry Hub $2.76 (\u25b2$0.24)\nBusiness Credit: Baa spread 1.48% (\u25bc0.16%)\nConcentrations & Funding: Uninsured dep. 41.64% (\u25b21.16%)\nThe Cost of Money: Fed funds 3.75% (\u25b20.12%)"
   }
 ]
