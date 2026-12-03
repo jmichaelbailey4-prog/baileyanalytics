@@ -2,7 +2,7 @@
   "id": "energy-oil-fuels",
   "title": "Oil & Fuels",
   "accent": "#FB923C",
-  "last_updated": "2026-12-02T11:42:57Z",
+  "last_updated": "2026-12-03T05:56:25Z",
   "status": "alert",
   "headline_read": "Fuel costs are spiking \u2014 acute pressure at the pump.",
   "recessions": [
@@ -1358,7 +1358,7 @@
       "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 62.9,
+        "p": 77.1,
         "since": 2016
       },
       "scale_now": 14.5051
@@ -1372,8 +1372,8 @@
       "series_id": "EMD_EPD2D_PTE_NUS_DPG",
       "observations": [
         {
-          "date": "2016-12-12",
-          "value": "2.493"
+          "date": "2016-12-19",
+          "value": "2.527"
         },
         {
           "date": "2017-01-02",
@@ -1610,10 +1610,6 @@
         {
           "date": "2021-11-01",
           "value": "3.727"
-        },
-        {
-          "date": "2021-11-29",
-          "value": "3.72"
         },
         {
           "date": "2021-12-06",
@@ -2654,21 +2650,25 @@
         {
           "date": "2026-11-23",
           "value": "5.695"
+        },
+        {
+          "date": "2026-11-30",
+          "value": "5.474"
         }
       ],
       "latest": {
-        "date": "2026-11-23",
-        "value": "5.695"
+        "date": "2026-11-30",
+        "value": "5.474"
       },
       "context": "The U.S. average on-highway diesel price \u2014 the fuel that moves freight, so it feeds into the price of nearly everything.",
-      "read": "Diesel costs have surged 47% over the past year \u2014 acute pressure on households.",
+      "read": "Diesel costs have surged 43% over the past year \u2014 acute pressure on households.",
       "signal_status": "alert",
       "value_format": "decimal",
       "percentile": {
-        "p": 96.9,
+        "p": 93.8,
         "since": 2016
       },
-      "scale_now": 47.2337
+      "scale_now": 42.887
     },
     {
       "id": "crude-production",
@@ -3972,7 +3972,7 @@
       "signal_status": "info",
       "value_format": "thousands",
       "percentile": {
-        "p": 99.7,
+        "p": 99.8,
         "since": 2016
       },
       "no_severity_reason": "A physical supply-and-demand reading, not a household cost \u2014 this lens's verdict comes from the price indicators."
@@ -5279,7 +5279,7 @@
       "signal_status": "info",
       "value_format": "thousands",
       "percentile": {
-        "p": 19.9,
+        "p": 16.2,
         "since": 2016
       },
       "no_severity_reason": "A physical supply-and-demand reading, not a household cost \u2014 this lens's verdict comes from the price indicators."

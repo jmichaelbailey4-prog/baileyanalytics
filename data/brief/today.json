@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-02T11:46:28Z",
-  "transitions": [],
+  "generated_at": "2026-12-03T05:57:13Z",
+  "transitions": [
+    {
+      "lens_id": "market-risk-sentiment",
+      "lens_title": "Risk Sentiment",
+      "category": "markets",
+      "href": "/dashboards/markets/risk-sentiment.html",
+      "from_status": "watch",
+      "to_status": "ok",
+      "direction": "improving",
+      "headline": "Markets are calm \u2014 volatility and credit stress are low."
+    }
+  ],
   "top_moves": [
     {
       "lens_id": "housing-supply-construction",
@@ -56,61 +67,6 @@
       "delta": "1.30 months",
       "dir": "down",
       "why": ""
-    },
-    {
-      "lens_id": "recession-watch",
-      "lens_title": "Recession Watch",
-      "category": "economic",
-      "href": "/dashboards/recession-watch.html",
-      "headline": "The economy looks steady \u2014 no major recession signals right now.",
-      "accent": "#F87171",
-      "sparkline": [
-        0.46,
-        0.45,
-        0.47,
-        0.48,
-        0.51,
-        0.47,
-        0.44,
-        0.42,
-        0.37,
-        0.33,
-        0.35,
-        0.38,
-        0.33,
-        0.32,
-        0.31,
-        0.31,
-        0.32,
-        0.29,
-        0.38,
-        0.37,
-        0.38,
-        0.32,
-        0.34,
-        0.32,
-        0.38,
-        0.35,
-        0.32,
-        0.25,
-        0.24,
-        0.27,
-        0.29,
-        0.3,
-        0.27,
-        0.28,
-        0.29,
-        0.29,
-        0.28,
-        0.24,
-        0.25,
-        0.19
-      ],
-      "stat_label": "Yield curve",
-      "stat_value": "0.19%",
-      "delta": "0.06%",
-      "dir": "down",
-      "why": "Yield curve: its lowest in this view."
     },
     {
       "lens_id": "consumer-income-savings",
@@ -393,8 +349,8 @@
       "lens_title": "Risk Sentiment",
       "category": "markets",
       "href": "/dashboards/markets/risk-sentiment.html",
-      "status": "watch",
-      "headline": "A few cracks are showing \u2014 sentiment is no longer all calm."
+      "status": "ok",
+      "headline": "Markets are calm \u2014 volatility and credit stress are low."
     },
     {
       "lens_id": "market-scoreboard",
@@ -518,8 +474,8 @@
     }
   ],
   "status_counts": {
-    "ok": 15,
-    "watch": 9,
+    "ok": 16,
+    "watch": 8,
     "elevated": 5,
     "alert": 2,
     "neutral": 2
@@ -527,7 +483,7 @@
   "verdict": {
     "status": "watch",
     "shape": "contained-pressure",
-    "sentence": "The economy is holding up, but not without strain: energy and commodity costs are squeezing budgets and household finances are stretched thin, while banks are solid.",
+    "sentence": "The economy is holding up, but not without strain: energy and commodity costs are squeezing budgets and household finances are stretched thin, while banks are solid and markets are calm.",
     "short": "Holding up, but energy and commodity costs are squeezing budgets."
   },
   "watching": [
@@ -688,14 +644,6 @@
       "headline": "Business credit bears watching \u2014 conditions are tightening at the margin."
     },
     {
-      "lens_id": "market-risk-sentiment",
-      "lens_title": "Risk Sentiment",
-      "category": "markets",
-      "href": "/dashboards/markets/risk-sentiment.html",
-      "status": "watch",
-      "headline": "A few cracks are showing \u2014 sentiment is no longer all calm."
-    },
-    {
       "lens_id": "housing-supply-construction",
       "lens_title": "Supply & Construction",
       "category": "housing",
@@ -736,9 +684,9 @@
     {
       "category": "markets",
       "title": "Markets & Financial Conditions",
-      "status": "watch",
+      "status": "ok",
       "href": "/dashboards/markets/",
-      "sentence": "Markets are mostly calm, but a few cracks are showing."
+      "sentence": "Markets are calm \u2014 no stress in financial conditions."
     },
     {
       "category": "energy",

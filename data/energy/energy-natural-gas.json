@@ -2,7 +2,7 @@
   "id": "energy-natural-gas",
   "title": "Natural Gas",
   "accent": "#60A5FA",
-  "last_updated": "2026-12-02T11:42:57Z",
+  "last_updated": "2026-12-03T05:56:25Z",
   "status": "ok",
   "headline_read": "Natural gas costs are stable or easing.",
   "recessions": [
@@ -2406,7 +2406,7 @@
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 73.6,
+        "p": 82.6,
         "since": 2023
       },
       "scale_now": -20.4819
@@ -3727,6 +3727,10 @@
       "series_id": "N9070US2",
       "observations": [
         {
+          "date": "2006-09",
+          "value": "1541937"
+        },
+        {
           "date": "2006-10",
           "value": "1597178"
         },
@@ -4556,99 +4560,99 @@
         },
         {
           "date": "2024-01",
-          "value": "3164899"
+          "value": "3154708"
         },
         {
           "date": "2024-02",
-          "value": "3041680"
+          "value": "3032497"
         },
         {
           "date": "2024-03",
-          "value": "3182470"
+          "value": "3171604"
         },
         {
           "date": "2024-04",
-          "value": "3063514"
+          "value": "3040592"
         },
         {
           "date": "2024-05",
-          "value": "3135719"
+          "value": "3146787"
         },
         {
           "date": "2024-06",
-          "value": "3077486"
+          "value": "3081871"
         },
         {
           "date": "2024-07",
-          "value": "3210259"
+          "value": "3225035"
         },
         {
           "date": "2024-08",
-          "value": "3180836"
+          "value": "3195021"
         },
         {
           "date": "2024-09",
-          "value": "3067967"
+          "value": "3070289"
         },
         {
           "date": "2024-10",
-          "value": "3205775"
+          "value": "3216838"
         },
         {
           "date": "2024-11",
-          "value": "3110969"
+          "value": "3113573"
         },
         {
           "date": "2024-12",
-          "value": "3268337"
+          "value": "3276117"
         },
         {
           "date": "2025-01",
-          "value": "3223778"
+          "value": "3232733"
         },
         {
           "date": "2025-02",
-          "value": "2953293"
+          "value": "2936329"
         },
         {
           "date": "2025-03",
-          "value": "3301425"
+          "value": "3326508"
         },
         {
           "date": "2025-04",
-          "value": "3208986"
+          "value": "3205791"
         },
         {
           "date": "2025-05",
-          "value": "3337456"
+          "value": "3301713"
         },
         {
           "date": "2025-06",
-          "value": "3234533"
+          "value": "3224554"
         },
         {
           "date": "2025-07",
-          "value": "3381794"
+          "value": "3347972"
         },
         {
           "date": "2025-08",
-          "value": "3415253"
+          "value": "3368106"
         },
         {
           "date": "2025-09",
-          "value": "3281900"
+          "value": "3247818"
         },
         {
           "date": "2025-10",
-          "value": "3368826"
+          "value": "3327262"
         },
         {
           "date": "2025-11",
-          "value": "3350999"
+          "value": "3308309"
         },
         {
           "date": "2025-12",
-          "value": "3491699"
+          "value": "3460487"
         },
         {
           "date": "2026-01",
@@ -4656,47 +4660,43 @@
         },
         {
           "date": "2026-02",
-          "value": "3098044"
+          "value": "3098632"
         },
         {
           "date": "2026-03",
-          "value": "3432281"
+          "value": "3432813"
         },
         {
           "date": "2026-04",
-          "value": "3330395"
+          "value": "3330684"
         },
         {
           "date": "2026-05",
-          "value": "3423607"
+          "value": "3424309"
         },
         {
           "date": "2026-06",
-          "value": "3382520"
+          "value": "3382882"
         },
         {
           "date": "2026-07",
-          "value": "3537746"
+          "value": "3537912"
         },
         {
           "date": "2026-08",
-          "value": "3589257"
-        },
-        {
-          "date": "2026-09",
-          "value": "3460887"
+          "value": "3590584"
         }
       ],
       "latest": {
-        "date": "2026-09",
-        "value": "3460887"
+        "date": "2026-08",
+        "value": "3590584"
       },
       "context": "U.S. dry natural-gas production \u2014 record output has reshaped both home energy costs and the country's role as an exporter.",
-      "read": "Dry gas production is up 5% from a year ago, now 3,460,887.",
+      "read": "Dry gas production is up 7% from a year ago, now 3,590,584.",
       "signal_status": "info",
       "value_format": "thousands",
       "percentile": {
-        "p": 98.3,
+        "p": 99.6,
         "since": 2006
       },
       "no_severity_reason": "A physical supply-and-demand reading, not a household cost \u2014 this lens's verdict comes from the price indicators."
