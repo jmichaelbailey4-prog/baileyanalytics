@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:57:12Z",
+  "generated_at": "2026-12-03T15:48:21Z",
   "predictions": [
     {
       "id": "economic/recession-watch/yield-curve@2026-12-04",
@@ -63,24 +63,24 @@
       "prev_period": "2026-10-01"
     },
     {
-      "id": "economic/recession-watch/jobless-claims@2026-11-28",
+      "id": "economic/recession-watch/jobless-claims@2026-12-05",
       "key": "economic/recession-watch/jobless-claims",
       "category": "economic",
       "lens": "recession-watch",
       "indicator": "jobless-claims",
       "series_id": "ICSA",
       "horizon": "next-print",
-      "target_period": "2026-11-28",
-      "due": "2026-12-03",
-      "made_at": "2026-11-25T16:33:45Z",
+      "target_period": "2026-12-05",
+      "due": "2026-12-10",
+      "made_at": "2026-12-03T15:45:57Z",
       "model": "naive@1",
-      "point": 189000.0,
-      "lo": 178000.0,
-      "hi": 200700.0,
+      "point": 181000.0,
+      "lo": 170000.0,
+      "hi": 192700.0,
       "unit": "",
       "value_format": "thousands",
-      "prev_value": 189000.0,
-      "why": "We expect roughly the last value \u2014 this series rarely rewards cleverness.",
+      "prev_value": 181000.0,
+      "why": "Jobless claims: down 2 straight weeks. We expect roughly the last value \u2014 this series rarely rewards cleverness.",
       "implied_status": "ok",
       "current_status": "ok",
       "descriptive": false,
@@ -90,7 +90,7 @@
       "lens_title": "Recession Watch",
       "href": "/dashboards/recession-watch.html",
       "grade": null,
-      "prev_period": "2026-11-21"
+      "prev_period": "2026-11-28"
     },
     {
       "id": "economic/recession-watch/unemployment@2026-11-01",
@@ -1875,24 +1875,24 @@
       "prev_period": "2026-11-20"
     },
     {
-      "id": "energy/energy-oil-fuels/crude-stocks@2026-11-27",
+      "id": "energy/energy-oil-fuels/crude-stocks@2026-12-04",
       "key": "energy/energy-oil-fuels/crude-stocks",
       "category": "energy",
       "lens": "energy-oil-fuels",
       "indicator": "crude-stocks",
       "series_id": "WCESTUS1",
       "horizon": "next-print",
-      "target_period": "2026-11-27",
-      "due": "2026-12-02",
-      "made_at": "2026-11-25T22:19:31Z",
+      "target_period": "2026-12-04",
+      "due": "2026-12-09",
+      "made_at": "2026-12-03T15:47:00Z",
       "model": "ets@1",
-      "point": 419463.4119,
-      "lo": 414176.99,
-      "hi": 425430.0341,
+      "point": 423309.2082,
+      "lo": 418022.7863,
+      "hi": 429275.8305,
       "unit": "",
       "value_format": "thousands",
-      "prev_value": 418906.0,
-      "why": "Crude stocks: up 3 straight weeks. This projects the recent level and trend forward one week.",
+      "prev_value": 422194.0,
+      "why": "Crude stocks: up 4 straight weeks. This projects the recent level and trend forward one week.",
       "implied_status": "info",
       "current_status": "info",
       "descriptive": true,
@@ -1902,7 +1902,7 @@
       "lens_title": "Oil & Fuels",
       "href": "/dashboards/energy/oil-fuels.html",
       "grade": null,
-      "prev_period": "2026-11-20"
+      "prev_period": "2026-11-27"
     },
     {
       "id": "energy/energy-natural-gas/henry-hub@2026-11-27",

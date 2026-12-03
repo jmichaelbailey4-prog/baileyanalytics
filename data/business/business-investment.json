@@ -2,7 +2,7 @@
   "id": "business-investment",
   "title": "Business Investment",
   "accent": "#FBBF24",
-  "last_updated": "2026-11-25T16:33:34Z",
+  "last_updated": "2026-12-03T15:45:52Z",
   "status": "ok",
   "headline_read": "Businesses are investing \u2014 orders and sales are growing.",
   "recessions": [
@@ -1086,22 +1086,22 @@
         },
         {
           "date": "2026-10-01",
-          "value": "14.7"
+          "value": "14.8"
         }
       ],
       "latest": {
         "date": "2026-10-01",
-        "value": "14.7"
+        "value": "14.8"
       },
       "context": "Orders for nondefense capital goods excluding aircraft \u2014 the cleanest monthly read on whether businesses are investing in equipment. (Headline durable goods is skipped here: aircraft orders make it noise.)",
-      "read": "Core capital-goods orders are growing 14.7% a year.",
+      "read": "Core capital-goods orders are growing 14.8% a year.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 93.6,
+        "p": 94.3,
         "since": 1993
       },
-      "scale_now": 14.7
+      "scale_now": 14.8
     },
     {
       "id": "real-sales",

@@ -2,7 +2,7 @@
   "id": "recession-watch",
   "title": "Recession Watch",
   "accent": "#F87171",
-  "last_updated": "2026-12-03T05:55:48Z",
+  "last_updated": "2026-12-03T15:42:51Z",
   "status": "ok",
   "headline_read": "The economy looks steady \u2014 no major recession signals right now.",
   "recessions": [
@@ -5430,8 +5430,8 @@
       "series_id": "ICSA",
       "observations": [
         {
-          "date": "1967-07-01",
-          "value": "209000"
+          "date": "1967-07-08",
+          "value": "240000"
         },
         {
           "date": "1967-10-07",
@@ -6142,10 +6142,6 @@
           "value": "405000"
         },
         {
-          "date": "2011-11-26",
-          "value": "397000"
-        },
-        {
           "date": "2011-12-03",
           "value": "387000"
         },
@@ -6624,10 +6620,6 @@
         {
           "date": "2021-11-06",
           "value": "251000"
-        },
-        {
-          "date": "2021-11-27",
-          "value": "221000"
         },
         {
           "date": "2021-12-04",
@@ -7667,22 +7659,26 @@
         },
         {
           "date": "2026-11-21",
-          "value": "189000"
+          "value": "191000"
+        },
+        {
+          "date": "2026-11-28",
+          "value": "181000"
         }
       ],
       "latest": {
-        "date": "2026-11-21",
-        "value": "189000"
+        "date": "2026-11-28",
+        "value": "181000"
       },
       "context": "How many people filed for unemployment benefits last week \u2014 the freshest read on layoffs. A sustained climb is one of the earliest signs of a weakening economy.",
-      "read": "Initial jobless claims are low at 189,000 \u2014 employers aren't shedding workers.",
+      "read": "Initial jobless claims are low at 181,000 \u2014 employers aren't shedding workers.",
       "signal_status": "ok",
       "value_format": "thousands",
       "percentile": {
-        "p": 0.8,
+        "p": 0.2,
         "since": 1967
       },
-      "scale_now": 189000.0
+      "scale_now": 181000.0
     },
     {
       "id": "unemployment",
