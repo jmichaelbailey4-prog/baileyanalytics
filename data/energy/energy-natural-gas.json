@@ -2,7 +2,7 @@
   "id": "energy-natural-gas",
   "title": "Natural Gas",
   "accent": "#60A5FA",
-  "last_updated": "2026-12-03T15:45:43Z",
+  "last_updated": "2026-12-04T06:37:13Z",
   "status": "ok",
   "headline_read": "Natural gas costs are stable or easing.",
   "recessions": [
@@ -2420,8 +2420,8 @@
       "series_id": "NW2_EPG0_SWO_R48_BCF",
       "observations": [
         {
-          "date": "2016-12-09",
-          "value": "3806"
+          "date": "2016-12-16",
+          "value": "3597"
         },
         {
           "date": "2017-01-06",
@@ -2658,10 +2658,6 @@
         {
           "date": "2021-11-05",
           "value": "3618"
-        },
-        {
-          "date": "2021-11-26",
-          "value": "3564"
         },
         {
           "date": "2021-12-03",
@@ -3702,18 +3698,22 @@
         {
           "date": "2026-11-20",
           "value": "3858"
+        },
+        {
+          "date": "2026-11-27",
+          "value": "3834"
         }
       ],
       "latest": {
-        "date": "2026-11-20",
-        "value": "3858"
+        "date": "2026-11-27",
+        "value": "3834"
       },
       "context": "Working natural gas held in underground storage (Bcf) \u2014 the cushion that buffers winter demand; low storage means price risk.",
-      "read": "Gas in storage is little changed from a year ago, now 3,858.",
+      "read": "Gas in storage is little changed from a year ago, now 3,834.",
       "signal_status": "info",
       "value_format": "thousands",
       "percentile": {
-        "p": 95.6,
+        "p": 95.0,
         "since": 2016
       },
       "no_severity_reason": "A physical supply-and-demand reading, not a household cost \u2014 this lens's verdict comes from the price indicators."
