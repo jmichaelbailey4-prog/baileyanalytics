@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-04T06:35:49Z",
-  "status": "watch",
+  "last_updated": "2026-12-04T21:25:09Z",
+  "status": "elevated",
   "lenses": [
     {
       "id": "recession-watch",
@@ -17,7 +17,9 @@
         },
         {
           "k": "Sahm rule",
-          "v": "0.00"
+          "v": "-0.03",
+          "d": "0.03",
+          "dir": "down"
         }
       ],
       "sparkline": [
@@ -76,7 +78,7 @@
         },
         {
           "k": "10-year",
-          "v": "5.07%",
+          "v": "5.08%",
           "d": "0.01%",
           "dir": "up"
         }
@@ -128,24 +130,23 @@
       "id": "job-market",
       "title": "The Job Market",
       "accent": "#38BDF8",
-      "status": "ok",
-      "headline_read": "The job market is healthy \u2014 hiring and pay are holding up.",
+      "status": "alert",
+      "headline_read": "The job market is contracting \u2014 employers are cutting jobs.",
       "key_stats": [
         {
           "k": "Unemployment",
-          "v": "4.10%",
+          "v": "4.00%",
           "d": "0.10%",
           "dir": "down"
         },
         {
           "k": "Payrolls",
-          "v": "165,000",
-          "d": "105,000",
-          "dir": "up"
+          "v": "-6,000",
+          "d": "150,000",
+          "dir": "down"
         }
       ],
       "sparkline": [
-        3.6,
         3.5,
         3.7,
         3.7,
@@ -184,7 +185,8 @@
         4.1,
         4.1,
         4.2,
-        4.1
+        4.1,
+        4.0
       ]
     },
     {
