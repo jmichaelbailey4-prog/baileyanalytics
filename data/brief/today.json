@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-04T21:26:56Z",
-  "transitions": [
-    {
-      "lens_id": "job-market",
-      "lens_title": "The Job Market",
-      "category": "economic",
-      "href": "/dashboards/job-market.html",
-      "from_status": "ok",
-      "to_status": "alert",
-      "direction": "worsening",
-      "headline": "The job market is contracting \u2014 employers are cutting jobs."
-    }
-  ],
+  "generated_at": "2026-12-05T14:57:46Z",
+  "transitions": [],
   "top_moves": [
     {
       "lens_id": "crypto-structure",
@@ -21,7 +10,6 @@
       "headline": "How capital is rotating across the crypto market.",
       "accent": "#818CF8",
       "sparkline": [
-        59.45156796069945,
         59.41464730693722,
         59.47833555428429,
         59.48788041660327,
@@ -60,13 +48,14 @@
         57.69628573418475,
         57.67534507915393,
         55.97832067620572,
-        54.24623951454256
+        54.24623951454256,
+        53.12065339848701
       ],
       "stat_label": "BTC dominance",
-      "stat_value": "54.25%",
-      "delta": "1.73%",
+      "stat_value": "53.12%",
+      "delta": "1.13%",
       "dir": "down",
-      "why": "BTC dominance: down 3 readings in a row, to its lowest in this view."
+      "why": "BTC dominance: down 4 readings in a row, to its lowest in this view."
     },
     {
       "lens_id": "housing-supply-construction",
@@ -232,6 +221,34 @@
       "delta": "0.35%",
       "dir": "down",
       "why": "Risk-based capital: down 6 readings in a row."
+    },
+    {
+      "lens_id": "housing-affordability",
+      "lens_title": "Affordability & Financing",
+      "category": "housing",
+      "href": "/dashboards/housing/affordability.html",
+      "headline": "Housing affordability is badly stretched.",
+      "accent": "#FBBF24",
+      "sparkline": [
+        107.3,
+        109.1,
+        111.4,
+        116.6,
+        116.5,
+        112.5,
+        108.6,
+        104.6,
+        101.4,
+        102.7,
+        103.7,
+        105.2,
+        100.7
+      ],
+      "stat_label": "Affordability",
+      "stat_value": "100.70",
+      "delta": "4.50",
+      "dir": "down",
+      "why": "Affordability: its lowest in this view."
     }
   ],
   "lenses": [
@@ -510,7 +527,7 @@
   "verdict": {
     "status": "watch",
     "shape": "contained-pressure",
-    "sentence": "Most of the economy is on solid footing \u2014 banks are solid and markets are calm \u2014 but energy and commodity costs are squeezing budgets and the core economy is under real strain.",
+    "sentence": "The economy is holding up, but not without strain: energy and commodity costs are squeezing budgets and the core economy is under real strain, while banks are solid and markets are calm.",
     "short": "Holding up, but energy and commodity costs are squeezing budgets."
   },
   "watching": [
