@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:57:46Z",
+  "generated_at": "2026-12-05T21:13:44Z",
   "transitions": [],
   "top_moves": [
     {
@@ -49,11 +49,11 @@
         57.67534507915393,
         55.97832067620572,
         54.24623951454256,
-        53.12065339848701
+        53.084272077593
       ],
       "stat_label": "BTC dominance",
-      "stat_value": "53.12%",
-      "delta": "1.13%",
+      "stat_value": "53.08%",
+      "delta": "1.16%",
       "dir": "down",
       "why": "BTC dominance: down 4 readings in a row, to its lowest in this view."
     },
