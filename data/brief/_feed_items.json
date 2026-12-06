@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "Today's Brief \u2014 3 alert \u00b7 5 elevated \u00b7 8 on watch",
+    "description": "Supply & Construction: Months' supply 8.00 months (\u25bc1.30 months)\nHousehold Income & Savings: Saving rate 4.10% (\u25b20.50%)\nCapital & Solvency: Risk-based capital 14.59% (\u25bc0.35%)\nAffordability & Financing: Affordability 100.70 (\u25bc4.50)\nThe Cost of Living: CPI 3.72% (\u25b20.36%)"
+  },
+  {
     "date": "2026-12-05",
     "title": "Today's Brief \u2014 3 alert \u00b7 5 elevated \u00b7 8 on watch",
     "description": "Crypto Market Structure: BTC dominance 53.08% (\u25bc1.16%)\nSupply & Construction: Months' supply 8.00 months (\u25bc1.30 months)\nHousehold Income & Savings: Saving rate 4.10% (\u25b20.50%)\nCapital & Solvency: Risk-based capital 14.59% (\u25bc0.35%)\nAffordability & Financing: Affordability 100.70 (\u25bc4.50)"
@@ -143,10 +148,5 @@
     "date": "2026-11-06",
     "title": "Today's Brief \u2014 2 alert \u00b7 4 elevated \u00b7 9 on watch",
     "description": "Risk Sentiment: ok \u2192 watch \u2014 A few cracks are showing \u2014 sentiment is no longer all calm.\nThe Job Market: watch \u2192 ok \u2014 The job market is healthy \u2014 hiring and pay are holding up.\nAsset-Class Scoreboard: S&P 500 7,354 (\u25bc335)\nConcentrations & Funding: Uninsured dep. 41.64% (\u25b21.16%)\nRecession Watch: Yield curve 0.38% (\u25b20.06%)"
-  },
-  {
-    "date": "2026-11-05",
-    "title": "Today's Brief \u2014 2 alert \u00b7 4 elevated \u00b7 9 on watch",
-    "description": "Risk Sentiment: watch \u2192 ok \u2014 Markets are calm \u2014 volatility and credit stress are low.\nAsset-Class Scoreboard: S&P 500 7,689 (\u25b2120)\nConcentrations & Funding: Uninsured dep. 41.64% (\u25b21.16%)\nThe Cost of Money: Fed funds 3.88% (\u25b20.13%)\nCrypto Market Structure: BTC dominance 59.18% (\u25bc0.37%)"
   }
 ]

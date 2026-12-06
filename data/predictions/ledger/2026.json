@@ -39243,7 +39243,7 @@
       "direction_hit": false,
       "status_hit": true,
       "naive_error": 16058.119999999995,
-      "revised_to": null
+      "revised_to": 43063.24
     },
     "now_value": 59935.67,
     "now_date": "2026-11-27"
@@ -39283,7 +39283,7 @@
       "direction_hit": false,
       "status_hit": true,
       "naive_error": 276.25,
-      "revised_to": null
+      "revised_to": 1333.66
     },
     "now_value": 1662.7,
     "now_date": "2026-11-27"

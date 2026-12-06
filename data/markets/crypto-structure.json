@@ -2,7 +2,7 @@
   "id": "crypto-structure",
   "title": "Crypto Market Structure",
   "accent": "#818CF8",
-  "last_updated": "2026-12-05T21:12:53Z",
+  "last_updated": "2026-12-06T14:55:02Z",
   "status": "neutral",
   "headline_read": "How capital is rotating across the crypto market.",
   "recessions": [],
@@ -741,14 +741,18 @@
         {
           "date": "2026-12-05",
           "value": 53.084272077593
+        },
+        {
+          "date": "2026-12-06",
+          "value": 53.56745866085719
         }
       ],
       "latest": {
-        "date": "2026-12-05",
-        "value": 53.084272077593
+        "date": "2026-12-06",
+        "value": 53.56745866085719
       },
       "context": "Bitcoin's share of total cryptocurrency market value. A rising share signals caution; a falling share signals risk appetite. History accumulates daily.",
-      "read": "Bitcoin is 53% of total crypto market value.",
+      "read": "Bitcoin is 54% of total crypto market value.",
       "signal_status": "info",
       "value_format": "decimal",
       "no_severity_reason": "A structural read on how money is rotating within crypto \u2014 not a good-or-bad verdict.",
@@ -1511,7 +1515,7 @@
         },
         {
           "date": "2025-12-12",
-          "value": 96.69
+          "value": 96.68
         },
         {
           "date": "2025-12-13",
@@ -1535,7 +1539,7 @@
         },
         {
           "date": "2025-12-18",
-          "value": 97.21
+          "value": 97.2
         },
         {
           "date": "2025-12-19",
@@ -1551,7 +1555,7 @@
         },
         {
           "date": "2025-12-22",
-          "value": 96.88
+          "value": 96.87
         },
         {
           "date": "2025-12-23",
@@ -1739,7 +1743,7 @@
         },
         {
           "date": "2026-02-07",
-          "value": 97.49
+          "value": 97.48
         },
         {
           "date": "2026-02-08",
@@ -1839,7 +1843,7 @@
         },
         {
           "date": "2026-03-04",
-          "value": 98.33
+          "value": 98.32
         },
         {
           "date": "2026-03-05",
@@ -1851,7 +1855,7 @@
         },
         {
           "date": "2026-03-07",
-          "value": 97.85
+          "value": 97.84
         },
         {
           "date": "2026-03-08",
@@ -2047,7 +2051,7 @@
         },
         {
           "date": "2026-04-25",
-          "value": 90.91
+          "value": 90.9
         },
         {
           "date": "2026-04-26",
@@ -2063,7 +2067,7 @@
         },
         {
           "date": "2026-04-29",
-          "value": 90.26
+          "value": 90.25
         },
         {
           "date": "2026-04-30",
@@ -2087,7 +2091,7 @@
         },
         {
           "date": "2026-05-05",
-          "value": 87.57
+          "value": 87.56
         },
         {
           "date": "2026-05-06",
@@ -2139,11 +2143,11 @@
         },
         {
           "date": "2026-05-18",
-          "value": 94.13
+          "value": 94.12
         },
         {
           "date": "2026-05-19",
-          "value": 94.6
+          "value": 94.59
         },
         {
           "date": "2026-05-20",
@@ -2215,7 +2219,7 @@
         },
         {
           "date": "2026-06-06",
-          "value": 102.96
+          "value": 102.95
         },
         {
           "date": "2026-06-07",
@@ -2367,7 +2371,7 @@
         },
         {
           "date": "2026-07-14",
-          "value": 102.86
+          "value": 102.85
         },
         {
           "date": "2026-07-15",
@@ -2431,7 +2435,7 @@
         },
         {
           "date": "2026-07-30",
-          "value": 98.45
+          "value": 98.44
         },
         {
           "date": "2026-07-31",
@@ -2487,7 +2491,7 @@
         },
         {
           "date": "2026-08-13",
-          "value": 101.15
+          "value": 101.14
         },
         {
           "date": "2026-08-14",
@@ -2519,7 +2523,7 @@
         },
         {
           "date": "2026-08-21",
-          "value": 98.08
+          "value": 98.07
         },
         {
           "date": "2026-08-22",
@@ -2543,7 +2547,7 @@
         },
         {
           "date": "2026-08-27",
-          "value": 99.85
+          "value": 99.84
         },
         {
           "date": "2026-08-28",
@@ -2595,7 +2599,7 @@
         },
         {
           "date": "2026-09-09",
-          "value": 105.01
+          "value": 105.0
         },
         {
           "date": "2026-09-10",
@@ -2707,7 +2711,7 @@
         },
         {
           "date": "2026-10-07",
-          "value": 103.17
+          "value": 103.16
         },
         {
           "date": "2026-10-08",
@@ -2807,7 +2811,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 102.41
+          "value": 102.4
         },
         {
           "date": "2026-11-02",
@@ -2851,7 +2855,7 @@
         },
         {
           "date": "2026-11-12",
-          "value": 98.53
+          "value": 98.52
         },
         {
           "date": "2026-11-13",
@@ -2895,7 +2899,7 @@
         },
         {
           "date": "2026-11-23",
-          "value": 104.14
+          "value": 104.13
         },
         {
           "date": "2026-11-24",
@@ -2943,12 +2947,16 @@
         },
         {
           "date": "2026-12-05",
-          "value": 120.38
+          "value": 118.41
+        },
+        {
+          "date": "2026-12-06",
+          "value": 121.87
         }
       ],
       "latest": {
-        "date": "2026-12-05",
-        "value": 120.38
+        "date": "2026-12-06",
+        "value": 121.87
       },
       "context": "Small- and mid-cap coins' market value relative to Bitcoin and Ether, indexed to 100 at the start of the window. Rising means alts are outperforming (risk-on); falling means a flight to the majors.",
       "read": "Small- and mid-cap coins are outperforming Bitcoin and Ether \u2014 a risk-on rotation into alts.",
@@ -2965,8 +2973,8 @@
       "color": "#A78BFA",
       "observations": [
         {
-          "date": "2019-10-23",
-          "value": 46.0328
+          "date": "2019-10-24",
+          "value": 46.2988
         },
         {
           "date": "2019-11-01",
@@ -3073,8 +3081,8 @@
           "value": 12.4702
         },
         {
-          "date": "2021-12-04",
-          "value": 11.9406
+          "date": "2021-12-05",
+          "value": 11.7629
         },
         {
           "date": "2021-12-06",
@@ -3703,10 +3711,6 @@
         {
           "date": "2024-12-02",
           "value": 26.5161
-        },
-        {
-          "date": "2024-12-04",
-          "value": 25.6126
         },
         {
           "date": "2024-12-05",
@@ -6627,14 +6631,18 @@
         {
           "date": "2026-12-04",
           "value": 31.6474
+        },
+        {
+          "date": "2026-12-05",
+          "value": 32.2895
         }
       ],
       "latest": {
-        "date": "2026-12-04",
-        "value": 31.6474
+        "date": "2026-12-05",
+        "value": 32.2895
       },
       "context": "The price of Bitcoin divided by the price of Ether \u2014 which of the two largest coins is leading. Sourced from FRED's decade-long price history.",
-      "read": "Bitcoin has gained on Ether over the past year (ratio 31.65).",
+      "read": "Bitcoin has gained on Ether over the past year (ratio 32.29).",
       "signal_status": "info",
       "value_format": "decimal",
       "no_severity_reason": "A structural read on how money is rotating within crypto \u2014 not a good-or-bad verdict.",
