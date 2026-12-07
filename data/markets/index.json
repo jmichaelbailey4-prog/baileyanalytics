@@ -1,27 +1,28 @@
 {
-  "last_updated": "2026-12-06T21:09:39Z",
-  "status": "ok",
+  "last_updated": "2026-12-07T17:56:33Z",
+  "status": "watch",
   "lenses": [
     {
       "id": "market-risk-sentiment",
       "title": "Risk Sentiment",
       "accent": "#FB7185",
-      "status": "ok",
-      "headline_read": "Markets are calm \u2014 volatility and credit stress are low.",
+      "status": "watch",
+      "headline_read": "A few cracks are showing \u2014 sentiment is no longer all calm.",
       "key_stats": [
         {
           "k": "VIX",
-          "v": "18.46",
-          "d": "0.08",
+          "v": "21.67",
+          "d": "3.21",
           "dir": "up"
         },
         {
           "k": "HY spread",
-          "v": "3.48%"
+          "v": "3.55%",
+          "d": "0.07%",
+          "dir": "up"
         }
       ],
       "sparkline": [
-        14.84,
         15.21,
         15.27,
         16.87,
@@ -60,7 +61,8 @@
         21.96,
         19.26,
         18.38,
-        18.46
+        18.46,
+        21.67
       ]
     },
     {
@@ -198,19 +200,18 @@
       "key_stats": [
         {
           "k": "BTC dominance",
-          "v": "54.69%",
-          "d": "1.60%",
-          "dir": "up"
+          "v": "54.32%",
+          "d": "0.37%",
+          "dir": "down"
         },
         {
           "k": "Alt rotation",
-          "v": "113.79",
-          "d": "4.62",
+          "v": "106.28",
+          "d": "3.83",
           "dir": "down"
         }
       ],
       "sparkline": [
-        59.47833555428429,
         59.48788041660327,
         59.19490291848072,
         59.238953529587015,
@@ -249,7 +250,8 @@
         55.97832067620572,
         54.24623951454256,
         53.084272077593,
-        54.68863605554341
+        54.68863605554341,
+        54.31502840939232
       ]
     }
   ]

@@ -1,62 +1,18 @@
 {
-  "generated_at": "2026-12-06T21:10:48Z",
-  "transitions": [],
-  "top_moves": [
+  "generated_at": "2026-12-07T17:57:47Z",
+  "transitions": [
     {
-      "lens_id": "crypto-structure",
-      "lens_title": "Crypto Market Structure",
+      "lens_id": "market-risk-sentiment",
+      "lens_title": "Risk Sentiment",
       "category": "markets",
-      "href": "/dashboards/markets/crypto-structure.html",
-      "headline": "How capital is rotating across the crypto market.",
-      "accent": "#818CF8",
-      "sparkline": [
-        59.47833555428429,
-        59.48788041660327,
-        59.19490291848072,
-        59.238953529587015,
-        59.981338508491824,
-        59.19090796941588,
-        59.29690453676692,
-        59.54558593154458,
-        59.1781120150993,
-        59.18895692218384,
-        59.307938201319175,
-        60.01701127440765,
-        59.66002965852522,
-        59.72409832666532,
-        59.86204502639665,
-        59.48082970809458,
-        58.941235923938606,
-        58.91111489219932,
-        59.33660438549077,
-        58.70454866006833,
-        58.46327942954175,
-        57.989737113562136,
-        57.89246763554904,
-        57.837640585057194,
-        57.9667167407755,
-        58.7501761260077,
-        57.98100555836751,
-        57.83572638002672,
-        57.82490478769532,
-        57.88064984613403,
-        57.72174421471304,
-        57.723108916895846,
-        58.65830059611358,
-        57.58379171876099,
-        57.69628573418475,
-        57.67534507915393,
-        55.97832067620572,
-        54.24623951454256,
-        53.084272077593,
-        54.68863605554341
-      ],
-      "stat_label": "BTC dominance",
-      "stat_value": "54.69%",
-      "delta": "1.60%",
-      "dir": "up",
-      "why": "BTC dominance: its sharpest jump in this view."
-    },
+      "href": "/dashboards/markets/risk-sentiment.html",
+      "from_status": "ok",
+      "to_status": "watch",
+      "direction": "worsening",
+      "headline": "A few cracks are showing \u2014 sentiment is no longer all calm."
+    }
+  ],
+  "top_moves": [
     {
       "lens_id": "housing-supply-construction",
       "lens_title": "Supply & Construction",
@@ -393,8 +349,8 @@
       "lens_title": "Risk Sentiment",
       "category": "markets",
       "href": "/dashboards/markets/risk-sentiment.html",
-      "status": "ok",
-      "headline": "Markets are calm \u2014 volatility and credit stress are low."
+      "status": "watch",
+      "headline": "A few cracks are showing \u2014 sentiment is no longer all calm."
     },
     {
       "lens_id": "market-scoreboard",
@@ -518,8 +474,8 @@
     }
   ],
   "status_counts": {
-    "ok": 15,
-    "watch": 8,
+    "ok": 14,
+    "watch": 9,
     "elevated": 5,
     "alert": 3,
     "neutral": 2
@@ -527,7 +483,7 @@
   "verdict": {
     "status": "watch",
     "shape": "contained-pressure",
-    "sentence": "The economy is holding up, but not without strain: energy and commodity costs are squeezing budgets and the core economy is under real strain, while banks are solid and markets are calm.",
+    "sentence": "Pressure is real but contained: energy and commodity costs are squeezing budgets and the core economy is under real strain; meanwhile banks are solid.",
     "short": "Holding up, but energy and commodity costs are squeezing budgets."
   },
   "watching": [
@@ -696,6 +652,14 @@
       "headline": "Business credit bears watching \u2014 conditions are tightening at the margin."
     },
     {
+      "lens_id": "market-risk-sentiment",
+      "lens_title": "Risk Sentiment",
+      "category": "markets",
+      "href": "/dashboards/markets/risk-sentiment.html",
+      "status": "watch",
+      "headline": "A few cracks are showing \u2014 sentiment is no longer all calm."
+    },
+    {
       "lens_id": "housing-supply-construction",
       "lens_title": "Supply & Construction",
       "category": "housing",
@@ -736,9 +700,9 @@
     {
       "category": "markets",
       "title": "Markets & Financial Conditions",
-      "status": "ok",
+      "status": "watch",
       "href": "/dashboards/markets/",
-      "sentence": "Markets are calm \u2014 no stress in financial conditions."
+      "sentence": "Markets are mostly calm, but a few cracks are showing."
     },
     {
       "category": "energy",
