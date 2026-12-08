@@ -2,7 +2,7 @@
   "id": "market-scoreboard",
   "title": "Asset-Class Scoreboard",
   "accent": "#22D3EE",
-  "last_updated": "2026-12-07T17:56:07Z",
+  "last_updated": "2026-12-08T02:51:11Z",
   "status": "neutral",
   "headline_read": "How the major asset classes are moving right now.",
   "recessions": [
@@ -6279,8 +6279,8 @@
           "value": "1784.30"
         },
         {
-          "date": "2021-12-07",
-          "value": "1784.70"
+          "date": "2021-12-08",
+          "value": "1785.50"
         },
         {
           "date": "2021-12-13",
@@ -8912,19 +8912,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": "3777.70"
+          "value": "3784.80"
+        },
+        {
+          "date": "2026-12-08",
+          "value": "3812.30"
         }
       ],
       "latest": {
-        "date": "2026-12-07",
-        "value": "3777.70"
+        "date": "2026-12-08",
+        "value": "3812.30"
       },
       "context": "Gold (dollars per troy ounce) \u2014 the classic safe-haven asset investors flee to in times of stress. Sourced from Yahoo Finance (COMEX futures).",
-      "read": "Gold is down 11% over the past year, now 3,777.70.",
-      "signal_status": "down",
+      "read": "Gold is little changed over the past year, now 3,812.30.",
+      "signal_status": "flat",
       "value_format": "thousands",
       "percentile": {
-        "p": 88.4,
+        "p": 88.5,
         "since": 2016
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."
@@ -8938,8 +8942,8 @@
       "series_id": "CBBTCUSD",
       "observations": [
         {
-          "date": "2019-10-25",
-          "value": "8704.85"
+          "date": "2019-10-26",
+          "value": "9281.27"
         },
         {
           "date": "2019-11-01",
@@ -9046,8 +9050,8 @@
           "value": "57228.47"
         },
         {
-          "date": "2021-12-06",
-          "value": "50588.91"
+          "date": "2021-12-07",
+          "value": "50676.09"
         },
         {
           "date": "2021-12-13",
@@ -9672,10 +9676,6 @@
         {
           "date": "2024-12-02",
           "value": "95924.52"
-        },
-        {
-          "date": "2024-12-06",
-          "value": "99929.32"
         },
         {
           "date": "2024-12-07",
@@ -12596,18 +12596,22 @@
         {
           "date": "2026-12-06",
           "value": "45904.19"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "46775.25"
         }
       ],
       "latest": {
-        "date": "2026-12-06",
-        "value": "45904.19"
+        "date": "2026-12-07",
+        "value": "46775.25"
       },
       "context": "The price of Bitcoin in U.S. dollars (Coinbase) \u2014 the largest cryptocurrency and a barometer of risk appetite in digital assets.",
-      "read": "Bitcoin is down 49% over the past year, now 45,904.19.",
+      "read": "Bitcoin is down 48% over the past year, now 46,775.25.",
       "signal_status": "down",
       "value_format": "thousands",
       "percentile": {
-        "p": 51.3,
+        "p": 52.2,
         "since": 2019
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."
@@ -12621,8 +12625,8 @@
       "series_id": "CBETHUSD",
       "observations": [
         {
-          "date": "2019-10-25",
-          "value": "182.27"
+          "date": "2019-10-26",
+          "value": "180.67"
         },
         {
           "date": "2019-11-01",
@@ -12729,8 +12733,8 @@
           "value": "4589.23"
         },
         {
-          "date": "2021-12-06",
-          "value": "4360.9"
+          "date": "2021-12-07",
+          "value": "4317.13"
         },
         {
           "date": "2021-12-13",
@@ -13355,10 +13359,6 @@
         {
           "date": "2024-12-02",
           "value": "3617.59"
-        },
-        {
-          "date": "2024-12-06",
-          "value": "4000.01"
         },
         {
           "date": "2024-12-07",
@@ -16279,14 +16279,18 @@
         {
           "date": "2026-12-06",
           "value": "1420.97"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "1428.58"
         }
       ],
       "latest": {
-        "date": "2026-12-06",
-        "value": "1420.97"
+        "date": "2026-12-07",
+        "value": "1428.58"
       },
       "context": "The price of Ether in U.S. dollars (Coinbase) \u2014 the second-largest cryptocurrency and the backbone of most decentralized applications.",
-      "read": "Ethereum is down 53% over the past year, now 1,420.97.",
+      "read": "Ethereum is down 53% over the past year, now 1,428.58.",
       "signal_status": "down",
       "value_format": "thousands",
       "percentile": {

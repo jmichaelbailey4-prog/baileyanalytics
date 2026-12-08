@@ -2,7 +2,7 @@
   "id": "consumer-credit",
   "title": "Consumer Credit Stress",
   "accent": "#F87171",
-  "last_updated": "2026-12-02T00:46:08Z",
+  "last_updated": "2026-12-08T02:52:01Z",
   "status": "watch",
   "headline_read": "Consumer credit bears watching \u2014 debt loads are creeping up.",
   "recessions": [
@@ -2019,10 +2019,6 @@
           "value": "-4.21016"
         },
         {
-          "date": "2011-09-01",
-          "value": "-2.76045"
-        },
-        {
           "date": "2011-10-01",
           "value": "-2.00441"
         },
@@ -2720,42 +2716,46 @@
         },
         {
           "date": "2026-04-01",
-          "value": "3.89163"
+          "value": "3.89153"
         },
         {
           "date": "2026-05-01",
-          "value": "3.66259"
+          "value": "3.66238"
         },
         {
           "date": "2026-06-01",
-          "value": "4.04662"
+          "value": "4.04647"
         },
         {
           "date": "2026-07-01",
-          "value": "3.57485"
+          "value": "3.35833"
         },
         {
           "date": "2026-08-01",
-          "value": "3.35109"
+          "value": "3.11957"
         },
         {
           "date": "2026-09-01",
-          "value": "4.24612"
+          "value": "3.92483"
+        },
+        {
+          "date": "2026-10-01",
+          "value": "3.35628"
         }
       ],
       "latest": {
-        "date": "2026-09-01",
-        "value": "4.24612"
+        "date": "2026-10-01",
+        "value": "3.35628"
       },
       "context": "How fast revolving credit (mostly credit cards) is growing. Balances growing much faster than incomes mean households are borrowing to keep up.",
-      "read": "Card balances are growing 4.2% a year \u2014 a sustainable pace.",
+      "read": "Card balances are growing 3.4% a year \u2014 a sustainable pace.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 27.8,
+        "p": 21.2,
         "since": 1969
       },
-      "scale_now": 4.2461
+      "scale_now": 3.3563
     },
     {
       "id": "debt-service",

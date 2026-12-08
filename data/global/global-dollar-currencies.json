@@ -2,7 +2,7 @@
   "id": "global-dollar-currencies",
   "title": "The Dollar & Currencies",
   "accent": "#38BDF8",
-  "last_updated": "2026-12-01T03:43:47Z",
+  "last_updated": "2026-12-08T02:52:07Z",
   "status": "ok",
   "headline_read": "Currency markets are calm \u2014 the dollar is near where it was a year ago.",
   "recessions": [
@@ -65,8 +65,8 @@
       "series_id": "DTWEXBGS",
       "observations": [
         {
-          "date": "2016-12-12",
-          "value": "3.69306"
+          "date": "2016-12-19",
+          "value": "4.38489"
         },
         {
           "date": "2017-01-02",
@@ -305,8 +305,8 @@
           "value": "-1.74593"
         },
         {
-          "date": "2021-11-29",
-          "value": "2.96346"
+          "date": "2021-12-01",
+          "value": "2.91045"
         },
         {
           "date": "2021-12-06",
@@ -933,24 +933,8 @@
           "value": "5.67665"
         },
         {
-          "date": "2024-11-27",
-          "value": "5.84614"
-        },
-        {
-          "date": "2024-11-28",
-          "value": "."
-        },
-        {
-          "date": "2024-11-29",
-          "value": "5.53382"
-        },
-        {
           "date": "2024-12-02",
           "value": "5.52366"
-        },
-        {
-          "date": "2024-12-03",
-          "value": "5.10401"
         },
         {
           "date": "2024-12-04",
@@ -3023,21 +3007,41 @@
         {
           "date": "2026-11-27",
           "value": "2.42489"
+        },
+        {
+          "date": "2026-11-30",
+          "value": "2.76660"
+        },
+        {
+          "date": "2026-12-01",
+          "value": "2.60544"
+        },
+        {
+          "date": "2026-12-02",
+          "value": "3.04621"
+        },
+        {
+          "date": "2026-12-03",
+          "value": "3.26393"
+        },
+        {
+          "date": "2026-12-04",
+          "value": "3.23392"
         }
       ],
       "latest": {
-        "date": "2026-11-27",
-        "value": "2.42489"
+        "date": "2026-12-04",
+        "value": "3.23392"
       },
       "context": "How fast the trade-weighted dollar is rising or falling versus a year ago. Big moves in either direction are destabilizing: a surging dollar squeezes the world's dollar borrowers and crushes emerging markets; a sliding one imports inflation.",
-      "read": "The dollar is up 2.4% against major currencies over the past year \u2014 a normal drift.",
+      "read": "The dollar is up 3.2% against major currencies over the past year \u2014 a normal drift.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 62.0,
+        "p": 69.4,
         "since": 2016
       },
-      "scale_now": 2.4249
+      "scale_now": 3.2339
     },
     {
       "id": "euro",

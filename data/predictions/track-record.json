@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T17:57:47Z",
+  "generated_at": "2026-12-08T02:52:37Z",
   "since": "2026-06-12T14:20:31Z",
-  "graded": 1009,
-  "coverage": 425,
-  "calibration": 0.7898909811694748,
-  "direction": 0.3732876712328767,
-  "status": 0.9006849315068494,
-  "skill": -0.0013174193334761775,
+  "graded": 1015,
+  "coverage": 427,
+  "calibration": 0.7911330049261084,
+  "direction": 0.37244897959183676,
+  "status": 0.9013605442176871,
+  "skill": -0.0013175808009149304,
   "categories": {
     "banking": {
       "graded": 18,
@@ -25,20 +25,20 @@
       "skill": -0.018884800811976632
     },
     "consumer": {
-      "graded": 56,
+      "graded": 57,
       "coverage": 4,
-      "calibration": 0.9464285714285714,
-      "direction": 0.36538461538461536,
-      "status": 0.8846153846153846,
-      "skill": 0.019593454064872673
+      "calibration": 0.9473684210526315,
+      "direction": 0.3584905660377358,
+      "status": 0.8867924528301887,
+      "skill": 0.015457689640314465
     },
     "economic": {
-      "graded": 209,
-      "coverage": 37,
-      "calibration": 0.7942583732057417,
-      "direction": 0.22674418604651161,
-      "status": 0.8895348837209303,
-      "skill": 1.3632010986697196e-07
+      "graded": 212,
+      "coverage": 38,
+      "calibration": 0.7971698113207547,
+      "direction": 0.22413793103448276,
+      "status": 0.8908045977011494,
+      "skill": 1.3632008555308772e-07
     },
     "energy": {
       "graded": 181,
@@ -49,17 +49,17 @@
       "skill": -0.09723988848076459
     },
     "global": {
-      "graded": 118,
+      "graded": 119,
       "coverage": 75,
-      "calibration": 0.847457627118644,
-      "direction": 0.4883720930232558,
-      "status": 0.9302325581395349,
-      "skill": 0.10331660780644758
+      "calibration": 0.8487394957983193,
+      "direction": 0.5,
+      "status": 0.9318181818181818,
+      "skill": 0.10299795704319503
     },
     "housing": {
-      "graded": 71,
-      "coverage": 11,
-      "calibration": 0.8028169014084507,
+      "graded": 72,
+      "coverage": 12,
+      "calibration": 0.8055555555555556,
       "direction": 0.55,
       "status": 0.9,
       "skill": -0.07008918516941787
