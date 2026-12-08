@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T02:52:07Z",
+  "last_updated": "2026-12-08T23:59:02Z",
   "status": "watch",
   "lenses": [
     {
@@ -17,9 +17,9 @@
         },
         {
           "k": "Euro",
-          "v": "$1.09",
-          "d": "$0.01",
-          "dir": "down"
+          "v": "$1.08",
+          "d": "$0.00",
+          "dir": "up"
         }
       ],
       "sparkline": [
