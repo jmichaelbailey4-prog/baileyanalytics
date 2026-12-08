@@ -2,7 +2,7 @@
   "id": "market-scoreboard",
   "title": "Asset-Class Scoreboard",
   "accent": "#22D3EE",
-  "last_updated": "2026-12-08T02:51:11Z",
+  "last_updated": "2026-12-08T17:28:43Z",
   "status": "neutral",
   "headline_read": "How the major asset classes are moving right now.",
   "recessions": [
@@ -65,8 +65,8 @@
       "series_id": "SP500",
       "observations": [
         {
-          "date": "2016-12-16",
-          "value": "2258.07"
+          "date": "2016-12-20",
+          "value": "2270.76"
         },
         {
           "date": "2017-01-02",
@@ -309,12 +309,8 @@
           "value": "4513.04"
         },
         {
-          "date": "2021-12-03",
-          "value": "4538.43"
-        },
-        {
-          "date": "2021-12-06",
-          "value": "4591.67"
+          "date": "2021-12-07",
+          "value": "4686.75"
         },
         {
           "date": "2021-12-13",
@@ -939,22 +935,6 @@
         {
           "date": "2024-12-02",
           "value": "6047.15"
-        },
-        {
-          "date": "2024-12-03",
-          "value": "6049.88"
-        },
-        {
-          "date": "2024-12-04",
-          "value": "6086.49"
-        },
-        {
-          "date": "2024-12-05",
-          "value": "6075.11"
-        },
-        {
-          "date": "2024-12-06",
-          "value": "6090.27"
         },
         {
           "date": "2024-12-09",
@@ -3031,18 +3011,26 @@
         {
           "date": "2026-12-03",
           "value": "7405.98"
+        },
+        {
+          "date": "2026-12-04",
+          "value": "7297.07"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "7222.54"
         }
       ],
       "latest": {
-        "date": "2026-12-03",
-        "value": "7405.98"
+        "date": "2026-12-07",
+        "value": "7222.54"
       },
       "context": "The benchmark index of 500 large U.S. companies \u2014 the headline gauge of U.S. stocks.",
-      "read": "The S&P 500 is up 8% over the past year, now 7,405.98.",
+      "read": "The S&P 500 is up 5% over the past year, now 7,222.54.",
       "signal_status": "up",
       "value_format": "thousands",
       "percentile": {
-        "p": 95.3,
+        "p": 94.1,
         "since": 2016
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."
@@ -6035,8 +6023,8 @@
       "series_id": "XAUUSD",
       "observations": [
         {
-          "date": "2016-12-07",
-          "value": "1175.00"
+          "date": "2016-12-08",
+          "value": "1169.80"
         },
         {
           "date": "2017-01-03",
@@ -8916,15 +8904,15 @@
         },
         {
           "date": "2026-12-08",
-          "value": "3812.30"
+          "value": "3800.10"
         }
       ],
       "latest": {
         "date": "2026-12-08",
-        "value": "3812.30"
+        "value": "3800.10"
       },
       "context": "Gold (dollars per troy ounce) \u2014 the classic safe-haven asset investors flee to in times of stress. Sourced from Yahoo Finance (COMEX futures).",
-      "read": "Gold is little changed over the past year, now 3,812.30.",
+      "read": "Gold is little changed over the past year, now 3,800.10.",
       "signal_status": "flat",
       "value_format": "thousands",
       "percentile": {

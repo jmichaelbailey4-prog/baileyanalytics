@@ -2,7 +2,7 @@
   "id": "energy-oil-fuels",
   "title": "Oil & Fuels",
   "accent": "#FB923C",
-  "last_updated": "2026-12-03T15:45:43Z",
+  "last_updated": "2026-12-08T17:29:21Z",
   "status": "alert",
   "headline_read": "Fuel costs are spiking \u2014 acute pressure at the pump.",
   "recessions": [
@@ -65,8 +65,8 @@
       "series_id": "EMM_EPMR_PTE_NUS_DPG",
       "observations": [
         {
-          "date": "2016-12-19",
-          "value": "2.264"
+          "date": "2016-12-26",
+          "value": "2.309"
         },
         {
           "date": "2017-01-02",
@@ -1347,21 +1347,25 @@
         {
           "date": "2026-11-30",
           "value": "3.505"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "3.464"
         }
       ],
       "latest": {
-        "date": "2026-11-30",
-        "value": "3.505"
+        "date": "2026-12-07",
+        "value": "3.464"
       },
       "context": "The U.S. average retail price for a gallon of regular gasoline \u2014 the energy cost households feel most directly.",
-      "read": "Gasoline costs are up 15% over the past year \u2014 climbing.",
+      "read": "Gasoline costs are up 16% over the past year \u2014 climbing.",
       "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 77.1,
+        "p": 75.0,
         "since": 2016
       },
-      "scale_now": 14.5051
+      "scale_now": 16.0469
     },
     {
       "id": "diesel",
@@ -1372,8 +1376,8 @@
       "series_id": "EMD_EPD2D_PTE_NUS_DPG",
       "observations": [
         {
-          "date": "2016-12-19",
-          "value": "2.527"
+          "date": "2016-12-26",
+          "value": "2.54"
         },
         {
           "date": "2017-01-02",
@@ -2654,21 +2658,25 @@
         {
           "date": "2026-11-30",
           "value": "5.474"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "5.286"
         }
       ],
       "latest": {
-        "date": "2026-11-30",
-        "value": "5.474"
+        "date": "2026-12-07",
+        "value": "5.286"
       },
       "context": "The U.S. average on-highway diesel price \u2014 the fuel that moves freight, so it feeds into the price of nearly everything.",
-      "read": "Diesel costs have surged 43% over the past year \u2014 acute pressure on households.",
+      "read": "Diesel costs have surged 41% over the past year \u2014 acute pressure on households.",
       "signal_status": "alert",
       "value_format": "decimal",
       "percentile": {
-        "p": 93.8,
+        "p": 91.0,
         "since": 2016
       },
-      "scale_now": 42.887
+      "scale_now": 40.6599
     },
     {
       "id": "crude-production",
