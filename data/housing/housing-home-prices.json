@@ -2,9 +2,9 @@
   "id": "housing-home-prices",
   "title": "Home-Price Stability",
   "accent": "#F472B6",
-  "last_updated": "2026-11-24T22:58:03Z",
-  "status": "ok",
-  "headline_read": "The housing market looks balanced \u2014 prices and sales are steady.",
+  "last_updated": "2026-12-09T19:44:45Z",
+  "status": "watch",
+  "headline_read": "The housing market is shifting \u2014 prices or sales are moving off balance.",
   "recessions": [
     {
       "start": "1948-12-01",
@@ -1192,10 +1192,6 @@
       "series_id": "EXHOSLUSM495S",
       "observations": [
         {
-          "date": "2025-10-01",
-          "value": "4.11"
-        },
-        {
           "date": "2025-11-01",
           "value": "4.09"
         },
@@ -1241,18 +1237,22 @@
         },
         {
           "date": "2026-10-01",
-          "value": "3.75"
+          "value": "3.72"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "3.49"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "3.75"
+        "date": "2026-11-01",
+        "value": "3.49"
       },
       "context": "How many existing homes are selling, in millions at an annual rate \u2014 the market's pulse. A collapse in sales is how a housing freeze shows up first.",
-      "read": "Home sales: down 9% from a year ago.",
-      "signal_status": "ok",
+      "read": "Home sales: down 15% from a year ago \u2014 cooling.",
+      "signal_status": "watch",
       "value_format": "decimal",
-      "scale_now": -8.7591
+      "scale_now": -14.6699
     },
     {
       "id": "median-price",

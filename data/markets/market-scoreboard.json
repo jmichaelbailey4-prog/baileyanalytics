@@ -2,7 +2,7 @@
   "id": "market-scoreboard",
   "title": "Asset-Class Scoreboard",
   "accent": "#22D3EE",
-  "last_updated": "2026-12-08T23:58:02Z",
+  "last_updated": "2026-12-09T19:43:56Z",
   "status": "neutral",
   "headline_read": "How the major asset classes are moving right now.",
   "recessions": [
@@ -65,8 +65,8 @@
       "series_id": "SP500",
       "observations": [
         {
-          "date": "2016-12-20",
-          "value": "2270.76"
+          "date": "2016-12-21",
+          "value": "2265.18"
         },
         {
           "date": "2017-01-02",
@@ -309,8 +309,8 @@
           "value": "4513.04"
         },
         {
-          "date": "2021-12-07",
-          "value": "4686.75"
+          "date": "2021-12-08",
+          "value": "4701.21"
         },
         {
           "date": "2021-12-13",
@@ -3019,18 +3019,22 @@
         {
           "date": "2026-12-07",
           "value": "7222.54"
+        },
+        {
+          "date": "2026-12-08",
+          "value": "7257.08"
         }
       ],
       "latest": {
-        "date": "2026-12-07",
-        "value": "7222.54"
+        "date": "2026-12-08",
+        "value": "7257.08"
       },
       "context": "The benchmark index of 500 large U.S. companies \u2014 the headline gauge of U.S. stocks.",
-      "read": "The S&P 500 is up 5% over the past year, now 7,222.54.",
+      "read": "The S&P 500 is up 6% over the past year, now 7,257.08.",
       "signal_status": "up",
       "value_format": "thousands",
       "percentile": {
-        "p": 94.1,
+        "p": 94.2,
         "since": 2016
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."
@@ -3044,8 +3048,8 @@
       "series_id": "DCOILWTICO",
       "observations": [
         {
-          "date": "2016-12-14",
-          "value": "51.01"
+          "date": "2016-12-21",
+          "value": "51.44"
         },
         {
           "date": "2017-01-02",
@@ -3288,8 +3292,8 @@
           "value": "65.44"
         },
         {
-          "date": "2021-12-06",
-          "value": "69.62"
+          "date": "2021-12-08",
+          "value": "72.43"
         },
         {
           "date": "2021-12-13",
@@ -3914,22 +3918,6 @@
         {
           "date": "2024-12-02",
           "value": "68.35"
-        },
-        {
-          "date": "2024-12-03",
-          "value": "70.15"
-        },
-        {
-          "date": "2024-12-04",
-          "value": "68.81"
-        },
-        {
-          "date": "2024-12-05",
-          "value": "68.58"
-        },
-        {
-          "date": "2024-12-06",
-          "value": "68.58"
         },
         {
           "date": "2024-12-09",
@@ -5998,18 +5986,38 @@
         {
           "date": "2026-12-01",
           "value": "86.72"
+        },
+        {
+          "date": "2026-12-02",
+          "value": "87.39"
+        },
+        {
+          "date": "2026-12-03",
+          "value": "84.71"
+        },
+        {
+          "date": "2026-12-04",
+          "value": "85.15"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "83.58"
+        },
+        {
+          "date": "2026-12-08",
+          "value": "84.21"
         }
       ],
       "latest": {
-        "date": "2026-12-01",
-        "value": "86.72"
+        "date": "2026-12-08",
+        "value": "84.21"
       },
       "context": "West Texas Intermediate, the U.S. benchmark oil price (dollars per barrel) \u2014 a read on energy costs and global demand.",
-      "read": "WTI crude is up 46% over the past year, now 86.72.",
+      "read": "WTI crude is up 43% over the past year, now 84.21.",
       "signal_status": "up",
       "value_format": "decimal",
       "percentile": {
-        "p": 86.4,
+        "p": 83.6,
         "since": 2016
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."
@@ -6023,8 +6031,8 @@
       "series_id": "XAUUSD",
       "observations": [
         {
-          "date": "2016-12-08",
-          "value": "1169.80"
+          "date": "2016-12-09",
+          "value": "1159.40"
         },
         {
           "date": "2017-01-03",
@@ -6267,8 +6275,8 @@
           "value": "1784.30"
         },
         {
-          "date": "2021-12-08",
-          "value": "1785.50"
+          "date": "2021-12-09",
+          "value": "1776.70"
         },
         {
           "date": "2021-12-13",
@@ -8904,19 +8912,23 @@
         },
         {
           "date": "2026-12-08",
-          "value": "3778.10"
+          "value": "3797.10"
+        },
+        {
+          "date": "2026-12-09",
+          "value": "3769.90"
         }
       ],
       "latest": {
-        "date": "2026-12-08",
-        "value": "3778.10"
+        "date": "2026-12-09",
+        "value": "3769.90"
       },
       "context": "Gold (dollars per troy ounce) \u2014 the classic safe-haven asset investors flee to in times of stress. Sourced from Yahoo Finance (COMEX futures).",
-      "read": "Gold is down 10% over the past year, now 3,778.10.",
+      "read": "Gold is down 11% over the past year, now 3,769.90.",
       "signal_status": "down",
       "value_format": "thousands",
       "percentile": {
-        "p": 88.4,
+        "p": 88.2,
         "since": 2016
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."

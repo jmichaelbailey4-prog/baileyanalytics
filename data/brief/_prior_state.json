@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-07T17:57:47Z",
+  "captured_at": "2026-12-09T19:46:34Z",
   "statuses": {
     "recession-watch": "ok",
     "cost-of-money": "watch",
@@ -26,7 +26,7 @@
     "energy-natural-gas": "ok",
     "energy-electricity": "ok",
     "energy-commodities": "elevated",
-    "housing-home-prices": "ok",
+    "housing-home-prices": "watch",
     "housing-affordability": "elevated",
     "housing-supply-construction": "watch",
     "housing-rent-shelter": "ok",

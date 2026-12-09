@@ -2,7 +2,7 @@
   "id": "energy-natural-gas",
   "title": "Natural Gas",
   "accent": "#60A5FA",
-  "last_updated": "2026-12-04T06:37:13Z",
+  "last_updated": "2026-12-09T19:44:37Z",
   "status": "ok",
   "headline_read": "Natural gas costs are stable or easing.",
   "recessions": [
@@ -65,12 +65,8 @@
       "series_id": "RNGWHHD",
       "observations": [
         {
-          "date": "2023-04-26",
-          "value": "2.19"
-        },
-        {
-          "date": "2023-05-01",
-          "value": "2.24"
+          "date": "2023-05-03",
+          "value": "2.01"
         },
         {
           "date": "2023-05-08",
@@ -403,22 +399,6 @@
         {
           "date": "2024-12-02",
           "value": "3.05"
-        },
-        {
-          "date": "2024-12-03",
-          "value": "2.94"
-        },
-        {
-          "date": "2024-12-04",
-          "value": "2.75"
-        },
-        {
-          "date": "2024-12-05",
-          "value": "2.95"
-        },
-        {
-          "date": "2024-12-06",
-          "value": "2.83"
         },
         {
           "date": "2024-12-09",
@@ -2395,21 +2375,41 @@
         {
           "date": "2026-12-01",
           "value": "3.14"
+        },
+        {
+          "date": "2026-12-02",
+          "value": "3.1"
+        },
+        {
+          "date": "2026-12-03",
+          "value": "2.84"
+        },
+        {
+          "date": "2026-12-04",
+          "value": "2.54"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "2.54"
+        },
+        {
+          "date": "2026-12-08",
+          "value": "3.09"
         }
       ],
       "latest": {
-        "date": "2026-12-01",
-        "value": "3.14"
+        "date": "2026-12-08",
+        "value": "3.09"
       },
       "context": "The U.S. benchmark natural-gas price ($/MMBtu) \u2014 it drives home heating bills and a large share of electricity generation cost.",
-      "read": "Natural gas costs have fallen 38% over the past year \u2014 relief for households.",
+      "read": "Natural gas costs have fallen 40% over the past year \u2014 relief for households.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 73.0,
+        "p": 68.1,
         "since": 2023
       },
-      "scale_now": -38.189
+      "scale_now": -40.4624
     },
     {
       "id": "gas-storage",

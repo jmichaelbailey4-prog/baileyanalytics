@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-11-25T16:33:20Z",
+  "last_updated": "2026-12-09T19:44:45Z",
   "status": "watch",
   "lenses": [
     {
       "id": "housing-home-prices",
       "title": "Home-Price Stability",
       "accent": "#F472B6",
-      "status": "ok",
-      "headline_read": "The housing market looks balanced \u2014 prices and sales are steady.",
+      "status": "watch",
+      "headline_read": "The housing market is shifting \u2014 prices or sales are moving off balance.",
       "key_stats": [
         {
           "k": "Case-Shiller",
@@ -15,8 +15,8 @@
         },
         {
           "k": "Home sales",
-          "v": "3.75M",
-          "d": "0.22M",
+          "v": "3.49M",
+          "d": "0.23M",
           "dir": "down"
         }
       ],
@@ -72,9 +72,9 @@
       "key_stats": [
         {
           "k": "Affordability",
-          "v": "100.70",
-          "d": "4.50",
-          "dir": "down"
+          "v": "104.30",
+          "d": "2.90",
+          "dir": "up"
         },
         {
           "k": "Debt service",
@@ -84,7 +84,6 @@
         }
       ],
       "sparkline": [
-        107.3,
         109.1,
         111.4,
         116.6,
@@ -96,7 +95,8 @@
         102.7,
         103.7,
         105.2,
-        100.7
+        101.4,
+        104.3
       ]
     },
     {
