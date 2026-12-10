@@ -2,7 +2,7 @@
   "id": "cost-of-money",
   "title": "The Cost of Money",
   "accent": "#34D399",
-  "last_updated": "2026-12-08T23:57:56Z",
+  "last_updated": "2026-12-10T03:59:20Z",
   "status": "watch",
   "headline_read": "Borrowing is still expensive \u2014 rates remain elevated.",
   "recessions": [
@@ -1732,8 +1732,8 @@
       "series_id": "DGS10",
       "observations": [
         {
-          "date": "1962-12-04",
-          "value": "3.94"
+          "date": "1962-12-05",
+          "value": "3.93"
         },
         {
           "date": "1963-01-01",
@@ -2520,8 +2520,8 @@
           "value": "1.80"
         },
         {
-          "date": "2011-12-07",
-          "value": "2.02"
+          "date": "2011-12-08",
+          "value": "1.99"
         },
         {
           "date": "2012-01-02",
@@ -3004,8 +3004,8 @@
           "value": "1.43"
         },
         {
-          "date": "2021-12-07",
-          "value": "1.48"
+          "date": "2021-12-08",
+          "value": "1.52"
         },
         {
           "date": "2021-12-13",
@@ -5714,10 +5714,14 @@
         {
           "date": "2026-12-07",
           "value": "5.01"
+        },
+        {
+          "date": "2026-12-08",
+          "value": "5.01"
         }
       ],
       "latest": {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "value": "5.01"
       },
       "context": "The yield on 10-year U.S. government debt \u2014 the benchmark that drives mortgage rates and long-term borrowing costs across the economy.",
@@ -5739,8 +5743,8 @@
       "series_id": "DGS2",
       "observations": [
         {
-          "date": "1977-02-08",
-          "value": "6.060"
+          "date": "1977-02-09",
+          "value": "6.010"
         },
         {
           "date": "1977-04-01",
@@ -6299,8 +6303,8 @@
           "value": "0.24"
         },
         {
-          "date": "2011-12-07",
-          "value": "0.24"
+          "date": "2011-12-08",
+          "value": "0.22"
         },
         {
           "date": "2012-01-02",
@@ -6783,8 +6787,8 @@
           "value": "0.56"
         },
         {
-          "date": "2021-12-07",
-          "value": "0.70"
+          "date": "2021-12-08",
+          "value": "0.68"
         },
         {
           "date": "2021-12-13",
@@ -9493,21 +9497,25 @@
         {
           "date": "2026-12-07",
           "value": "4.79"
+        },
+        {
+          "date": "2026-12-08",
+          "value": "4.83"
         }
       ],
       "latest": {
-        "date": "2026-12-07",
-        "value": "4.79"
+        "date": "2026-12-08",
+        "value": "4.83"
       },
       "context": "The yield on 2-year government debt \u2014 closely tied to where investors expect the Fed to set rates over the next couple of years.",
-      "read": "The 2-year Treasury yield is 4.79% \u2014 above the comfortable range for borrowers.",
+      "read": "The 2-year Treasury yield is 4.83% \u2014 above the comfortable range for borrowers.",
       "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 53.1,
+        "p": 53.7,
         "since": 1977
       },
-      "scale_now": 4.79
+      "scale_now": 4.83
     },
     {
       "id": "rate-expectations",
@@ -9518,8 +9526,8 @@
       "series_id": "DGS2_FEDFUNDS_SPREAD",
       "observations": [
         {
-          "date": "1977-02-08",
-          "value": "1.38"
+          "date": "1977-02-09",
+          "value": "1.33"
         },
         {
           "date": "1977-04-01",
@@ -10078,8 +10086,8 @@
           "value": "0.17"
         },
         {
-          "date": "2011-12-07",
-          "value": "0.17"
+          "date": "2011-12-08",
+          "value": "0.15"
         },
         {
           "date": "2012-01-03",
@@ -10562,8 +10570,8 @@
           "value": "0.48"
         },
         {
-          "date": "2021-12-07",
-          "value": "0.62"
+          "date": "2021-12-08",
+          "value": "0.60"
         },
         {
           "date": "2021-12-13",
@@ -13180,18 +13188,22 @@
         {
           "date": "2026-12-07",
           "value": "0.91"
+        },
+        {
+          "date": "2026-12-08",
+          "value": "0.95"
         }
       ],
       "latest": {
-        "date": "2026-12-07",
-        "value": "0.91"
+        "date": "2026-12-08",
+        "value": "0.95"
       },
       "context": "The 2-year Treasury yield minus the Fed's current policy rate \u2014 the bond market's verdict on where the Fed goes next. Well below zero means markets are pricing rate cuts; above zero, hikes. Computed from the two series charted above.",
-      "read": "The 2-year yield is 0.91 points above the Fed's rate \u2014 markets are pricing rate hikes ahead.",
+      "read": "The 2-year yield is 0.95 points above the Fed's rate \u2014 markets are pricing rate hikes ahead.",
       "signal_status": "info",
       "value_format": "decimal",
       "percentile": {
-        "p": 80.6,
+        "p": 82.2,
         "since": 1977
       },
       "no_severity_reason": "Whether markets expect cuts or hikes isn't itself good or bad \u2014 it's the bond market's forecast, shown for context."
