@@ -2,7 +2,7 @@
   "id": "recession-watch",
   "title": "Recession Watch",
   "accent": "#F87171",
-  "last_updated": "2026-12-10T03:59:20Z",
+  "last_updated": "2026-12-10T21:39:25Z",
   "status": "ok",
   "headline_read": "The economy looks steady \u2014 no major recession signals right now.",
   "recessions": [
@@ -5434,8 +5434,8 @@
       "series_id": "ICSA",
       "observations": [
         {
-          "date": "1967-07-08",
-          "value": "240000"
+          "date": "1967-07-15",
+          "value": "241000"
         },
         {
           "date": "1967-10-07",
@@ -6146,8 +6146,8 @@
           "value": "405000"
         },
         {
-          "date": "2011-12-03",
-          "value": "387000"
+          "date": "2011-12-10",
+          "value": "368000"
         },
         {
           "date": "2012-01-07",
@@ -7668,21 +7668,25 @@
         {
           "date": "2026-11-28",
           "value": "181000"
+        },
+        {
+          "date": "2026-12-05",
+          "value": "193000.0"
         }
       ],
       "latest": {
-        "date": "2026-11-28",
-        "value": "181000"
+        "date": "2026-12-05",
+        "value": "193000.0"
       },
       "context": "How many people filed for unemployment benefits last week \u2014 the freshest read on layoffs. A sustained climb is one of the earliest signs of a weakening economy.",
-      "read": "Initial jobless claims are low at 181,000 \u2014 employers aren't shedding workers.",
+      "read": "Initial jobless claims are low at 193,000 \u2014 employers aren't shedding workers.",
       "signal_status": "ok",
       "value_format": "thousands",
       "percentile": {
-        "p": 0.2,
+        "p": 1.8,
         "since": 1967
       },
-      "scale_now": 181000.0
+      "scale_now": 193000.0
     },
     {
       "id": "unemployment",

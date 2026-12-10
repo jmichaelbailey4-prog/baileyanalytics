@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-10T04:02:14Z",
+  "captured_at": "2026-12-10T21:41:33Z",
   "statuses": {
     "recession-watch": "ok",
     "cost-of-money": "watch",
@@ -8,6 +8,8 @@
     "fiscal-health": "elevated",
     "consumer-spending": "ok",
     "consumer-credit": "watch",
+    "consumer-income-savings": "watch",
+    "consumer-sentiment": "alert",
     "bank-asset-quality": "ok",
     "bank-profitability": "ok",
     "bank-capital-solvency": "ok",
@@ -28,7 +30,6 @@
     "housing-affordability": "elevated",
     "housing-supply-construction": "watch",
     "housing-rent-shelter": "ok",
-    "global-dollar-currencies": "ok",
     "global-growth": "ok",
     "global-trade-supply": "elevated",
     "global-uncertainty": "elevated"

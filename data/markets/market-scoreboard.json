@@ -2,7 +2,7 @@
   "id": "market-scoreboard",
   "title": "Asset-Class Scoreboard",
   "accent": "#22D3EE",
-  "last_updated": "2026-12-10T03:59:25Z",
+  "last_updated": "2026-12-10T21:39:32Z",
   "status": "neutral",
   "headline_read": "How the major asset classes are moving right now.",
   "recessions": [
@@ -65,8 +65,8 @@
       "series_id": "SP500",
       "observations": [
         {
-          "date": "2016-12-21",
-          "value": "2265.18"
+          "date": "2016-12-22",
+          "value": "2260.96"
         },
         {
           "date": "2017-01-02",
@@ -309,8 +309,8 @@
           "value": "4513.04"
         },
         {
-          "date": "2021-12-08",
-          "value": "4701.21"
+          "date": "2021-12-09",
+          "value": "4667.45"
         },
         {
           "date": "2021-12-13",
@@ -3023,14 +3023,18 @@
         {
           "date": "2026-12-08",
           "value": "7257.08"
+        },
+        {
+          "date": "2026-12-09",
+          "value": "7258.07"
         }
       ],
       "latest": {
-        "date": "2026-12-08",
-        "value": "7257.08"
+        "date": "2026-12-09",
+        "value": "7258.07"
       },
       "context": "The benchmark index of 500 large U.S. companies \u2014 the headline gauge of U.S. stocks.",
-      "read": "The S&P 500 is up 6% over the past year, now 7,257.08.",
+      "read": "The S&P 500 is up 6% over the past year, now 7,258.07.",
       "signal_status": "up",
       "value_format": "thousands",
       "percentile": {
@@ -6031,8 +6035,8 @@
       "series_id": "XAUUSD",
       "observations": [
         {
-          "date": "2016-12-09",
-          "value": "1159.40"
+          "date": "2016-12-12",
+          "value": "1163.50"
         },
         {
           "date": "2017-01-03",
@@ -8920,19 +8924,19 @@
         },
         {
           "date": "2026-12-10",
-          "value": "3805.20"
+          "value": "3708.20"
         }
       ],
       "latest": {
         "date": "2026-12-10",
-        "value": "3805.20"
+        "value": "3708.20"
       },
       "context": "Gold (dollars per troy ounce) \u2014 the classic safe-haven asset investors flee to in times of stress. Sourced from Yahoo Finance (COMEX futures).",
-      "read": "Gold is little changed over the past year, now 3,805.20.",
-      "signal_status": "flat",
+      "read": "Gold is down 12% over the past year, now 3,708.20.",
+      "signal_status": "down",
       "value_format": "thousands",
       "percentile": {
-        "p": 88.5,
+        "p": 88.0,
         "since": 2016
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."

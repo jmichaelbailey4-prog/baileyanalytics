@@ -1,70 +1,7 @@
 {
-  "last_updated": "2026-12-08T23:59:02Z",
-  "status": "watch",
+  "last_updated": "2026-12-10T21:40:41Z",
+  "status": "elevated",
   "lenses": [
-    {
-      "id": "global-dollar-currencies",
-      "title": "The Dollar & Currencies",
-      "accent": "#38BDF8",
-      "status": "ok",
-      "headline_read": "Currency markets are calm \u2014 the dollar is near where it was a year ago.",
-      "key_stats": [
-        {
-          "k": "Dollar YoY",
-          "v": "3.23%",
-          "d": "0.03%",
-          "dir": "down"
-        },
-        {
-          "k": "Euro",
-          "v": "$1.08",
-          "d": "$0.00",
-          "dir": "up"
-        }
-      ],
-      "sparkline": [
-        0.33962,
-        0.39677,
-        0.29457,
-        0.40127,
-        0.21546,
-        0.94279,
-        0.74542,
-        0.58159,
-        0.58356,
-        0.18736,
-        0.36924,
-        0.33071,
-        0.31893,
-        0.66673,
-        0.85057,
-        1.09341,
-        0.37342,
-        0.23042,
-        -0.06669,
-        -0.01535,
-        -0.36923,
-        -0.15506,
-        0.40556,
-        0.3,
-        1.46623,
-        1.39187,
-        1.44252,
-        1.15252,
-        1.34965,
-        1.50909,
-        1.42165,
-        1.74159,
-        1.94543,
-        2.35864,
-        2.42489,
-        2.7666,
-        2.60544,
-        3.04621,
-        3.26393,
-        3.23392
-      ]
-    },
     {
       "id": "global-growth",
       "title": "Global Growth",

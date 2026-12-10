@@ -2,7 +2,7 @@
   "id": "energy-commodities",
   "title": "Commodities & Materials",
   "accent": "#A3E635",
-  "last_updated": "2026-12-02T00:45:55Z",
+  "last_updated": "2026-12-10T21:40:14Z",
   "status": "elevated",
   "headline_read": "Commodity and food costs are well above last year.",
   "recessions": [
@@ -2790,21 +2790,25 @@
         {
           "date": "2026-10-01",
           "value": "."
+        },
+        {
+          "date": "2026-11-01",
+          "value": "3.05556"
         }
       ],
       "latest": {
-        "date": "2026-09-01",
-        "value": "1.76554"
+        "date": "2026-11-01",
+        "value": "3.05556"
       },
       "context": "What U.S. shoppers actually pay at the grocery store (CPI food at home) versus a year ago \u2014 the household-facing counterpart to the global commodity index above. The two can diverge for months: commodity spikes reach shelves slowly, if at all.",
-      "read": "Grocery prices costs are rising 1.8% a year.",
-      "signal_status": "ok",
+      "read": "Grocery prices costs are rising 3.1% a year \u2014 climbing.",
+      "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 36.7,
+        "p": 57.1,
         "since": 1953
       },
-      "scale_now": 1.7655
+      "scale_now": 3.0556
     },
     {
       "id": "copper",

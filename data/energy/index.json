@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T19:44:37Z",
+  "last_updated": "2026-12-10T21:40:14Z",
   "status": "elevated",
   "lenses": [
     {
@@ -80,8 +80,8 @@
         },
         {
           "k": "Gas storage",
-          "v": "3,834 Bcf",
-          "d": "24 Bcf",
+          "v": "3,811 Bcf",
+          "d": "23 Bcf",
           "dir": "down"
         }
       ],
@@ -206,9 +206,9 @@
         },
         {
           "k": "Groceries",
-          "v": "1.77%",
-          "d": "0.36%",
-          "dir": "down"
+          "v": "3.06%",
+          "d": "1.29%",
+          "dir": "up"
         }
       ],
       "sparkline": [

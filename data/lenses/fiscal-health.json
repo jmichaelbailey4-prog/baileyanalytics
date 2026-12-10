@@ -2,7 +2,7 @@
   "id": "fiscal-health",
   "title": "Fiscal Health",
   "accent": "#A78BFA",
-  "last_updated": "2026-11-25T16:30:34Z",
+  "last_updated": "2026-12-10T21:39:25Z",
   "status": "elevated",
   "headline_read": "The U.S. is borrowing heavily \u2014 debt and interest costs are climbing.",
   "recessions": [
@@ -2262,21 +2262,25 @@
         {
           "date": "2026-10-01",
           "value": "2.11"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "2.12"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "2.11"
+        "date": "2026-11-01",
+        "value": "2.12"
       },
       "context": "How much the government borrowed over the past 12 months, from the monthly Treasury statement. The rolling year smooths out tax season \u2014 this is the number the 'deficit debate' is actually about.",
       "read": "The U.S. has borrowed $2.1 trillion over the past year \u2014 heavy borrowing for a growing economy.",
       "signal_status": "elevated",
       "value_format": "decimal",
       "percentile": {
-        "p": 94.8,
+        "p": 95.0,
         "since": 1981
       },
-      "scale_now": 2.11
+      "scale_now": 2.12
     },
     {
       "id": "interest-burden",
