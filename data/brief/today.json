@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:41:33Z",
+  "generated_at": "2026-12-11T06:29:24Z",
   "transitions": [],
   "top_moves": [
     {
@@ -512,6 +512,14 @@
       "headline": "The rental market is balanced \u2014 rents are behaving."
     },
     {
+      "lens_id": "global-dollar-currencies",
+      "lens_title": "The Dollar & Currencies",
+      "category": "global",
+      "href": "/dashboards/global/dollar-currencies.html",
+      "status": "ok",
+      "headline": "Currency markets are calm \u2014 the dollar is near where it was a year ago."
+    },
+    {
       "lens_id": "global-growth",
       "lens_title": "Global Growth",
       "category": "global",
@@ -537,17 +545,17 @@
     }
   ],
   "status_counts": {
-    "ok": 12,
+    "ok": 13,
     "watch": 10,
     "elevated": 5,
     "alert": 3,
     "neutral": 2
   },
   "verdict": {
-    "status": "elevated",
-    "shape": "spreading-stress",
-    "sentence": "Stress is spreading: energy and commodity costs are squeezing budgets, the core economy is under real strain, and household finances are stretched thin; banks are solid.",
-    "short": "Stress is spreading \u2014 energy and commodity costs are squeezing budgets."
+    "status": "watch",
+    "shape": "contained-pressure",
+    "sentence": "Most of the economy is on solid footing \u2014 banks are solid \u2014 but energy and commodity costs are squeezing budgets and the core economy is under real strain.",
+    "short": "Holding up, but energy and commodity costs are squeezing budgets."
   },
   "watching": [
     {
@@ -792,9 +800,9 @@
     {
       "category": "global",
       "title": "Global Economy",
-      "status": "elevated",
+      "status": "watch",
       "href": "/dashboards/global/",
-      "sentence": "The global backdrop is turning hostile."
+      "sentence": "The global backdrop is mostly quiet, but risks are ticking up."
     }
   ],
   "synthesis": {
