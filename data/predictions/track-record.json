@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T06:29:24Z",
+  "generated_at": "2026-12-11T22:42:42Z",
   "since": "2026-06-12T14:20:31Z",
-  "graded": 1040,
-  "coverage": 439,
-  "calibration": 0.7865384615384615,
-  "direction": 0.37271214642262895,
-  "status": 0.9018302828618968,
-  "skill": -0.0013016129312184432,
+  "graded": 1046,
+  "coverage": 441,
+  "calibration": 0.7868068833652008,
+  "direction": 0.371900826446281,
+  "status": 0.8991735537190083,
+  "skill": -0.0013021855875090527,
   "categories": {
     "banking": {
       "graded": 18,
@@ -17,12 +17,12 @@
       "skill": 0.07094232351694352
     },
     "business": {
-      "graded": 57,
-      "coverage": 11,
-      "calibration": 0.8771929824561403,
-      "direction": 0.30434782608695654,
-      "status": 0.9347826086956522,
-      "skill": -0.018884800811976632
+      "graded": 61,
+      "coverage": 12,
+      "calibration": 0.8852459016393442,
+      "direction": 0.30612244897959184,
+      "status": 0.8979591836734694,
+      "skill": -0.023510031919744767
     },
     "consumer": {
       "graded": 58,
@@ -33,12 +33,12 @@
       "skill": 0.014406736797363484
     },
     "economic": {
-      "graded": 216,
+      "graded": 217,
       "coverage": 38,
-      "calibration": 0.7916666666666666,
-      "direction": 0.2303370786516854,
-      "status": 0.8932584269662921,
-      "skill": 5.9137505115103295e-08
+      "calibration": 0.7880184331797235,
+      "direction": 0.22905027932960895,
+      "status": 0.8938547486033519,
+      "skill": 5.82039140217816e-08
     },
     "energy": {
       "graded": 188,
@@ -65,9 +65,9 @@
       "skill": -0.0700886617742782
     },
     "markets": {
-      "graded": 305,
-      "coverage": 198,
-      "calibration": 0.760655737704918,
+      "graded": 306,
+      "coverage": 199,
+      "calibration": 0.761437908496732,
       "direction": 0.4205607476635514,
       "status": 0.9626168224299065,
       "skill": 0.028599079763001356

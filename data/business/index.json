@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T15:45:52Z",
+  "last_updated": "2026-12-11T22:42:03Z",
   "status": "watch",
   "lenses": [
     {
@@ -69,24 +69,23 @@
       "id": "business-formation",
       "title": "Business Formation",
       "accent": "#38BDF8",
-      "status": "watch",
-      "headline_read": "Business formation is losing steam.",
+      "status": "elevated",
+      "headline_read": "Business formation is contracting \u2014 fewer new firms are being started.",
       "key_stats": [
         {
           "k": "Applications",
-          "v": "-1.00%",
-          "d": "4.90%",
+          "v": "-6.20%",
+          "d": "5.20%",
           "dir": "down"
         },
         {
           "k": "High-propensity",
-          "v": "3.20%",
-          "d": "1.40%",
+          "v": "-0.10%",
+          "d": "3.30%",
           "dir": "down"
         }
       ],
       "sparkline": [
-        12.4,
         11.3,
         11.5,
         9.8,
@@ -113,8 +112,8 @@
         12.0,
         10.1,
         20.0,
-        17.7,
-        21.0,
+        17.5,
+        22.4,
         7.5,
         36.8,
         14.8,
@@ -124,8 +123,9 @@
         15.0,
         22.3,
         10.6,
-        3.9,
-        -1.0
+        3.6,
+        -1.0,
+        -6.2
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-11T06:29:24Z",
+  "captured_at": "2026-12-11T22:42:43Z",
   "statuses": {
     "recession-watch": "ok",
     "cost-of-money": "watch",
@@ -15,7 +15,7 @@
     "bank-capital-solvency": "ok",
     "bank-concentrations-funding": "watch",
     "business-profitability": "ok",
-    "business-formation": "watch",
+    "business-formation": "elevated",
     "business-investment": "ok",
     "business-credit": "watch",
     "market-risk-sentiment": "watch",

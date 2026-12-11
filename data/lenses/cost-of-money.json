@@ -2,7 +2,7 @@
   "id": "cost-of-money",
   "title": "The Cost of Money",
   "accent": "#34D399",
-  "last_updated": "2026-12-10T21:39:25Z",
+  "last_updated": "2026-12-11T22:41:09Z",
   "status": "watch",
   "headline_read": "Borrowing is still expensive \u2014 rates remain elevated.",
   "recessions": [
@@ -1732,8 +1732,8 @@
       "series_id": "DGS10",
       "observations": [
         {
-          "date": "1962-12-06",
-          "value": "3.92"
+          "date": "1962-12-07",
+          "value": "3.91"
         },
         {
           "date": "1963-01-01",
@@ -2520,8 +2520,8 @@
           "value": "1.80"
         },
         {
-          "date": "2011-12-09",
-          "value": "2.07"
+          "date": "2011-12-12",
+          "value": "2.03"
         },
         {
           "date": "2012-01-02",
@@ -3004,8 +3004,8 @@
           "value": "1.43"
         },
         {
-          "date": "2021-12-09",
-          "value": "1.49"
+          "date": "2021-12-10",
+          "value": "1.48"
         },
         {
           "date": "2021-12-13",
@@ -5722,21 +5722,25 @@
         {
           "date": "2026-12-09",
           "value": "4.92"
+        },
+        {
+          "date": "2026-12-10",
+          "value": "4.93"
         }
       ],
       "latest": {
-        "date": "2026-12-09",
-        "value": "4.92"
+        "date": "2026-12-10",
+        "value": "4.93"
       },
       "context": "The yield on 10-year U.S. government debt \u2014 the benchmark that drives mortgage rates and long-term borrowing costs across the economy.",
-      "read": "The 10-year Treasury yield is 4.92% \u2014 above the comfortable range for borrowers.",
+      "read": "The 10-year Treasury yield is 4.93% \u2014 above the comfortable range for borrowers.",
       "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
         "p": 44.6,
         "since": 1962
       },
-      "scale_now": 4.92
+      "scale_now": 4.93
     },
     {
       "id": "treasury-2y",
@@ -5747,8 +5751,8 @@
       "series_id": "DGS2",
       "observations": [
         {
-          "date": "1977-02-10",
-          "value": "6.040"
+          "date": "1977-02-11",
+          "value": "6.020"
         },
         {
           "date": "1977-04-01",
@@ -6307,8 +6311,8 @@
           "value": "0.24"
         },
         {
-          "date": "2011-12-09",
-          "value": "0.22"
+          "date": "2011-12-12",
+          "value": "0.24"
         },
         {
           "date": "2012-01-02",
@@ -6791,8 +6795,8 @@
           "value": "0.56"
         },
         {
-          "date": "2021-12-09",
-          "value": "0.70"
+          "date": "2021-12-10",
+          "value": "0.67"
         },
         {
           "date": "2021-12-13",
@@ -9509,10 +9513,14 @@
         {
           "date": "2026-12-09",
           "value": "4.78"
+        },
+        {
+          "date": "2026-12-10",
+          "value": "4.78"
         }
       ],
       "latest": {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "value": "4.78"
       },
       "context": "The yield on 2-year government debt \u2014 closely tied to where investors expect the Fed to set rates over the next couple of years.",
@@ -9534,8 +9542,8 @@
       "series_id": "DGS2_FEDFUNDS_SPREAD",
       "observations": [
         {
-          "date": "1977-02-10",
-          "value": "1.36"
+          "date": "1977-02-11",
+          "value": "1.34"
         },
         {
           "date": "1977-04-01",
@@ -10094,8 +10102,8 @@
           "value": "0.17"
         },
         {
-          "date": "2011-12-09",
-          "value": "0.15"
+          "date": "2011-12-12",
+          "value": "0.17"
         },
         {
           "date": "2012-01-03",
@@ -10578,8 +10586,8 @@
           "value": "0.48"
         },
         {
-          "date": "2021-12-09",
-          "value": "0.62"
+          "date": "2021-12-10",
+          "value": "0.59"
         },
         {
           "date": "2021-12-13",
@@ -13204,10 +13212,14 @@
         {
           "date": "2026-12-09",
           "value": "0.90"
+        },
+        {
+          "date": "2026-12-10",
+          "value": "0.90"
         }
       ],
       "latest": {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "value": "0.90"
       },
       "context": "The 2-year Treasury yield minus the Fed's current policy rate \u2014 the bond market's verdict on where the Fed goes next. Well below zero means markets are pricing rate cuts; above zero, hikes. Computed from the two series charted above.",

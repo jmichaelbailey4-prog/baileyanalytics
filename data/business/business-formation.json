@@ -2,9 +2,9 @@
   "id": "business-formation",
   "title": "Business Formation",
   "accent": "#38BDF8",
-  "last_updated": "2026-11-12T20:42:35Z",
-  "status": "watch",
-  "headline_read": "Business formation is losing steam.",
+  "last_updated": "2026-12-11T22:42:03Z",
+  "status": "elevated",
+  "headline_read": "Business formation is contracting \u2014 fewer new firms are being started.",
   "recessions": [
     {
       "start": "1948-12-01",
@@ -838,11 +838,11 @@
         },
         {
           "date": "2025-10-01",
-          "value": "17.7"
+          "value": "17.5"
         },
         {
           "date": "2025-11-01",
-          "value": "21.0"
+          "value": "22.4"
         },
         {
           "date": "2025-12-01",
@@ -882,26 +882,30 @@
         },
         {
           "date": "2026-09-01",
-          "value": "3.9"
+          "value": "3.6"
         },
         {
           "date": "2026-10-01",
           "value": "-1.0"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "-6.2"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "-1.0"
+        "date": "2026-11-01",
+        "value": "-6.2"
       },
       "context": "How fast new business applications are growing versus a year ago (Census Business Formation Statistics \u2014 roughly half a million applications a month). Falling applications mean fading dynamism.",
-      "read": "Business applications are down 1.0% from a year ago \u2014 shrinking.",
-      "signal_status": "watch",
+      "read": "Business applications are down 6.2% from a year ago \u2014 contracting sharply.",
+      "signal_status": "elevated",
       "value_format": "decimal",
       "percentile": {
-        "p": 28.1,
+        "p": 12.5,
         "since": 2005
       },
-      "scale_now": -1.0
+      "scale_now": -6.2
     },
     {
       "id": "high-propensity",
@@ -1689,7 +1693,7 @@
         },
         {
           "date": "2025-11-01",
-          "value": "1.7"
+          "value": "2.3"
         },
         {
           "date": "2025-12-01",
@@ -1729,26 +1733,30 @@
         },
         {
           "date": "2026-09-01",
-          "value": "4.6"
+          "value": "4.5"
         },
         {
           "date": "2026-10-01",
           "value": "3.2"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "-0.1"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "3.2"
+        "date": "2026-11-01",
+        "value": "-0.1"
       },
       "context": "Growth in applications with characteristics that make them likely to become employer businesses \u2014 the quality signal inside the headline count.",
-      "read": "High-propensity applications are growing 3.2% a year.",
-      "signal_status": "ok",
+      "read": "High-propensity applications are down 0.1% from a year ago \u2014 shrinking.",
+      "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 62.9,
+        "p": 44.0,
         "since": 2005
       },
-      "scale_now": 3.2
+      "scale_now": -0.1
     },
     {
       "id": "hp-share",
@@ -2552,7 +2560,7 @@
         },
         {
           "date": "2025-11-01",
-          "value": "26.5"
+          "value": "26.3"
         },
         {
           "date": "2025-12-01",
@@ -2597,18 +2605,22 @@
         {
           "date": "2026-10-01",
           "value": "28.8"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "28.0"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "28.8"
+        "date": "2026-11-01",
+        "value": "28.0"
       },
       "context": "What fraction of all business applications look likely to become employers \u2014 formation quality over time. It ran near half before the pandemic-era boom in solo ventures pushed it below a third.",
-      "read": "The high-propensity share of applications is 28.8%, up 1.2 points from a year ago.",
+      "read": "The high-propensity share of applications is 28.0%, up 1.7 points from a year ago.",
       "signal_status": "info",
       "value_format": "decimal",
       "percentile": {
-        "p": 3.7,
+        "p": 3.0,
         "since": 2004
       },
       "no_severity_reason": "A descriptive level shown for context \u2014 neither a high nor a low reading is simply good or bad."

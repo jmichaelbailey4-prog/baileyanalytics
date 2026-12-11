@@ -2,7 +2,7 @@
   "id": "market-risk-sentiment",
   "title": "Risk Sentiment",
   "accent": "#FB7185",
-  "last_updated": "2026-12-10T21:39:32Z",
+  "last_updated": "2026-12-11T22:41:15Z",
   "status": "watch",
   "headline_read": "A few cracks are showing \u2014 sentiment is no longer all calm.",
   "recessions": [
@@ -65,8 +65,8 @@
       "series_id": "VIXCLS",
       "observations": [
         {
-          "date": "1990-07-12",
-          "value": "17.06"
+          "date": "1990-07-13",
+          "value": "17.09"
         },
         {
           "date": "1990-10-01",
@@ -409,8 +409,8 @@
           "value": "45.45"
         },
         {
-          "date": "2011-12-09",
-          "value": "26.38"
+          "date": "2011-12-12",
+          "value": "25.67"
         },
         {
           "date": "2012-01-02",
@@ -893,8 +893,8 @@
           "value": "31.12"
         },
         {
-          "date": "2021-12-09",
-          "value": "21.58"
+          "date": "2021-12-10",
+          "value": "18.69"
         },
         {
           "date": "2021-12-13",
@@ -3611,21 +3611,25 @@
         {
           "date": "2026-12-09",
           "value": "20.73"
+        },
+        {
+          "date": "2026-12-10",
+          "value": "26.23"
         }
       ],
       "latest": {
-        "date": "2026-12-09",
-        "value": "20.73"
+        "date": "2026-12-10",
+        "value": "26.23"
       },
       "context": "The market's 'fear gauge' \u2014 the expected volatility of the S&P 500 over the coming month. It spikes when investors are scared and falls when calm.",
-      "read": "The VIX is at 20.7 \u2014 some nervousness, but not panic.",
+      "read": "The VIX is at 26.2 \u2014 some nervousness, but not panic.",
       "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 66.6,
+        "p": 85.8,
         "since": 1990
       },
-      "scale_now": 20.73
+      "scale_now": 26.23
     },
     {
       "id": "hy-spread",
@@ -6050,21 +6054,25 @@
         {
           "date": "2026-12-09",
           "value": "3.65"
+        },
+        {
+          "date": "2026-12-10",
+          "value": "3.76"
         }
       ],
       "latest": {
-        "date": "2026-12-09",
-        "value": "3.65"
+        "date": "2026-12-10",
+        "value": "3.76"
       },
       "context": "The extra yield investors demand to hold risky 'junk' corporate bonds over Treasuries. It widens when markets fear defaults \u2014 an early stress signal. Note: FRED serves only a rolling ~3-year window of this ICE BofA series, so its chart history is shorter than the other indicators here.",
-      "read": "The high-yield spread is 3.65% \u2014 tight, signaling calm credit conditions.",
+      "read": "The high-yield spread is 3.76% \u2014 tight, signaling calm credit conditions.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 92.6,
+        "p": 94.3,
         "since": 2023
       },
-      "scale_now": 3.65
+      "scale_now": 3.76
     },
     {
       "id": "ig-spread",
@@ -8489,21 +8497,25 @@
         {
           "date": "2026-12-09",
           "value": "0.95"
+        },
+        {
+          "date": "2026-12-10",
+          "value": "0.97"
         }
       ],
       "latest": {
-        "date": "2026-12-09",
-        "value": "0.95"
+        "date": "2026-12-10",
+        "value": "0.97"
       },
       "context": "The same risk premium for higher-quality corporate bonds. Because these borrowers are safer, widening here signals stress reaching the core of credit. Note: FRED serves only a rolling ~3-year window of this ICE BofA series, so its chart history is shorter than the other indicators here.",
-      "read": "The investment-grade spread is 0.95% \u2014 tight, signaling calm credit conditions.",
+      "read": "The investment-grade spread is 0.97% \u2014 tight, signaling calm credit conditions.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 76.9,
+        "p": 81.8,
         "since": 2023
       },
-      "scale_now": 0.95
+      "scale_now": 0.97
     },
     {
       "id": "nfci",
