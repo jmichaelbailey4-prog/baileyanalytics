@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Today's Brief \u2014 3 alert \u00b7 6 elevated \u00b7 9 on watch",
+    "description": "Natural Gas: Henry Hub $3.09 (\u25b2$0.55)\nSupply & Construction: Months' supply 8.00 months (\u25bc1.30 months)\nRisk Sentiment: VIX 26.23 (\u25b25.50)\nHousehold Income & Savings: Saving rate 4.10% (\u25b20.50%)\nCapital & Solvency: Risk-based capital 14.59% (\u25bc0.35%)"
+  },
+  {
     "date": "2026-12-11",
     "title": "Today's Brief \u2014 3 alert \u00b7 6 elevated \u00b7 9 on watch",
     "description": "Business Formation: watch \u2192 elevated \u2014 Business formation is contracting \u2014 fewer new firms are being started.\nNatural Gas: Henry Hub $3.09 (\u25b2$0.55)\nSupply & Construction: Months' supply 8.00 months (\u25bc1.30 months)\nAsset-Class Scoreboard: S&P 500 7,047 (\u25bc212)\nRisk Sentiment: VIX 26.23 (\u25b25.50)"
@@ -143,10 +148,5 @@
     "date": "2026-11-12",
     "title": "Today's Brief \u2014 2 alert \u00b7 4 elevated \u00b7 9 on watch",
     "description": "Business Formation: ok \u2192 watch \u2014 Business formation is losing steam.\nRecession Watch: Yield curve 0.25% (\u25bc0.07%)\nThe Dollar & Currencies: Dollar YoY 0.41% (\u25b20.56%)\nConcentrations & Funding: Uninsured dep. 41.64% (\u25b21.16%)\nAffordability & Financing: Affordability 100.70 (\u25bc4.50)"
-  },
-  {
-    "date": "2026-11-11",
-    "title": "Today's Brief \u2014 2 alert \u00b7 4 elevated \u00b7 8 on watch",
-    "description": "Recession Watch: Yield curve 0.25% (\u25bc0.07%)\nThe Dollar & Currencies: Dollar YoY 0.41% (\u25b20.56%)\nConcentrations & Funding: Uninsured dep. 41.64% (\u25b21.16%)\nThe Cost of Money: Fed funds 3.88% (\u25b20.13%)\nOil & Fuels: Gasoline $4.00 (\u25bc$0.16)"
   }
 ]
