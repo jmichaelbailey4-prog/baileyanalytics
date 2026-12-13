@@ -2,7 +2,7 @@
   "id": "market-scoreboard",
   "title": "Asset-Class Scoreboard",
   "accent": "#22D3EE",
-  "last_updated": "2026-12-12T06:25:11Z",
+  "last_updated": "2026-12-13T05:06:46Z",
   "status": "neutral",
   "headline_read": "How the major asset classes are moving right now.",
   "recessions": [
@@ -6035,8 +6035,8 @@
       "series_id": "XAUUSD",
       "observations": [
         {
-          "date": "2016-12-12",
-          "value": "1163.50"
+          "date": "2016-12-13",
+          "value": "1156.70"
         },
         {
           "date": "2017-01-03",
@@ -8946,8 +8946,8 @@
       "series_id": "CBBTCUSD",
       "observations": [
         {
-          "date": "2019-10-30",
-          "value": "9175.77"
+          "date": "2019-10-31",
+          "value": "9146.75"
         },
         {
           "date": "2019-11-01",
@@ -9054,8 +9054,8 @@
           "value": "57228.47"
         },
         {
-          "date": "2021-12-11",
-          "value": "49432.46"
+          "date": "2021-12-12",
+          "value": "50065.39"
         },
         {
           "date": "2021-12-13",
@@ -9684,10 +9684,6 @@
         {
           "date": "2024-12-09",
           "value": "96660.76"
-        },
-        {
-          "date": "2024-12-11",
-          "value": "100030.47"
         },
         {
           "date": "2024-12-12",
@@ -12607,19 +12603,23 @@
         },
         {
           "date": "2026-12-11",
-          "value": "47242.56"
+          "value": "47606.49"
+        },
+        {
+          "date": "2026-12-12",
+          "value": "47710.83"
         }
       ],
       "latest": {
-        "date": "2026-12-11",
-        "value": "47242.56"
+        "date": "2026-12-12",
+        "value": "47710.83"
       },
       "context": "The price of Bitcoin in U.S. dollars (Coinbase) \u2014 the largest cryptocurrency and a barometer of risk appetite in digital assets.",
-      "read": "Bitcoin is down 49% over the past year, now 47,242.56.",
+      "read": "Bitcoin is down 47% over the past year, now 47,710.83.",
       "signal_status": "down",
       "value_format": "thousands",
       "percentile": {
-        "p": 52.7,
+        "p": 53.2,
         "since": 2019
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."
@@ -12633,8 +12633,8 @@
       "series_id": "CBETHUSD",
       "observations": [
         {
-          "date": "2019-10-30",
-          "value": "183.63"
+          "date": "2019-10-31",
+          "value": "182.06"
         },
         {
           "date": "2019-11-01",
@@ -12741,8 +12741,8 @@
           "value": "4589.23"
         },
         {
-          "date": "2021-12-11",
-          "value": "4088.79"
+          "date": "2021-12-12",
+          "value": "4129.63"
         },
         {
           "date": "2021-12-13",
@@ -13371,10 +13371,6 @@
         {
           "date": "2024-12-09",
           "value": "3630.34"
-        },
-        {
-          "date": "2024-12-11",
-          "value": "3882.68"
         },
         {
           "date": "2024-12-12",
@@ -16294,19 +16290,23 @@
         },
         {
           "date": "2026-12-11",
-          "value": "1453.73"
+          "value": "1457.75"
+        },
+        {
+          "date": "2026-12-12",
+          "value": "1462.78"
         }
       ],
       "latest": {
-        "date": "2026-12-11",
-        "value": "1453.73"
+        "date": "2026-12-12",
+        "value": "1462.78"
       },
       "context": "The price of Ether in U.S. dollars (Coinbase) \u2014 the second-largest cryptocurrency and the backbone of most decentralized applications.",
-      "read": "Ethereum is down 55% over the past year, now 1,453.73.",
+      "read": "Ethereum is down 53% over the past year, now 1,462.78.",
       "signal_status": "down",
       "value_format": "thousands",
       "percentile": {
-        "p": 23.6,
+        "p": 23.7,
         "since": 2019
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."
