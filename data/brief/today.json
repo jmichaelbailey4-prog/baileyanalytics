@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:58:55Z",
+  "generated_at": "2026-12-15T03:09:30Z",
   "transitions": [],
   "top_moves": [
     {
@@ -554,7 +554,7 @@
   "verdict": {
     "status": "watch",
     "shape": "contained-pressure",
-    "sentence": "The economy is holding up, but not without strain: energy and commodity costs are squeezing budgets and the core economy is under real strain, while banks are solid.",
+    "sentence": "Most of the economy is on solid footing \u2014 banks are solid \u2014 but energy and commodity costs are squeezing budgets and the core economy is under real strain.",
     "short": "Holding up, but energy and commodity costs are squeezing budgets."
   },
   "watching": [
