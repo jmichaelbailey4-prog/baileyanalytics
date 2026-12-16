@@ -5,6 +5,17 @@
 <atom:link href="https://baileyanalytics.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily plain-English status changes and movers across the Bailey Analytics economic dashboards.</description>
 <item>
+<title>Today's Brief — 2 alert · 7 elevated · 9 on watch</title>
+<link>https://baileyanalytics.com/dashboards/brief.html</link>
+<guid isPermaLink="false">brief-2026-12-16</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Oil &amp; Fuels: alert → elevated — Fuel costs are well above last year.
+Natural Gas: Henry Hub $3.09 (▲$0.55)
+Supply &amp; Construction: Months' supply 8.00 months (▼1.30 months)
+Crypto Market Structure: BTC dominance 53.31% (▼1.34%)
+Household Income &amp; Savings: Saving rate 4.10% (▲0.50%)</description>
+</item>
+<item>
 <title>Today's Brief — 3 alert · 6 elevated · 9 on watch</title>
 <link>https://baileyanalytics.com/dashboards/brief.html</link>
 <guid isPermaLink="false">brief-2026-12-15</guid>
@@ -322,16 +333,5 @@ Concentrations &amp; Funding: Uninsured dep. 41.64% (▲1.16%)
 Affordability &amp; Financing: Affordability 100.70 (▼4.50)
 The Cost of Money: Fed funds 3.88% (▲0.13%)
 Oil &amp; Fuels: Gasoline $4.00 (▼$0.16)</description>
-</item>
-<item>
-<title>Today's Brief — 2 alert · 4 elevated · 9 on watch</title>
-<link>https://baileyanalytics.com/dashboards/brief.html</link>
-<guid isPermaLink="false">brief-2026-11-15</guid>
-<pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
-<description>The Dollar &amp; Currencies: Dollar YoY 0.41% (▲0.56%)
-Concentrations &amp; Funding: Uninsured dep. 41.64% (▲1.16%)
-Affordability &amp; Financing: Affordability 100.70 (▼4.50)
-The Cost of Money: Fed funds 3.88% (▲0.13%)
-Crypto Market Structure: BTC dominance 59.34% (▲0.43%)</description>
 </item>
 </channel></rss>

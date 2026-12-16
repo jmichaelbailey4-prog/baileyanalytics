@@ -2,7 +2,7 @@
   "id": "market-risk-sentiment",
   "title": "Risk Sentiment",
   "accent": "#FB7185",
-  "last_updated": "2026-12-14T23:57:10Z",
+  "last_updated": "2026-12-16T01:45:43Z",
   "status": "watch",
   "headline_read": "A few cracks are showing \u2014 sentiment is no longer all calm.",
   "recessions": [
@@ -65,8 +65,8 @@
       "series_id": "VIXCLS",
       "observations": [
         {
-          "date": "1990-07-16",
-          "value": "16.75"
+          "date": "1990-07-17",
+          "value": "16.66"
         },
         {
           "date": "1990-10-01",
@@ -409,8 +409,8 @@
           "value": "45.45"
         },
         {
-          "date": "2011-12-12",
-          "value": "25.67"
+          "date": "2011-12-14",
+          "value": "26.04"
         },
         {
           "date": "2012-01-02",
@@ -893,8 +893,8 @@
           "value": "31.12"
         },
         {
-          "date": "2021-12-13",
-          "value": "20.31"
+          "date": "2021-12-14",
+          "value": "21.89"
         },
         {
           "date": "2021-12-20",
@@ -1519,18 +1519,6 @@
         {
           "date": "2024-12-09",
           "value": "14.19"
-        },
-        {
-          "date": "2024-12-11",
-          "value": "13.58"
-        },
-        {
-          "date": "2024-12-12",
-          "value": "13.92"
-        },
-        {
-          "date": "2024-12-13",
-          "value": "13.81"
         },
         {
           "date": "2024-12-16",
@@ -3611,21 +3599,25 @@
         {
           "date": "2026-12-11",
           "value": "23.25"
+        },
+        {
+          "date": "2026-12-14",
+          "value": "24.61"
         }
       ],
       "latest": {
-        "date": "2026-12-11",
-        "value": "23.25"
+        "date": "2026-12-14",
+        "value": "24.61"
       },
       "context": "The market's 'fear gauge' \u2014 the expected volatility of the S&P 500 over the coming month. It spikes when investors are scared and falls when calm.",
-      "read": "The VIX is at 23.2 \u2014 some nervousness, but not panic.",
+      "read": "The VIX is at 24.6 \u2014 some nervousness, but not panic.",
       "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 77.0,
+        "p": 81.4,
         "since": 1990
       },
-      "scale_now": 23.25
+      "scale_now": 24.61
     },
     {
       "id": "hy-spread",
@@ -3938,18 +3930,6 @@
         {
           "date": "2024-12-09",
           "value": "2.67"
-        },
-        {
-          "date": "2024-12-11",
-          "value": "2.64"
-        },
-        {
-          "date": "2024-12-12",
-          "value": "2.66"
-        },
-        {
-          "date": "2024-12-13",
-          "value": "2.68"
         },
         {
           "date": "2024-12-16",
@@ -6054,21 +6034,25 @@
         {
           "date": "2026-12-11",
           "value": "3.8"
+        },
+        {
+          "date": "2026-12-14",
+          "value": "3.85"
         }
       ],
       "latest": {
-        "date": "2026-12-11",
-        "value": "3.8"
+        "date": "2026-12-14",
+        "value": "3.85"
       },
       "context": "The extra yield investors demand to hold risky 'junk' corporate bonds over Treasuries. It widens when markets fear defaults \u2014 an early stress signal. Note: FRED serves only a rolling ~3-year window of this ICE BofA series, so its chart history is shorter than the other indicators here.",
-      "read": "The high-yield spread is 3.80% \u2014 tight, signaling calm credit conditions.",
+      "read": "The high-yield spread is 3.85% \u2014 tight, signaling calm credit conditions.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 95.4,
+        "p": 96.0,
         "since": 2023
       },
-      "scale_now": 3.8
+      "scale_now": 3.85
     },
     {
       "id": "ig-spread",
@@ -6381,18 +6365,6 @@
         {
           "date": "2024-12-09",
           "value": "0.81"
-        },
-        {
-          "date": "2024-12-11",
-          "value": "0.78"
-        },
-        {
-          "date": "2024-12-12",
-          "value": "0.79"
-        },
-        {
-          "date": "2024-12-13",
-          "value": "0.78"
         },
         {
           "date": "2024-12-16",
@@ -8497,21 +8469,25 @@
         {
           "date": "2026-12-11",
           "value": "0.99"
+        },
+        {
+          "date": "2026-12-14",
+          "value": "1.01"
         }
       ],
       "latest": {
-        "date": "2026-12-11",
-        "value": "0.99"
+        "date": "2026-12-14",
+        "value": "1.01"
       },
       "context": "The same risk premium for higher-quality corporate bonds. Because these borrowers are safer, widening here signals stress reaching the core of credit. Note: FRED serves only a rolling ~3-year window of this ICE BofA series, so its chart history is shorter than the other indicators here.",
-      "read": "The investment-grade spread is 0.99% \u2014 tight, signaling calm credit conditions.",
+      "read": "The investment-grade spread is 1.01% \u2014 tight, signaling calm credit conditions.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 85.5,
+        "p": 88.4,
         "since": 2023
       },
-      "scale_now": 0.99
+      "scale_now": 1.01
     },
     {
       "id": "nfci",

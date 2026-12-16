@@ -1,29 +1,28 @@
 {
-  "last_updated": "2026-12-10T21:40:14Z",
-  "status": "elevated",
+  "last_updated": "2026-12-16T01:48:10Z",
+  "status": "watch",
   "lenses": [
     {
       "id": "energy-oil-fuels",
       "title": "Oil & Fuels",
       "accent": "#FB923C",
-      "status": "alert",
-      "headline_read": "Fuel costs are spiking \u2014 acute pressure at the pump.",
+      "status": "elevated",
+      "headline_read": "Fuel costs are well above last year.",
       "key_stats": [
         {
           "k": "Gasoline",
-          "v": "$3.46",
-          "d": "$0.04",
+          "v": "$3.39",
+          "d": "$0.07",
           "dir": "down"
         },
         {
           "k": "Diesel",
-          "v": "$5.29",
-          "d": "$0.19",
+          "v": "$5.01",
+          "d": "$0.27",
           "dir": "down"
         }
       ],
       "sparkline": [
-        3.502,
         3.72,
         3.961,
         3.99,
@@ -62,7 +61,8 @@
         3.805,
         3.642,
         3.505,
-        3.464
+        3.464,
+        3.393
       ]
     },
     {
