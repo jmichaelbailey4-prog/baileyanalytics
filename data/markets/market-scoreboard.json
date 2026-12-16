@@ -2,7 +2,7 @@
   "id": "market-scoreboard",
   "title": "Asset-Class Scoreboard",
   "accent": "#22D3EE",
-  "last_updated": "2026-12-16T01:45:43Z",
+  "last_updated": "2026-12-16T06:24:15Z",
   "status": "neutral",
   "headline_read": "How the major asset classes are moving right now.",
   "recessions": [
@@ -6031,8 +6031,8 @@
       "series_id": "XAUUSD",
       "observations": [
         {
-          "date": "2016-12-15",
-          "value": "1127.80"
+          "date": "2016-12-16",
+          "value": "1135.30"
         },
         {
           "date": "2017-01-03",
@@ -8911,20 +8911,24 @@
           "value": "3689.60"
         },
         {
+          "date": "2026-12-15",
+          "value": "3738.10"
+        },
+        {
           "date": "2026-12-16",
-          "value": "3706.00"
+          "value": "3701.90"
         }
       ],
       "latest": {
         "date": "2026-12-16",
-        "value": "3706.00"
+        "value": "3701.90"
       },
       "context": "Gold (dollars per troy ounce) \u2014 the classic safe-haven asset investors flee to in times of stress. Sourced from Yahoo Finance (COMEX futures).",
-      "read": "Gold is down 14% over the past year, now 3,706.00.",
+      "read": "Gold is down 15% over the past year, now 3,701.90.",
       "signal_status": "down",
       "value_format": "thousands",
       "percentile": {
-        "p": 87.9,
+        "p": 87.8,
         "since": 2016
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."
