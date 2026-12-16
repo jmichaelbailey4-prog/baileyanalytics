@@ -2,7 +2,7 @@
   "id": "market-scoreboard",
   "title": "Asset-Class Scoreboard",
   "accent": "#22D3EE",
-  "last_updated": "2026-12-16T16:30:46Z",
+  "last_updated": "2026-12-16T21:35:17Z",
   "status": "neutral",
   "headline_read": "How the major asset classes are moving right now.",
   "recessions": [
@@ -3048,8 +3048,8 @@
       "series_id": "DCOILWTICO",
       "observations": [
         {
-          "date": "2016-12-21",
-          "value": "51.44"
+          "date": "2016-12-28",
+          "value": "54.01"
         },
         {
           "date": "2017-01-02",
@@ -3292,12 +3292,8 @@
           "value": "65.44"
         },
         {
-          "date": "2021-12-08",
-          "value": "72.43"
-        },
-        {
-          "date": "2021-12-13",
-          "value": "71.19"
+          "date": "2021-12-15",
+          "value": "70.89"
         },
         {
           "date": "2021-12-20",
@@ -3922,22 +3918,6 @@
         {
           "date": "2024-12-09",
           "value": "68.65"
-        },
-        {
-          "date": "2024-12-10",
-          "value": "68.85"
-        },
-        {
-          "date": "2024-12-11",
-          "value": "70.57"
-        },
-        {
-          "date": "2024-12-12",
-          "value": "70.25"
-        },
-        {
-          "date": "2024-12-13",
-          "value": "71.54"
         },
         {
           "date": "2024-12-16",
@@ -6006,18 +5986,38 @@
         {
           "date": "2026-12-08",
           "value": "84.21"
+        },
+        {
+          "date": "2026-12-09",
+          "value": "83.93"
+        },
+        {
+          "date": "2026-12-10",
+          "value": "83.75"
+        },
+        {
+          "date": "2026-12-11",
+          "value": "79"
+        },
+        {
+          "date": "2026-12-14",
+          "value": "79.19"
+        },
+        {
+          "date": "2026-12-15",
+          "value": "77.73"
         }
       ],
       "latest": {
-        "date": "2026-12-08",
-        "value": "84.21"
+        "date": "2026-12-15",
+        "value": "77.73"
       },
       "context": "West Texas Intermediate, the U.S. benchmark oil price (dollars per barrel) \u2014 a read on energy costs and global demand.",
-      "read": "WTI crude is up 43% over the past year, now 84.21.",
+      "read": "WTI crude is up 36% over the past year, now 77.73.",
       "signal_status": "up",
       "value_format": "decimal",
       "percentile": {
-        "p": 83.6,
+        "p": 72.3,
         "since": 2016
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."
@@ -8916,19 +8916,19 @@
         },
         {
           "date": "2026-12-16",
-          "value": "3640.20"
+          "value": "3677.50"
         }
       ],
       "latest": {
         "date": "2026-12-16",
-        "value": "3640.20"
+        "value": "3677.50"
       },
       "context": "Gold (dollars per troy ounce) \u2014 the classic safe-haven asset investors flee to in times of stress. Sourced from Yahoo Finance (COMEX futures).",
-      "read": "Gold is down 16% over the past year, now 3,640.20.",
+      "read": "Gold is down 15% over the past year, now 3,677.50.",
       "signal_status": "down",
       "value_format": "thousands",
       "percentile": {
-        "p": 87.4,
+        "p": 87.6,
         "since": 2016
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."

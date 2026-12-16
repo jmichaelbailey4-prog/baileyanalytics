@@ -1094,7 +1094,7 @@
       "direction_hit": false,
       "status_hit": true,
       "naive_error": 0.15895800000000015,
-      "revised_to": 11.158929
+      "revised_to": 11.038416
     }
   },
   {
@@ -1132,7 +1132,7 @@
       "direction_hit": false,
       "status_hit": true,
       "naive_error": 0.046507000000000076,
-      "revised_to": 5.873599
+      "revised_to": 5.810164
     }
   },
   {
@@ -21943,7 +21943,7 @@
       "direction_hit": true,
       "status_hit": true,
       "naive_error": 0.05269899999999872,
-      "revised_to": null
+      "revised_to": 10.971883
     }
   },
   {
@@ -21981,7 +21981,7 @@
       "direction_hit": true,
       "status_hit": false,
       "naive_error": 0.04639700000000069,
-      "revised_to": null
+      "revised_to": 5.756722
     }
   },
   {
@@ -41578,5 +41578,123 @@
       "revised_to": null
     },
     "prev_period": "2026-09-01"
+  },
+  {
+    "id": "markets/market-scoreboard/oil@2026-12-11",
+    "key": "markets/market-scoreboard/oil",
+    "category": "markets",
+    "lens": "market-scoreboard",
+    "indicator": "oil",
+    "series_id": "DCOILWTICO",
+    "horizon": "next-print",
+    "target_period": "2026-12-11",
+    "due": "2026-12-16",
+    "made_at": "2026-12-09T19:45:22Z",
+    "model": "naive@1",
+    "point": 85.15,
+    "lo": 78.676,
+    "hi": 93.147,
+    "unit": "$",
+    "value_format": "decimal",
+    "prev_value": 85.15,
+    "why": "We expect roughly the last value \u2014 this series rarely rewards cleverness.",
+    "implied_status": "up",
+    "current_status": "up",
+    "descriptive": true,
+    "market_price": true,
+    "title": "Crude Oil \u00b7 WTI",
+    "short": "WTI oil",
+    "lens_title": "Asset-Class Scoreboard",
+    "href": "/dashboards/markets/scoreboard.html",
+    "grade": {
+      "actual": 79.0,
+      "graded_at": "2026-12-16T21:38:45Z",
+      "hit": true,
+      "abs_error": 6.150000000000006,
+      "direction_hit": false,
+      "status_hit": true,
+      "naive_error": 6.150000000000006,
+      "revised_to": null
+    },
+    "now_value": 84.21,
+    "now_date": "2026-12-08"
+  },
+  {
+    "id": "consumer/consumer-credit/debt-service@2026-07-01",
+    "key": "consumer/consumer-credit/debt-service",
+    "category": "consumer",
+    "lens": "consumer-credit",
+    "indicator": "debt-service",
+    "series_id": "TDSP",
+    "horizon": "next-print",
+    "target_period": "2026-07-01",
+    "due": "2026-10-28",
+    "made_at": "2026-09-23T10:34:58Z",
+    "model": "naive@1",
+    "point": 11.1114,
+    "lo": 10.9457,
+    "hi": 11.4226,
+    "unit": "%",
+    "value_format": "decimal",
+    "prev_value": 11.111439,
+    "why": "Debt service: down 2 straight quarters. We expect roughly the last value \u2014 this series rarely rewards cleverness.",
+    "implied_status": "watch",
+    "current_status": "watch",
+    "descriptive": false,
+    "market_price": false,
+    "title": "Household Debt Service \u00b7 % of income",
+    "short": "Debt service",
+    "lens_title": "Consumer Credit Stress",
+    "href": "/dashboards/consumer/credit-stress.html",
+    "grade": {
+      "actual": 11.06767,
+      "graded_at": "2026-12-16T21:38:49Z",
+      "hit": true,
+      "abs_error": 0.04373000000000005,
+      "direction_hit": true,
+      "status_hit": true,
+      "naive_error": 0.04376900000000106,
+      "revised_to": null
+    },
+    "prev_period": "2026-04-01"
+  },
+  {
+    "id": "housing/housing-affordability/debt-service@2026-07-01",
+    "key": "housing/housing-affordability/debt-service",
+    "category": "housing",
+    "lens": "housing-affordability",
+    "indicator": "debt-service",
+    "series_id": "MDSP",
+    "horizon": "next-print",
+    "target_period": "2026-07-01",
+    "due": "2026-10-28",
+    "made_at": "2026-09-23T10:36:10Z",
+    "model": "naive@1",
+    "point": 5.8299,
+    "lo": 5.7582,
+    "hi": 6.0082,
+    "unit": "%",
+    "value_format": "decimal",
+    "prev_value": 5.829946,
+    "why": "Debt service: down 2 straight quarters. We expect roughly the last value \u2014 this series rarely rewards cleverness.",
+    "implied_status": "ok",
+    "current_status": "ok",
+    "descriptive": false,
+    "market_price": false,
+    "title": "Mortgage Debt Service \u00b7 % of income",
+    "short": "Debt service",
+    "lens_title": "Affordability & Financing",
+    "href": "/dashboards/housing/affordability.html",
+    "grade": {
+      "actual": 5.821136,
+      "graded_at": "2026-12-16T21:41:56Z",
+      "hit": true,
+      "abs_error": 0.008764000000000216,
+      "direction_hit": true,
+      "status_hit": true,
+      "naive_error": 0.00880999999999954,
+      "revised_to": null
+    },
+    "prev_period": "2026-04-01"
   }
 ]

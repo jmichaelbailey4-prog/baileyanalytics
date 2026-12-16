@@ -2,7 +2,7 @@
   "id": "consumer-credit",
   "title": "Consumer Credit Stress",
   "accent": "#F87171",
-  "last_updated": "2026-12-08T02:52:01Z",
+  "last_updated": "2026-12-16T21:38:24Z",
   "status": "watch",
   "headline_read": "Consumer credit bears watching \u2014 debt loads are creeping up.",
   "recessions": [
@@ -3423,106 +3423,110 @@
         },
         {
           "date": "2021-01-01",
-          "value": "9.051457"
+          "value": "9.056104"
         },
         {
           "date": "2021-04-01",
-          "value": "9.841025"
+          "value": "9.852647"
         },
         {
           "date": "2021-07-01",
-          "value": "10.009597"
+          "value": "9.998514"
         },
         {
           "date": "2021-10-01",
-          "value": "10.228796"
+          "value": "10.211429"
         },
         {
           "date": "2022-01-01",
-          "value": "10.472393"
+          "value": "10.467237"
         },
         {
           "date": "2022-04-01",
-          "value": "10.684739"
+          "value": "10.682893"
         },
         {
           "date": "2022-07-01",
-          "value": "10.567838"
+          "value": "10.568745"
         },
         {
           "date": "2022-10-01",
-          "value": "10.736945"
+          "value": "10.732455"
         },
         {
           "date": "2023-01-01",
-          "value": "10.564109"
+          "value": "10.567767"
         },
         {
           "date": "2023-04-01",
-          "value": "10.577002"
+          "value": "10.565989"
         },
         {
           "date": "2023-07-01",
-          "value": "10.747842"
+          "value": "10.70574"
         },
         {
           "date": "2023-10-01",
-          "value": "11.096141"
+          "value": "11.023289"
         },
         {
           "date": "2024-01-01",
-          "value": "11.058908"
+          "value": "11.001081"
         },
         {
           "date": "2024-04-01",
-          "value": "11.01936"
+          "value": "10.952345"
         },
         {
           "date": "2024-07-01",
-          "value": "11.138762"
+          "value": "11.070169"
         },
         {
           "date": "2024-10-01",
-          "value": "11.12249"
+          "value": "11.058973"
         },
         {
           "date": "2025-01-01",
-          "value": "11.105386"
+          "value": "11.079439"
         },
         {
           "date": "2025-04-01",
-          "value": "11.124247"
+          "value": "11.066987"
         },
         {
           "date": "2025-07-01",
-          "value": "11.229457"
+          "value": "11.171915"
         },
         {
           "date": "2025-10-01",
-          "value": "11.322763"
+          "value": "11.230413"
         },
         {
           "date": "2026-01-01",
-          "value": "11.158929"
+          "value": "11.038416"
         },
         {
           "date": "2026-04-01",
-          "value": "11.111439"
+          "value": "10.971883"
+        },
+        {
+          "date": "2026-07-01",
+          "value": "11.06767"
         }
       ],
       "latest": {
-        "date": "2026-04-01",
-        "value": "11.111439"
+        "date": "2026-07-01",
+        "value": "11.06767"
       },
       "context": "All required debt payments \u2014 mortgage and consumer \u2014 as a share of disposable income (quarterly). The 2007 peak was about 13%.",
       "read": "Debt payments take 11.1% of household income \u2014 above the comfortable range.",
       "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 20.9,
+        "p": 24.1,
         "since": 2005
       },
-      "scale_now": 11.1114
+      "scale_now": 11.0677
     },
     {
       "id": "auto-loan-rate",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T21:40:23Z",
+  "last_updated": "2026-12-16T21:38:19Z",
   "status": "watch",
   "lenses": [
     {
@@ -78,9 +78,9 @@
         },
         {
           "k": "Debt service",
-          "v": "5.83%",
-          "d": "0.04%",
-          "dir": "down"
+          "v": "5.82%",
+          "d": "0.06%",
+          "dir": "up"
         }
       ],
       "sparkline": [

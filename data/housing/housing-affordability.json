@@ -2,7 +2,7 @@
   "id": "housing-affordability",
   "title": "Affordability & Financing",
   "accent": "#FBBF24",
-  "last_updated": "2026-12-10T21:40:22Z",
+  "last_updated": "2026-12-16T21:38:19Z",
   "status": "elevated",
   "headline_read": "Housing affordability is badly stretched.",
   "recessions": [
@@ -821,106 +821,110 @@
         },
         {
           "date": "2021-01-01",
-          "value": "4.761378"
+          "value": "4.763823"
         },
         {
           "date": "2021-04-01",
-          "value": "5.199057"
+          "value": "5.205196"
         },
         {
           "date": "2021-07-01",
-          "value": "5.293414"
+          "value": "5.28755"
         },
         {
           "date": "2021-10-01",
-          "value": "5.429527"
+          "value": "5.420308"
         },
         {
           "date": "2022-01-01",
-          "value": "5.628293"
+          "value": "5.625521"
         },
         {
           "date": "2022-04-01",
-          "value": "5.69304"
+          "value": "5.692054"
         },
         {
           "date": "2022-07-01",
-          "value": "5.578758"
+          "value": "5.579237"
         },
         {
           "date": "2022-10-01",
-          "value": "5.623595"
+          "value": "5.621242"
         },
         {
           "date": "2023-01-01",
-          "value": "5.578404"
+          "value": "5.580334"
         },
         {
           "date": "2023-04-01",
-          "value": "5.540141"
+          "value": "5.53437"
         },
         {
           "date": "2023-07-01",
-          "value": "5.616197"
+          "value": "5.594195"
         },
         {
           "date": "2023-10-01",
-          "value": "5.635992"
+          "value": "5.598985"
         },
         {
           "date": "2024-01-01",
-          "value": "5.662509"
+          "value": "5.632881"
         },
         {
           "date": "2024-04-01",
-          "value": "5.700892"
+          "value": "5.666221"
         },
         {
           "date": "2024-07-01",
-          "value": "5.744213"
+          "value": "5.70884"
         },
         {
           "date": "2024-10-01",
-          "value": "5.689461"
+          "value": "5.656971"
         },
         {
           "date": "2025-01-01",
-          "value": "5.761894"
+          "value": "5.748432"
         },
         {
           "date": "2025-04-01",
-          "value": "5.825999"
+          "value": "5.796011"
         },
         {
           "date": "2025-07-01",
-          "value": "5.873735"
+          "value": "5.843634"
         },
         {
           "date": "2025-10-01",
-          "value": "5.922638"
+          "value": "5.87433"
         },
         {
           "date": "2026-01-01",
-          "value": "5.873599"
+          "value": "5.810164"
         },
         {
           "date": "2026-04-01",
-          "value": "5.829946"
+          "value": "5.756722"
+        },
+        {
+          "date": "2026-07-01",
+          "value": "5.821136"
         }
       ],
       "latest": {
-        "date": "2026-04-01",
-        "value": "5.829946"
+        "date": "2026-07-01",
+        "value": "5.821136"
       },
       "context": "Mortgage payments as a share of household disposable income (quarterly) \u2014 how heavy the aggregate mortgage burden actually is.",
       "read": "Mortgage payments take 5.8% of household income \u2014 a manageable, below-average burden.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 24.4,
+        "p": 26.4,
         "since": 2005
       },
-      "scale_now": 5.8299
+      "scale_now": 5.8211
     },
     {
       "id": "delinquency",
