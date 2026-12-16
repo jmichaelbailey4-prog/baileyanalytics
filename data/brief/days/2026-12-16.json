@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:27:39Z",
+  "generated_at": "2026-12-16T16:38:16Z",
   "transitions": [],
   "top_moves": [
     {
@@ -104,13 +104,13 @@
         55.25711438361816,
         53.96727987518363,
         54.647030676310806,
-        53.2459808490502
+        52.84596331416462
       ],
       "stat_label": "BTC dominance",
-      "stat_value": "53.25%",
-      "delta": "1.40%",
+      "stat_value": "52.85%",
+      "delta": "1.80%",
       "dir": "down",
-      "why": ""
+      "why": "BTC dominance: its lowest in this view \u2014 its sharpest drop in this view."
     },
     {
       "lens_id": "housing-supply-construction",

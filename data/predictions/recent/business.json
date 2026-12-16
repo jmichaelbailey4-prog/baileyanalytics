@@ -40,16 +40,16 @@
       "prev_period": "2026-10-01"
     },
     "business/business-investment/inventories-sales": {
-      "id": "business/business-investment/inventories-sales@2026-09-01",
+      "id": "business/business-investment/inventories-sales@2026-10-01",
       "key": "business/business-investment/inventories-sales",
       "category": "business",
       "lens": "business-investment",
       "indicator": "inventories-sales",
       "series_id": "ISRATIO",
       "horizon": "next-print",
-      "target_period": "2026-09-01",
-      "due": "2026-10-15",
-      "made_at": "2026-10-15T17:43:44Z",
+      "target_period": "2026-10-01",
+      "due": "2026-11-15",
+      "made_at": "2026-11-17T21:38:49Z",
       "model": "naive@1",
       "point": 1.33,
       "lo": 1.31,
@@ -57,7 +57,7 @@
       "unit": "",
       "value_format": "decimal",
       "prev_value": 1.33,
-      "why": "We expect roughly the last value \u2014 this series rarely rewards cleverness.",
+      "why": "Inv./sales: down 2 straight months. We expect roughly the last value \u2014 this series rarely rewards cleverness.",
       "implied_status": "ok",
       "current_status": "ok",
       "descriptive": false,
@@ -68,7 +68,7 @@
       "href": "/dashboards/business/investment.html",
       "grade": {
         "actual": 1.33,
-        "graded_at": "2026-11-17T21:38:49Z",
+        "graded_at": "2026-12-16T16:38:14Z",
         "hit": true,
         "abs_error": 0.0,
         "direction_hit": true,
@@ -76,7 +76,7 @@
         "naive_error": 0.0,
         "revised_to": null
       },
-      "prev_period": "2026-08-01"
+      "prev_period": "2026-09-01"
     },
     "business/business-investment/core-capex": {
       "id": "business/business-investment/core-capex@2026-10-01",

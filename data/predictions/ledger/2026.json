@@ -26987,7 +26987,7 @@
       "direction_hit": true,
       "status_hit": true,
       "naive_error": 0.27287000000000017,
-      "revised_to": 6.56895
+      "revised_to": 6.55696
     },
     "prev_period": "2026-08-01"
   },
@@ -34525,7 +34525,7 @@
       "direction_hit": false,
       "status_hit": true,
       "naive_error": 0.5357799999999999,
-      "revised_to": null
+      "revised_to": 6.89384
     },
     "prev_period": "2026-09-01"
   },
@@ -34720,7 +34720,7 @@
       "direction_hit": false,
       "status_hit": true,
       "naive_error": 0.01599999999999996,
-      "revised_to": -0.434
+      "revised_to": -0.433
     },
     "prev_period": "2026-11-06"
   },
@@ -38419,7 +38419,7 @@
       "direction_hit": true,
       "status_hit": true,
       "naive_error": 0.03700000000000003,
-      "revised_to": -0.423
+      "revised_to": -0.426
     },
     "prev_period": "2026-11-20"
   },
@@ -39958,7 +39958,7 @@
       "direction_hit": false,
       "status_hit": true,
       "naive_error": 0.015000000000000013,
-      "revised_to": null
+      "revised_to": -0.429
     },
     "prev_period": "2026-11-27"
   },
@@ -41461,5 +41461,122 @@
       "revised_to": null
     },
     "prev_period": "2026-12-07"
+  },
+  {
+    "id": "markets/market-risk-sentiment/nfci@2026-12-11",
+    "key": "markets/market-risk-sentiment/nfci",
+    "category": "markets",
+    "lens": "market-risk-sentiment",
+    "indicator": "nfci",
+    "series_id": "NFCI",
+    "horizon": "next-print",
+    "target_period": "2026-12-11",
+    "due": "2026-12-16",
+    "made_at": "2026-12-09T19:45:21Z",
+    "model": "ets-seasonal@1",
+    "point": -0.4229,
+    "lo": -0.4253,
+    "hi": -0.4199,
+    "unit": "",
+    "value_format": "decimal",
+    "prev_value": -0.422,
+    "why": "NFCI: up 15 straight weeks. This projects the recent trend with the usual seasonal pattern for the week.",
+    "implied_status": "ok",
+    "current_status": "ok",
+    "descriptive": false,
+    "market_price": false,
+    "title": "Financial Conditions \u00b7 NFCI",
+    "short": "NFCI",
+    "lens_title": "Risk Sentiment",
+    "href": "/dashboards/markets/risk-sentiment.html",
+    "grade": {
+      "actual": -0.433,
+      "graded_at": "2026-12-16T16:35:26Z",
+      "hit": false,
+      "abs_error": 0.010099999999999998,
+      "direction_hit": true,
+      "status_hit": true,
+      "naive_error": 0.01100000000000001,
+      "revised_to": null
+    },
+    "prev_period": "2026-12-04"
+  },
+  {
+    "id": "consumer/consumer-spending/retail-sales@2026-11-01",
+    "key": "consumer/consumer-spending/retail-sales",
+    "category": "consumer",
+    "lens": "consumer-spending",
+    "indicator": "retail-sales",
+    "series_id": "RSAFS",
+    "horizon": "next-print",
+    "target_period": "2026-11-01",
+    "due": "2026-12-15",
+    "made_at": "2026-11-17T15:14:09Z",
+    "model": "naive@1",
+    "point": 6.8234,
+    "lo": 4.0626,
+    "hi": 9.0546,
+    "unit": "%",
+    "value_format": "decimal",
+    "prev_value": 6.82341,
+    "why": "Retail sales: up 3 straight months. We expect roughly the last value \u2014 this series rarely rewards cleverness.",
+    "implied_status": "ok",
+    "current_status": "ok",
+    "descriptive": false,
+    "market_price": false,
+    "title": "Retail Sales \u00b7 year-over-year",
+    "short": "Retail sales",
+    "lens_title": "Consumer Spending",
+    "href": "/dashboards/consumer/spending.html",
+    "grade": {
+      "actual": 6.24828,
+      "graded_at": "2026-12-16T16:35:31Z",
+      "hit": true,
+      "abs_error": 0.5751200000000001,
+      "direction_hit": true,
+      "status_hit": true,
+      "naive_error": 0.5751299999999997,
+      "revised_to": null
+    },
+    "prev_period": "2026-10-01"
+  },
+  {
+    "id": "business/business-investment/inventories-sales@2026-10-01",
+    "key": "business/business-investment/inventories-sales",
+    "category": "business",
+    "lens": "business-investment",
+    "indicator": "inventories-sales",
+    "series_id": "ISRATIO",
+    "horizon": "next-print",
+    "target_period": "2026-10-01",
+    "due": "2026-11-15",
+    "made_at": "2026-11-17T21:38:49Z",
+    "model": "naive@1",
+    "point": 1.33,
+    "lo": 1.31,
+    "hi": 1.35,
+    "unit": "",
+    "value_format": "decimal",
+    "prev_value": 1.33,
+    "why": "Inv./sales: down 2 straight months. We expect roughly the last value \u2014 this series rarely rewards cleverness.",
+    "implied_status": "ok",
+    "current_status": "ok",
+    "descriptive": false,
+    "market_price": false,
+    "title": "Inventories-to-Sales Ratio",
+    "short": "Inv./sales",
+    "lens_title": "Business Investment",
+    "href": "/dashboards/business/investment.html",
+    "grade": {
+      "actual": 1.33,
+      "graded_at": "2026-12-16T16:38:14Z",
+      "hit": true,
+      "abs_error": 0.0,
+      "direction_hit": true,
+      "status_hit": true,
+      "naive_error": 0.0,
+      "revised_to": null
+    },
+    "prev_period": "2026-09-01"
   }
 ]

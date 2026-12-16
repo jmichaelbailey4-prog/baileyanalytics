@@ -2,7 +2,7 @@
   "id": "consumer-spending",
   "title": "Consumer Spending",
   "accent": "#34D399",
-  "last_updated": "2026-12-04T21:26:03Z",
+  "last_updated": "2026-12-16T16:35:06Z",
   "status": "ok",
   "headline_read": "Consumers are still spending at a healthy pace.",
   "recessions": [
@@ -1054,11 +1054,11 @@
         },
         {
           "date": "2025-10-01",
-          "value": "2.73083"
+          "value": "2.72804"
         },
         {
           "date": "2025-11-01",
-          "value": "2.87936"
+          "value": "2.77042"
         },
         {
           "date": "2025-12-01",
@@ -1098,26 +1098,30 @@
         },
         {
           "date": "2026-09-01",
-          "value": "6.56895"
+          "value": "6.55696"
         },
         {
           "date": "2026-10-01",
-          "value": "6.82341"
+          "value": "6.89384"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "6.24828"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "6.82341"
+        "date": "2026-11-01",
+        "value": "6.24828"
       },
       "context": "How fast retail and food-service sales are growing versus a year ago (nominal \u2014 inflation is part of the number). A stall here is how consumer recessions announce themselves.",
-      "read": "Retail sales are up 6.8% from a year ago \u2014 a steady pace.",
+      "read": "Retail sales are up 6.2% from a year ago \u2014 a steady pace.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 78.8,
+        "p": 71.5,
         "since": 1993
       },
-      "scale_now": 6.8234
+      "scale_now": 6.2483
     },
     {
       "id": "real-spending",

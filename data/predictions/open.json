@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:49:22Z",
+  "generated_at": "2026-12-16T16:38:15Z",
   "predictions": [
     {
       "id": "economic/recession-watch/yield-curve@2026-12-18",
@@ -1089,24 +1089,24 @@
       "now_date": "2026-12-11"
     },
     {
-      "id": "markets/market-risk-sentiment/nfci@2026-12-11",
+      "id": "markets/market-risk-sentiment/nfci@2026-12-18",
       "key": "markets/market-risk-sentiment/nfci",
       "category": "markets",
       "lens": "market-risk-sentiment",
       "indicator": "nfci",
       "series_id": "NFCI",
       "horizon": "next-print",
-      "target_period": "2026-12-11",
-      "due": "2026-12-16",
-      "made_at": "2026-12-09T19:45:21Z",
+      "target_period": "2026-12-18",
+      "due": "2026-12-23",
+      "made_at": "2026-12-16T16:35:27Z",
       "model": "ets-seasonal@1",
-      "point": -0.4229,
-      "lo": -0.4253,
-      "hi": -0.4199,
+      "point": -0.4403,
+      "lo": -0.4428,
+      "hi": -0.4377,
       "unit": "",
       "value_format": "decimal",
-      "prev_value": -0.422,
-      "why": "NFCI: up 15 straight weeks. This projects the recent trend with the usual seasonal pattern for the week.",
+      "prev_value": -0.433,
+      "why": "NFCI: down 2 straight weeks. This projects the recent trend with the usual seasonal pattern for the week.",
       "implied_status": "ok",
       "current_status": "ok",
       "descriptive": false,
@@ -1116,7 +1116,7 @@
       "lens_title": "Risk Sentiment",
       "href": "/dashboards/markets/risk-sentiment.html",
       "grade": null,
-      "prev_period": "2026-12-04"
+      "prev_period": "2026-12-11"
     },
     {
       "id": "markets/market-scoreboard/sp500@2026-12-18",
@@ -1395,24 +1395,24 @@
       "now_date": "2026-12-11"
     },
     {
-      "id": "consumer/consumer-spending/retail-sales@2026-11-01",
+      "id": "consumer/consumer-spending/retail-sales@2026-12-01",
       "key": "consumer/consumer-spending/retail-sales",
       "category": "consumer",
       "lens": "consumer-spending",
       "indicator": "retail-sales",
       "series_id": "RSAFS",
       "horizon": "next-print",
-      "target_period": "2026-11-01",
-      "due": "2026-12-15",
-      "made_at": "2026-11-17T15:14:09Z",
+      "target_period": "2026-12-01",
+      "due": "2027-01-15",
+      "made_at": "2026-12-16T16:35:31Z",
       "model": "naive@1",
-      "point": 6.8234,
-      "lo": 4.0626,
-      "hi": 9.0546,
+      "point": 6.2483,
+      "lo": 3.4875,
+      "hi": 8.4795,
       "unit": "%",
       "value_format": "decimal",
-      "prev_value": 6.82341,
-      "why": "Retail sales: up 3 straight months. We expect roughly the last value \u2014 this series rarely rewards cleverness.",
+      "prev_value": 6.24828,
+      "why": "We expect roughly the last value \u2014 this series rarely rewards cleverness.",
       "implied_status": "ok",
       "current_status": "ok",
       "descriptive": false,
@@ -1422,7 +1422,7 @@
       "lens_title": "Consumer Spending",
       "href": "/dashboards/consumer/spending.html",
       "grade": null,
-      "prev_period": "2026-10-01"
+      "prev_period": "2026-11-01"
     },
     {
       "id": "consumer/consumer-spending/real-spending@2026-11-01",
@@ -3170,16 +3170,16 @@
       "prev_period": "2026-09-01"
     },
     {
-      "id": "business/business-investment/inventories-sales@2026-10-01",
+      "id": "business/business-investment/inventories-sales@2026-11-01",
       "key": "business/business-investment/inventories-sales",
       "category": "business",
       "lens": "business-investment",
       "indicator": "inventories-sales",
       "series_id": "ISRATIO",
       "horizon": "next-print",
-      "target_period": "2026-10-01",
-      "due": "2026-11-15",
-      "made_at": "2026-11-17T21:38:49Z",
+      "target_period": "2026-11-01",
+      "due": "2026-12-15",
+      "made_at": "2026-12-16T16:38:14Z",
       "model": "naive@1",
       "point": 1.33,
       "lo": 1.31,
@@ -3187,7 +3187,7 @@
       "unit": "",
       "value_format": "decimal",
       "prev_value": 1.33,
-      "why": "Inv./sales: down 2 straight months. We expect roughly the last value \u2014 this series rarely rewards cleverness.",
+      "why": "We expect roughly the last value \u2014 this series rarely rewards cleverness.",
       "implied_status": "ok",
       "current_status": "ok",
       "descriptive": false,
@@ -3197,7 +3197,7 @@
       "lens_title": "Business Investment",
       "href": "/dashboards/business/investment.html",
       "grade": null,
-      "prev_period": "2026-09-01"
+      "prev_period": "2026-10-01"
     },
     {
       "id": "business/business-credit/baa-spread@2026-12-01",

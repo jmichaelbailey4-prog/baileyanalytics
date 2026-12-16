@@ -2,7 +2,7 @@
   "id": "business-investment",
   "title": "Business Investment",
   "accent": "#FBBF24",
-  "last_updated": "2026-12-03T15:45:52Z",
+  "last_updated": "2026-12-16T16:35:11Z",
   "status": "ok",
   "headline_read": "Businesses are investing \u2014 orders and sales are growing.",
   "recessions": [
@@ -2559,7 +2559,7 @@
       "series_id": "ISRATIO",
       "observations": [
         {
-          "date": "1991-10-01",
+          "date": "1991-11-01",
           "value": "."
         },
         {
@@ -2876,10 +2876,6 @@
         },
         {
           "date": "2011-07-01",
-          "value": "1.26"
-        },
-        {
-          "date": "2011-09-01",
           "value": "1.26"
         },
         {
@@ -3601,10 +3597,14 @@
         {
           "date": "2026-09-01",
           "value": "1.33"
+        },
+        {
+          "date": "2026-10-01",
+          "value": "1.33"
         }
       ],
       "latest": {
-        "date": "2026-09-01",
+        "date": "2026-10-01",
         "value": "1.33"
       },
       "context": "Total business inventories measured against a month of sales. Rising means goods are piling up unsold \u2014 the overhang that precedes production cuts. The COVID spike hit 1.74; 2008 peaked near 1.48.",
