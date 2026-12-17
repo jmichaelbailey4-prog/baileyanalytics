@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T21:38:19Z",
+  "last_updated": "2026-12-17T18:18:33Z",
   "status": "watch",
   "lenses": [
     {
@@ -114,9 +114,9 @@
         },
         {
           "k": "Starts",
-          "v": "1,309",
-          "d": "118",
-          "dir": "up"
+          "v": "1,191",
+          "d": "91",
+          "dir": "down"
         }
       ],
       "sparkline": [

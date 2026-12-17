@@ -2,7 +2,7 @@
   "id": "global-trade-supply",
   "title": "Trade & Supply Chain",
   "accent": "#FBBF24",
-  "last_updated": "2026-12-08T17:29:38Z",
+  "last_updated": "2026-12-17T18:18:50Z",
   "status": "elevated",
   "headline_read": "Global trade is under real strain \u2014 supply chains or import costs are stressed.",
   "recessions": [
@@ -2673,26 +2673,30 @@
         },
         {
           "date": "2026-09-01",
-          "value": "8.09659"
+          "value": "8.02557"
         },
         {
           "date": "2026-10-01",
           "value": "."
+        },
+        {
+          "date": "2026-11-01",
+          "value": "9.70255"
         }
       ],
       "latest": {
-        "date": "2026-09-01",
-        "value": "8.09659"
+        "date": "2026-11-01",
+        "value": "9.70255"
       },
       "context": "How fast the prices of everything the U.S. imports are rising versus a year ago. Tariffs, a weaker dollar, and supply shocks all show up here first \u2014 before they reach store shelves.",
-      "read": "Import costs are rising 8.1% a year \u2014 a real squeeze.",
+      "read": "Import costs are rising 9.7% a year \u2014 a real squeeze.",
       "signal_status": "elevated",
       "value_format": "decimal",
       "percentile": {
-        "p": 86.7,
+        "p": 91.0,
         "since": 1983
       },
-      "scale_now": 8.0966
+      "scale_now": 9.7026
     },
     {
       "id": "trade-balance",

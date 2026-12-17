@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T12:09:25Z",
+  "last_updated": "2026-12-17T18:18:25Z",
   "status": "watch",
   "lenses": [
     {
@@ -80,8 +80,8 @@
         },
         {
           "k": "Gas storage",
-          "v": "3,811 Bcf",
-          "d": "23 Bcf",
+          "v": "3,756 Bcf",
+          "d": "55 Bcf",
           "dir": "down"
         }
       ],

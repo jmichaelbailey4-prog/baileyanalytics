@@ -2,7 +2,7 @@
   "id": "housing-affordability",
   "title": "Affordability & Financing",
   "accent": "#FBBF24",
-  "last_updated": "2026-12-16T21:38:19Z",
+  "last_updated": "2026-12-17T18:18:33Z",
   "status": "elevated",
   "headline_read": "Housing affordability is badly stretched.",
   "recessions": [
@@ -1530,8 +1530,8 @@
       "series_id": "MORTGAGE30US",
       "observations": [
         {
-          "date": "1971-05-21",
-          "value": "7.44"
+          "date": "1971-05-28",
+          "value": "7.46"
         },
         {
           "date": "1971-07-02",
@@ -2182,8 +2182,8 @@
           "value": "3.94"
         },
         {
-          "date": "2011-12-15",
-          "value": "3.94"
+          "date": "2011-12-22",
+          "value": "3.91"
         },
         {
           "date": "2012-01-05",
@@ -2664,10 +2664,6 @@
         {
           "date": "2021-12-02",
           "value": "3.11"
-        },
-        {
-          "date": "2021-12-16",
-          "value": "3.12"
         },
         {
           "date": "2021-12-23",
@@ -3708,21 +3704,25 @@
         {
           "date": "2026-12-10",
           "value": "7.23"
+        },
+        {
+          "date": "2026-12-17",
+          "value": "7.15"
         }
       ],
       "latest": {
-        "date": "2026-12-10",
-        "value": "7.23"
+        "date": "2026-12-17",
+        "value": "7.15"
       },
       "context": "The average rate on a 30-year fixed home loan \u2014 the input behind the affordability squeeze above: it sets what a buyer can afford each month.",
-      "read": "30-year mortgages are at 7.23% \u2014 high enough to keep affordability stretched.",
+      "read": "30-year mortgages are at 7.15% \u2014 high enough to keep affordability stretched.",
       "signal_status": "elevated",
       "value_format": "decimal",
       "percentile": {
-        "p": 50.2,
+        "p": 48.8,
         "since": 1971
       },
-      "scale_now": 7.23
+      "scale_now": 7.15
     }
   ]
 }

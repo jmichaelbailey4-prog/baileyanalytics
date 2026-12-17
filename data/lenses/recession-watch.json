@@ -2,7 +2,7 @@
   "id": "recession-watch",
   "title": "Recession Watch",
   "accent": "#F87171",
-  "last_updated": "2026-12-17T12:06:27Z",
+  "last_updated": "2026-12-17T18:16:12Z",
   "status": "ok",
   "headline_read": "The economy looks steady \u2014 no major recession signals right now.",
   "recessions": [
@@ -5434,8 +5434,8 @@
       "series_id": "ICSA",
       "observations": [
         {
-          "date": "1967-07-15",
-          "value": "241000"
+          "date": "1967-07-22",
+          "value": "240000"
         },
         {
           "date": "1967-10-07",
@@ -6146,7 +6146,7 @@
           "value": "405000"
         },
         {
-          "date": "2011-12-10",
+          "date": "2011-12-17",
           "value": "368000"
         },
         {
@@ -6628,10 +6628,6 @@
         {
           "date": "2021-12-04",
           "value": "206000"
-        },
-        {
-          "date": "2021-12-11",
-          "value": "227000"
         },
         {
           "date": "2021-12-18",
@@ -7671,22 +7667,26 @@
         },
         {
           "date": "2026-12-05",
-          "value": "193000.0"
+          "value": "195000"
+        },
+        {
+          "date": "2026-12-12",
+          "value": "181000"
         }
       ],
       "latest": {
-        "date": "2026-12-05",
-        "value": "193000.0"
+        "date": "2026-12-12",
+        "value": "181000"
       },
       "context": "How many people filed for unemployment benefits last week \u2014 the freshest read on layoffs. A sustained climb is one of the earliest signs of a weakening economy.",
-      "read": "Initial jobless claims are low at 193,000 \u2014 employers aren't shedding workers.",
+      "read": "Initial jobless claims are low at 181,000 \u2014 employers aren't shedding workers.",
       "signal_status": "ok",
       "value_format": "thousands",
       "percentile": {
-        "p": 1.8,
+        "p": 0.2,
         "since": 1967
       },
-      "scale_now": 193000.0
+      "scale_now": 181000.0
     },
     {
       "id": "unemployment",
