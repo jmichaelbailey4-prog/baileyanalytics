@@ -2,9 +2,9 @@
   "id": "energy-commodities",
   "title": "Commodities & Materials",
   "accent": "#A3E635",
-  "last_updated": "2026-12-10T21:40:14Z",
-  "status": "elevated",
-  "headline_read": "Commodity and food costs are well above last year.",
+  "last_updated": "2026-12-18T11:48:18Z",
+  "status": "watch",
+  "headline_read": "Commodity costs are climbing.",
   "recessions": [
     {
       "start": "1948-12-01",
@@ -1086,22 +1086,26 @@
         },
         {
           "date": "2026-10-01",
-          "value": "13.1"
+          "value": "9.9"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "6.3"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "13.1"
+        "date": "2026-11-01",
+        "value": "6.3"
       },
       "context": "How fast the IMF's global food commodity index is rising versus a year ago \u2014 the upstream driver of grocery inflation.",
-      "read": "Global food costs are rising 13.1% a year \u2014 a real squeeze.",
-      "signal_status": "elevated",
+      "read": "Global food costs are rising 6.3% a year \u2014 climbing.",
+      "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 85.0,
+        "p": 66.6,
         "since": 1993
       },
-      "scale_now": 13.1
+      "scale_now": 6.3
     },
     {
       "id": "grocery-cpi",
@@ -2819,8 +2823,8 @@
       "series_id": "PCOPPUSDM",
       "observations": [
         {
-          "date": "2001-11-01",
-          "value": "1434.29318181818"
+          "date": "2001-12-01",
+          "value": "1472.84705882353"
         },
         {
           "date": "2002-01-01",
@@ -3701,14 +3705,18 @@
         {
           "date": "2026-10-01",
           "value": "14507.9736363636"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "13108.5580952381"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "14507.9736363636"
+        "date": "2026-11-01",
+        "value": "13108.5580952381"
       },
       "context": "The global price of copper ($/metric ton) \u2014 nicknamed \u201cDr. Copper\u201d for its knack of signalling the direction of the global economy.",
-      "read": "Copper is up 35% from a year ago, now 14,508.",
+      "read": "Copper is up 21% from a year ago, now 13,109.",
       "signal_status": "info",
       "value_format": "thousands",
       "no_severity_reason": "A market price has no inherent good-or-bad level \u2014 higher or lower isn't itself better or worse."
@@ -4739,19 +4747,23 @@
         },
         {
           "date": "2026-09-01",
-          "value": "33.2"
+          "value": "33.3"
         },
         {
           "date": "2026-10-01",
-          "value": "34.0"
+          "value": "33.4"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "23.6"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "34.0"
+        "date": "2026-11-01",
+        "value": "23.6"
       },
       "context": "How fast the IMF's all-commodity price index is rising versus a year ago \u2014 a single gauge of raw-input cost pressure across the economy.",
-      "read": "The broad commodity index is rising 34.0% a year.",
+      "read": "The broad commodity index is rising 23.6% a year.",
       "signal_status": "info",
       "value_format": "decimal",
       "no_severity_reason": "A market price has no inherent good-or-bad level \u2014 higher or lower isn't itself better or worse."

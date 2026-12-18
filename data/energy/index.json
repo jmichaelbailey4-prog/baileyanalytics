@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T18:18:25Z",
+  "last_updated": "2026-12-18T11:48:18Z",
   "status": "watch",
   "lenses": [
     {
@@ -195,14 +195,14 @@
       "id": "energy-commodities",
       "title": "Commodities & Materials",
       "accent": "#A3E635",
-      "status": "elevated",
-      "headline_read": "Commodity and food costs are well above last year.",
+      "status": "watch",
+      "headline_read": "Commodity costs are climbing.",
       "key_stats": [
         {
           "k": "Global food",
-          "v": "13.10%",
-          "d": "1.90%",
-          "dir": "up"
+          "v": "6.30%",
+          "d": "3.60%",
+          "dir": "down"
         },
         {
           "k": "Groceries",
@@ -212,7 +212,6 @@
         }
       ],
       "sparkline": [
-        -5.3,
         -6.4,
         -3.2,
         -4.2,
@@ -251,7 +250,8 @@
         5.5,
         9.6,
         11.2,
-        13.1
+        9.9,
+        6.3
       ]
     }
   ]

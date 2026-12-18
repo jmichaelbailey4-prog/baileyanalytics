@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-17T18:20:07Z",
-  "transitions": [],
+  "generated_at": "2026-12-18T11:49:02Z",
+  "transitions": [
+    {
+      "lens_id": "energy-commodities",
+      "lens_title": "Commodities & Materials",
+      "category": "energy",
+      "href": "/dashboards/energy/commodities.html",
+      "from_status": "elevated",
+      "to_status": "watch",
+      "direction": "improving",
+      "headline": "Commodity costs are climbing."
+    }
+  ],
   "top_moves": [
     {
       "lens_id": "housing-supply-construction",
@@ -421,8 +432,8 @@
       "lens_title": "Commodities & Materials",
       "category": "energy",
       "href": "/dashboards/energy/commodities.html",
-      "status": "elevated",
-      "headline": "Commodity and food costs are well above last year."
+      "status": "watch",
+      "headline": "Commodity costs are climbing."
     },
     {
       "lens_id": "housing-home-prices",
@@ -491,8 +502,8 @@
   ],
   "status_counts": {
     "ok": 13,
-    "watch": 9,
-    "elevated": 7,
+    "watch": 10,
+    "elevated": 6,
     "alert": 2,
     "neutral": 2
   },
@@ -588,14 +599,6 @@
       "headline": "Fuel costs are well above last year."
     },
     {
-      "lens_id": "energy-commodities",
-      "lens_title": "Commodities & Materials",
-      "category": "energy",
-      "href": "/dashboards/energy/commodities.html",
-      "status": "elevated",
-      "headline": "Commodity and food costs are well above last year."
-    },
-    {
       "lens_id": "housing-affordability",
       "lens_title": "Affordability & Financing",
       "category": "housing",
@@ -676,6 +679,14 @@
       "headline": "A few cracks are showing \u2014 sentiment is no longer all calm."
     },
     {
+      "lens_id": "energy-commodities",
+      "lens_title": "Commodities & Materials",
+      "category": "energy",
+      "href": "/dashboards/energy/commodities.html",
+      "status": "watch",
+      "headline": "Commodity costs are climbing."
+    },
+    {
       "lens_id": "housing-home-prices",
       "lens_title": "Home-Price Stability",
       "category": "housing",
@@ -751,7 +762,7 @@
     }
   ],
   "synthesis": {
-    "cooccurrence": "Three of today's pressure points are about the cost of living \u2014 fuel, food and commodities, and overall inflation.",
+    "cooccurrence": "Three of today's pressure points are about the housing market \u2014 affordability, home prices, and housing supply.",
     "relationships": [
       "Real income is pay measured after inflation \u2014 so when the cost of living climbs faster than wages, real incomes fall by definition."
     ]

@@ -2,7 +2,7 @@
   "id": "market-liquidity",
   "title": "Liquidity & the Fed",
   "accent": "#2DD4BF",
-  "last_updated": "2026-12-16T21:35:17Z",
+  "last_updated": "2026-12-18T11:47:44Z",
   "status": "ok",
   "headline_read": "Liquidity is ample \u2014 no monetary squeeze in sight.",
   "recessions": [
@@ -1656,10 +1656,6 @@
       "series_id": "WALCL",
       "observations": [
         {
-          "date": "2016-12-28",
-          "value": "4.45"
-        },
-        {
           "date": "2017-01-04",
           "value": "4.45"
         },
@@ -1898,10 +1894,6 @@
         {
           "date": "2021-12-01",
           "value": "8.65"
-        },
-        {
-          "date": "2021-12-15",
-          "value": "8.76"
         },
         {
           "date": "2021-12-22",
@@ -2942,19 +2934,23 @@
         {
           "date": "2026-12-09",
           "value": "6.74"
+        },
+        {
+          "date": "2026-12-16",
+          "value": "6.75"
         }
       ],
       "latest": {
-        "date": "2026-12-09",
-        "value": "6.74"
+        "date": "2026-12-16",
+        "value": "6.75"
       },
       "context": "Everything the Federal Reserve holds, in trillions. Rising means the Fed is injecting liquidity (QE); falling means it's draining (QT) \u2014 the tide that lifts or lowers all markets.",
-      "read": "The Fed's balance sheet is up 3% from a year ago, now $6.74 trillion.",
+      "read": "The Fed's balance sheet is up 3% from a year ago, now $6.75 trillion.",
       "signal_status": "info",
       "value_format": "decimal",
       "percentile": {
-        "p": 46.5,
-        "since": 2016
+        "p": 48.7,
+        "since": 2017
       },
       "no_severity_reason": "A descriptive level of the monetary plumbing \u2014 this lens's verdict is carried by M2 money-supply growth."
     },
@@ -2966,10 +2962,6 @@
       "color": "#34D399",
       "series_id": "WRESBAL",
       "observations": [
-        {
-          "date": "2016-12-28",
-          "value": "1.95"
-        },
         {
           "date": "2017-01-04",
           "value": "1.85"
@@ -3209,10 +3201,6 @@
         {
           "date": "2021-12-01",
           "value": "4.22"
-        },
-        {
-          "date": "2021-12-15",
-          "value": "4.25"
         },
         {
           "date": "2021-12-22",
@@ -4253,19 +4241,23 @@
         {
           "date": "2026-12-09",
           "value": "2.99"
+        },
+        {
+          "date": "2026-12-16",
+          "value": "3.00"
         }
       ],
       "latest": {
-        "date": "2026-12-09",
-        "value": "2.99"
+        "date": "2026-12-16",
+        "value": "3.00"
       },
       "context": "Cash banks park at the Fed \u2014 the system's core liquidity buffer. When QT drains reserves too low, funding markets seize up (as in September 2019).",
-      "read": "The level of bank reserves is up 5% from a year ago, now $2.99 trillion.",
+      "read": "The level of bank reserves is little changed from a year ago, now $3.00 trillion.",
       "signal_status": "info",
       "value_format": "decimal",
       "percentile": {
-        "p": 44.8,
-        "since": 2016
+        "p": 45.4,
+        "since": 2017
       },
       "no_severity_reason": "A descriptive level of the monetary plumbing \u2014 this lens's verdict is carried by M2 money-supply growth."
     },
@@ -4278,8 +4270,8 @@
       "series_id": "RRPONTSYD",
       "observations": [
         {
-          "date": "2021-12-23",
-          "value": "1577.78"
+          "date": "2021-12-24",
+          "value": "."
         },
         {
           "date": "2021-12-27",
@@ -6992,18 +6984,22 @@
         {
           "date": "2026-12-16",
           "value": "9.871"
+        },
+        {
+          "date": "2026-12-17",
+          "value": "19.502"
         }
       ],
       "latest": {
-        "date": "2026-12-16",
-        "value": "9.871"
+        "date": "2026-12-17",
+        "value": "19.502"
       },
       "context": "Spare cash money-market funds park at the Fed overnight. It acts as the system's overflow tank: a high balance means excess liquidity; near zero means the buffer is spent and QT bites reserves directly.",
-      "read": "The overnight reverse-repo facility is up 535% from a year ago, now $9.9 billion.",
+      "read": "The overnight reverse-repo facility is up 88% from a year ago, now $19.5 billion.",
       "signal_status": "info",
       "value_format": "decimal",
       "percentile": {
-        "p": 21.8,
+        "p": 24.3,
         "since": 2021
       },
       "no_severity_reason": "A descriptive level of the monetary plumbing \u2014 this lens's verdict is carried by M2 money-supply growth."
