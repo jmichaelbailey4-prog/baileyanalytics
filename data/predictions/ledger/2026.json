@@ -26080,7 +26080,7 @@
       "direction_hit": true,
       "status_hit": true,
       "naive_error": 0.1999999999999993,
-      "revised_to": 10.3
+      "revised_to": 10.4
     },
     "prev_period": "2026-08-01"
   },
@@ -34086,7 +34086,7 @@
       "direction_hit": true,
       "status_hit": true,
       "naive_error": 1.1999999999999993,
-      "revised_to": 11.3
+      "revised_to": 11.5
     },
     "prev_period": "2026-09-01"
   },
@@ -40860,7 +40860,7 @@
       "direction_hit": true,
       "status_hit": true,
       "naive_error": 0.40000000000000036,
-      "revised_to": null
+      "revised_to": 11.8
     },
     "prev_period": "2026-10-01"
   },

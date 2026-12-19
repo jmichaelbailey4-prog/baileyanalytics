@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:16:49Z",
+  "generated_at": "2026-12-19T17:31:32Z",
   "last": {
     "business/business-credit/ci-loan-growth": {
       "id": "business/business-credit/ci-loan-growth@2026-11-01",
@@ -36,7 +36,7 @@
         "direction_hit": true,
         "status_hit": true,
         "naive_error": 0.40000000000000036,
-        "revised_to": null
+        "revised_to": 11.8
       },
       "prev_period": "2026-10-01"
     },
@@ -6043,7 +6043,7 @@
         "direction_hit": true,
         "status_hit": true,
         "naive_error": 0.40000000000000036,
-        "revised_to": null
+        "revised_to": 11.8
       },
       "prev_period": "2026-10-01"
     },
