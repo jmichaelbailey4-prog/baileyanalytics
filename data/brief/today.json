@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:16:49Z",
+  "generated_at": "2026-12-20T11:26:17Z",
   "transitions": [],
   "top_moves": [
     {
@@ -554,7 +554,7 @@
   "verdict": {
     "status": "watch",
     "shape": "contained-pressure",
-    "sentence": "Most of the economy is on solid footing \u2014 banks are solid \u2014 but the core economy is under real strain and household finances are stretched thin.",
+    "sentence": "The economy is holding up, but not without strain: the core economy is under real strain and household finances are stretched thin, while banks are solid.",
     "short": "Holding up, but the core economy is under real strain."
   },
   "watching": [
