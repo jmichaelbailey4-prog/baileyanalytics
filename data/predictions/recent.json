@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:26:17Z",
+  "generated_at": "2026-12-21T13:53:11Z",
   "last": {
     "business/business-credit/ci-loan-growth": {
       "id": "business/business-credit/ci-loan-growth@2026-11-01",
@@ -1417,7 +1417,7 @@
         "direction_hit": false,
         "status_hit": true,
         "naive_error": 990.3600000000006,
-        "revised_to": 46962.04
+        "revised_to": 45782.76
       },
       "now_value": 47242.56,
       "now_date": "2026-12-11"
@@ -1457,7 +1457,7 @@
         "direction_hit": false,
         "status_hit": true,
         "naive_error": 90.68000000000006,
-        "revised_to": 1563.56
+        "revised_to": 1513.79
       },
       "now_value": 1453.73,
       "now_date": "2026-12-11"
@@ -4386,7 +4386,7 @@
         "direction_hit": false,
         "status_hit": true,
         "naive_error": 90.68000000000006,
-        "revised_to": 1563.56
+        "revised_to": 1513.79
       },
       "now_value": 1453.73,
       "now_date": "2026-12-11"
@@ -4426,7 +4426,7 @@
         "direction_hit": false,
         "status_hit": true,
         "naive_error": 990.3600000000006,
-        "revised_to": 46962.04
+        "revised_to": 45782.76
       },
       "now_value": 47242.56,
       "now_date": "2026-12-11"
