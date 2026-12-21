@@ -1,29 +1,28 @@
 {
-  "last_updated": "2026-12-21T13:52:00Z",
-  "status": "watch",
+  "last_updated": "2026-12-21T21:33:56Z",
+  "status": "ok",
   "lenses": [
     {
       "id": "market-risk-sentiment",
       "title": "Risk Sentiment",
       "accent": "#FB7185",
-      "status": "watch",
-      "headline_read": "A few cracks are showing \u2014 sentiment is no longer all calm.",
+      "status": "ok",
+      "headline_read": "Markets are calm \u2014 volatility and credit stress are low.",
       "key_stats": [
         {
           "k": "VIX",
-          "v": "20.38",
-          "d": "3.39",
+          "v": "17.39",
+          "d": "2.99",
           "dir": "down"
         },
         {
           "k": "HY spread",
-          "v": "3.71%",
-          "d": "0.18%",
+          "v": "3.65%",
+          "d": "0.06%",
           "dir": "down"
         }
       ],
       "sparkline": [
-        19.45,
         18.39,
         17.52,
         16.91,
@@ -62,7 +61,8 @@
         24.61,
         25.4,
         23.77,
-        20.38
+        20.38,
+        17.39
       ]
     },
     {
@@ -74,8 +74,8 @@
       "key_stats": [
         {
           "k": "S&P 500",
-          "v": "7,197",
-          "d": "223",
+          "v": "7,301",
+          "d": "105",
           "dir": "up"
         },
         {
@@ -86,7 +86,6 @@
         }
       ],
       "sparkline": [
-        7663.43,
         7623.68,
         7676.77,
         7722.6,
@@ -125,7 +124,8 @@
         6984.58,
         6893.46,
         6974.08,
-        7196.6
+        7196.6,
+        7301.33
       ]
     },
     {
@@ -200,15 +200,15 @@
       "key_stats": [
         {
           "k": "BTC dominance",
-          "v": "53.96%",
-          "d": "0.34%",
+          "v": "53.04%",
+          "d": "1.26%",
           "dir": "down"
         },
         {
           "k": "Alt rotation",
-          "v": "106.57",
-          "d": "14.82",
-          "dir": "down"
+          "v": "109.06",
+          "d": "0.59",
+          "dir": "up"
         }
       ],
       "sparkline": [
@@ -251,7 +251,7 @@
         53.198160017560504,
         53.41776400538502,
         54.29589779379288,
-        53.956067899111915
+        53.035971941064645
       ]
     }
   ]

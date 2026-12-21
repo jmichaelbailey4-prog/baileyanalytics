@@ -2,7 +2,7 @@
   "id": "market-liquidity",
   "title": "Liquidity & the Fed",
   "accent": "#2DD4BF",
-  "last_updated": "2026-12-19T11:15:22Z",
+  "last_updated": "2026-12-21T21:33:30Z",
   "status": "ok",
   "headline_read": "Liquidity is ample \u2014 no monetary squeeze in sight.",
   "recessions": [
@@ -4270,8 +4270,8 @@
       "series_id": "RRPONTSYD",
       "observations": [
         {
-          "date": "2021-12-27",
-          "value": "1580.347"
+          "date": "2021-12-28",
+          "value": "1637.064"
         },
         {
           "date": "2022-01-03",
@@ -4892,18 +4892,6 @@
         {
           "date": "2024-12-16",
           "value": "110.753"
-        },
-        {
-          "date": "2024-12-18",
-          "value": "131.651"
-        },
-        {
-          "date": "2024-12-19",
-          "value": "112.417"
-        },
-        {
-          "date": "2024-12-20",
-          "value": "98.356"
         },
         {
           "date": "2024-12-23",
@@ -6984,18 +6972,22 @@
         {
           "date": "2026-12-18",
           "value": "0.468"
+        },
+        {
+          "date": "2026-12-21",
+          "value": "0.296"
         }
       ],
       "latest": {
-        "date": "2026-12-18",
-        "value": "0.468"
+        "date": "2026-12-21",
+        "value": "0.296"
       },
       "context": "Spare cash money-market funds park at the Fed overnight. It acts as the system's overflow tank: a high balance means excess liquidity; near zero means the buffer is spent and QT bites reserves directly.",
-      "read": "The overnight reverse-repo facility is down 96% from a year ago, now $0.5 billion.",
+      "read": "The overnight reverse-repo facility is down 90% from a year ago, now $0.3 billion.",
       "signal_status": "info",
       "value_format": "decimal",
       "percentile": {
-        "p": 6.6,
+        "p": 3.4,
         "since": 2021
       },
       "no_severity_reason": "A descriptive level of the monetary plumbing \u2014 this lens's verdict is carried by M2 money-supply growth."
