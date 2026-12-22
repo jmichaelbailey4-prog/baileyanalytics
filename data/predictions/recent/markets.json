@@ -432,7 +432,7 @@
         "direction_hit": false,
         "status_hit": true,
         "naive_error": 990.3600000000006,
-        "revised_to": 45782.76
+        "revised_to": 44995.99
       },
       "now_value": 47242.56,
       "now_date": "2026-12-11"
@@ -472,7 +472,7 @@
         "direction_hit": false,
         "status_hit": true,
         "naive_error": 90.68000000000006,
-        "revised_to": 1513.79
+        "revised_to": 1485.79
       },
       "now_value": 1453.73,
       "now_date": "2026-12-11"

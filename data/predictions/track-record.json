@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T21:34:59Z",
+  "generated_at": "2026-12-22T13:15:27Z",
   "since": "2026-06-12T14:20:31Z",
-  "graded": 1097,
-  "coverage": 462,
-  "calibration": 0.7839562443026435,
+  "graded": 1100,
+  "coverage": 465,
+  "calibration": 0.7836363636363637,
   "direction": 0.3795275590551181,
   "status": 0.8960629921259843,
   "skill": -0.001269057217475833,
@@ -49,9 +49,9 @@
       "skill": -0.07801683706298101
     },
     "global": {
-      "graded": 129,
-      "coverage": 82,
-      "calibration": 0.8527131782945736,
+      "graded": 132,
+      "coverage": 85,
+      "calibration": 0.8484848484848485,
       "direction": 0.5106382978723404,
       "status": 0.9361702127659575,
       "skill": 0.10492915942863368
