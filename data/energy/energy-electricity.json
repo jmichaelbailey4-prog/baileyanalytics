@@ -2,7 +2,7 @@
   "id": "energy-electricity",
   "title": "Electricity & the Grid",
   "accent": "#FBBF24",
-  "last_updated": "2026-11-24T16:44:55Z",
+  "last_updated": "2026-12-23T12:55:08Z",
   "status": "ok",
   "headline_read": "Power bills are steady.",
   "recessions": [
@@ -64,10 +64,6 @@
       "color": "#FBBF24",
       "series_id": "ELEC_PRICE_RES_US",
       "observations": [
-        {
-          "date": "2006-10",
-          "value": "10.58"
-        },
         {
           "date": "2006-11",
           "value": "10.18"
@@ -1023,21 +1019,25 @@
         {
           "date": "2026-09",
           "value": "18.17"
+        },
+        {
+          "date": "2026-10",
+          "value": "18.64"
         }
       ],
       "latest": {
-        "date": "2026-09",
-        "value": "18.17"
+        "date": "2026-10",
+        "value": "18.64"
       },
       "context": "The U.S. average residential electricity price (cents per kWh) \u2014 the power bill households pay every month.",
-      "read": "Electricity costs are roughly flat over the past year.",
+      "read": "Electricity costs are up 4% over the past year.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 97.5,
+        "p": 99.2,
         "since": 2006
       },
-      "scale_now": 0.6648
+      "scale_now": 3.844
     },
     {
       "id": "renewables-share",
@@ -1047,10 +1047,6 @@
       "color": "#34D399",
       "series_id": "RENEW_SHARE",
       "observations": [
-        {
-          "date": "2006-10",
-          "value": "7.9"
-        },
         {
           "date": "2006-11",
           "value": "9.2"
@@ -2006,18 +2002,22 @@
         {
           "date": "2026-09",
           "value": "22.1"
+        },
+        {
+          "date": "2026-10",
+          "value": "24.5"
         }
       ],
       "latest": {
-        "date": "2026-09",
-        "value": "22.1"
+        "date": "2026-10",
+        "value": "24.5"
       },
       "context": "The share of U.S. electricity generated from renewables (wind, solar, hydro, and more) \u2014 the clearest single read on the energy transition.",
-      "read": "Renewables: 22.1% of U.S. electricity generation, up 1.9 points over the past year.",
+      "read": "Renewables: 24.5% of U.S. electricity generation, steady over the past year.",
       "signal_status": "info",
       "value_format": "decimal",
       "percentile": {
-        "p": 83.3,
+        "p": 90.8,
         "since": 2006
       },
       "no_severity_reason": "A physical supply-and-demand reading, not a household cost \u2014 this lens's verdict comes from the price indicators.",
@@ -2031,10 +2031,6 @@
       "color": "#60A5FA",
       "series_id": "NG_SHARE",
       "observations": [
-        {
-          "date": "2006-10",
-          "value": "22.0"
-        },
         {
           "date": "2006-11",
           "value": "17.3"
@@ -2990,18 +2986,22 @@
         {
           "date": "2026-09",
           "value": "44.8"
+        },
+        {
+          "date": "2026-10",
+          "value": "43.0"
         }
       ],
       "latest": {
-        "date": "2026-09",
-        "value": "44.8"
+        "date": "2026-10",
+        "value": "43.0"
       },
       "context": "The share of U.S. electricity generated from natural gas \u2014 still the single largest source, and the swing fuel that balances the grid.",
-      "read": "Natural gas: 44.8% of U.S. electricity generation, down 0.9 points over the past year.",
+      "read": "Natural gas: 43.0% of U.S. electricity generation, up 1.3 points over the past year.",
       "signal_status": "info",
       "value_format": "decimal",
       "percentile": {
-        "p": 94.2,
+        "p": 90.4,
         "since": 2006
       },
       "no_severity_reason": "A physical supply-and-demand reading, not a household cost \u2014 this lens's verdict comes from the price indicators.",
@@ -3015,10 +3015,6 @@
       "color": "#38BDF8",
       "series_id": "NET_GEN_TOTAL",
       "observations": [
-        {
-          "date": "2006-10",
-          "value": "321567.09131"
-        },
         {
           "date": "2006-11",
           "value": "309158.82642"
@@ -3974,18 +3970,22 @@
         {
           "date": "2026-09",
           "value": "394918.36345"
+        },
+        {
+          "date": "2026-10",
+          "value": "352760.30186"
         }
       ],
       "latest": {
-        "date": "2026-09",
-        "value": "394918.36345"
+        "date": "2026-10",
+        "value": "352760.30186"
       },
       "context": "Total U.S. net electricity generation (GWh) \u2014 a read on how much power the economy is consuming.",
-      "read": "Net generation is up 7% from a year ago, now 394,918.",
+      "read": "Net generation is little changed from a year ago, now 352,760.",
       "signal_status": "info",
       "value_format": "thousands",
       "percentile": {
-        "p": 85.4,
+        "p": 64.6,
         "since": 2006
       },
       "no_severity_reason": "A physical supply-and-demand reading, not a household cost \u2014 this lens's verdict comes from the price indicators.",

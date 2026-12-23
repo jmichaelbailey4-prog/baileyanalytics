@@ -43117,5 +43117,44 @@
       "revised_to": null
     },
     "prev_period": "2026-12-14"
+  },
+  {
+    "id": "energy/energy-electricity/electricity-price@2026-10",
+    "key": "energy/energy-electricity/electricity-price",
+    "category": "energy",
+    "lens": "energy-electricity",
+    "indicator": "electricity-price",
+    "series_id": "ELEC_PRICE_RES_US",
+    "horizon": "next-print",
+    "target_period": "2026-10",
+    "due": "2026-11-15",
+    "made_at": "2026-11-24T16:45:49Z",
+    "model": "ets-seasonal@1",
+    "point": 17.9846,
+    "lo": 17.7354,
+    "hi": 18.4151,
+    "unit": "\u00a2/kWh",
+    "value_format": "decimal",
+    "prev_value": 18.17,
+    "why": "This projects the recent trend with the usual seasonal pattern for the month.",
+    "implied_status": "ok",
+    "current_status": "ok",
+    "descriptive": false,
+    "market_price": false,
+    "title": "Retail Electricity \u00b7 Residential",
+    "short": "Power price",
+    "lens_title": "Electricity & the Grid",
+    "href": "/dashboards/energy/electricity.html",
+    "grade": {
+      "actual": 18.64,
+      "graded_at": "2026-12-23T12:55:51Z",
+      "hit": false,
+      "abs_error": 0.6554000000000002,
+      "direction_hit": false,
+      "status_hit": true,
+      "naive_error": 0.46999999999999886,
+      "revised_to": null
+    },
+    "prev_period": "2026-09"
   }
 ]

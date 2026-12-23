@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "Today's Brief \u2014 2 alert \u00b7 6 elevated \u00b7 9 on watch",
+    "description": "Supply & Construction: Months' supply 8.00 months (\u25bc1.30 months)\nHousehold Income & Savings: Saving rate 4.10% (\u25b20.50%)\nCapital & Solvency: Risk-based capital 14.59% (\u25bc0.35%)\nRent & Shelter: Rent CPI 3.00% (\u25b20.20%)\nCommodities & Materials: Global food 6.30% (\u25bc3.60%)"
+  },
+  {
     "date": "2026-12-22",
     "title": "Today's Brief \u2014 2 alert \u00b7 6 elevated \u00b7 9 on watch",
     "description": "Supply & Construction: Months' supply 8.00 months (\u25bc1.30 months)\nHousehold Income & Savings: Saving rate 4.10% (\u25b20.50%)\nCapital & Solvency: Risk-based capital 14.59% (\u25bc0.35%)\nRent & Shelter: Rent CPI 3.00% (\u25b20.20%)\nCommodities & Materials: Global food 6.30% (\u25bc3.60%)"
@@ -143,10 +148,5 @@
     "date": "2026-11-23",
     "title": "Today's Brief \u2014 2 alert \u00b7 5 elevated \u00b7 9 on watch",
     "description": "Asset-Class Scoreboard: S&P 500 6,910 (\u25bc265)\nRisk Sentiment: VIX 35.89 (\u25b27.45)\nCrypto Market Structure: BTC dominance 57.98% (\u25bc0.77%)\nConcentrations & Funding: Uninsured dep. 41.64% (\u25b21.16%)\nAffordability & Financing: Affordability 100.70 (\u25bc4.50)"
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Today's Brief \u2014 2 alert \u00b7 4 elevated \u00b7 10 on watch",
-    "description": "Crypto Market Structure: BTC dominance 58.75% (\u25b20.78%)\nAsset-Class Scoreboard: S&P 500 7,176 (\u25bc148)\nConcentrations & Funding: Uninsured dep. 41.64% (\u25b21.16%)\nAffordability & Financing: Affordability 100.70 (\u25bc4.50)\nRisk Sentiment: VIX 28.44 (\u25b23.88)"
   }
 ]
