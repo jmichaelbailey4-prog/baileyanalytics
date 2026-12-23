@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T18:18:33Z",
-  "status": "watch",
+  "last_updated": "2026-12-23T19:31:14Z",
+  "status": "elevated",
   "lenses": [
     {
       "id": "housing-home-prices",
@@ -103,14 +103,14 @@
       "id": "housing-supply-construction",
       "title": "Supply & Construction",
       "accent": "#34D399",
-      "status": "watch",
-      "headline_read": "Housing supply is shifting \u2014 construction and inventory bear watching.",
+      "status": "alert",
+      "headline_read": "Housing supply is at an extreme \u2014 construction or inventory is flashing red.",
       "key_stats": [
         {
           "k": "Months' supply",
-          "v": "8.00 months",
-          "d": "1.30 months",
-          "dir": "down"
+          "v": "10.10 months",
+          "d": "1.20 months",
+          "dir": "up"
         },
         {
           "k": "Starts",
@@ -120,7 +120,6 @@
         }
       ],
       "sparkline": [
-        7.0,
         8.0,
         7.7,
         7.7,
@@ -157,9 +156,10 @@
         9.2,
         8.5,
         9.0,
-        8.5,
+        8.6,
         9.3,
-        8.0
+        8.9,
+        10.1
       ]
     },
     {

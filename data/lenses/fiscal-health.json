@@ -2,7 +2,7 @@
   "id": "fiscal-health",
   "title": "Fiscal Health",
   "accent": "#A78BFA",
-  "last_updated": "2026-12-18T11:47:41Z",
+  "last_updated": "2026-12-23T19:30:01Z",
   "status": "elevated",
   "headline_read": "The U.S. is borrowing heavily \u2014 debt and interest costs are climbing.",
   "recessions": [
@@ -1034,22 +1034,22 @@
         },
         {
           "date": "2026-07-01",
-          "value": "121.52583"
+          "value": "121.48319"
         }
       ],
       "latest": {
         "date": "2026-07-01",
-        "value": "121.52583"
+        "value": "121.48319"
       },
       "context": "Total federal debt measured against the size of the economy \u2014 the single most-cited gauge of fiscal sustainability. It crossed 100% around 2013 and has kept climbing.",
-      "read": "Federal debt is 122% of GDP \u2014 larger than the entire economy.",
+      "read": "Federal debt is 121% of GDP \u2014 larger than the entire economy.",
       "signal_status": "elevated",
       "value_format": "decimal",
       "percentile": {
         "p": 96.7,
         "since": 1966
       },
-      "scale_now": 121.5258
+      "scale_now": 121.4832
     },
     {
       "id": "deficit-12m",
@@ -4851,22 +4851,22 @@
         },
         {
           "date": "2026-07-01",
-          "value": "4.2"
+          "value": "4.3"
         }
       ],
       "latest": {
         "date": "2026-07-01",
-        "value": "4.2"
+        "value": "4.3"
       },
       "context": "How fast federal tax revenue is growing versus a year ago. Healthy receipts growth shrinks the deficit without any policy change; shrinking receipts usually mean a weakening economy.",
-      "read": "The federal tax take is growing 4.2% a year.",
+      "read": "The federal tax take is growing 4.3% a year.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 34.3,
+        "p": 35.6,
         "since": 1948
       },
-      "scale_now": 4.2
+      "scale_now": 4.3
     },
     {
       "id": "interest-cost",

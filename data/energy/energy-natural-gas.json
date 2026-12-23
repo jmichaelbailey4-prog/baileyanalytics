@@ -2,7 +2,7 @@
   "id": "energy-natural-gas",
   "title": "Natural Gas",
   "accent": "#60A5FA",
-  "last_updated": "2026-12-17T18:18:25Z",
+  "last_updated": "2026-12-23T19:31:08Z",
   "status": "ok",
   "headline_read": "Natural gas costs are stable or easing.",
   "recessions": [
@@ -65,11 +65,7 @@
       "series_id": "RNGWHHD",
       "observations": [
         {
-          "date": "2023-05-10",
-          "value": "2.12"
-        },
-        {
-          "date": "2023-05-15",
+          "date": "2023-05-17",
           "value": "2.25"
         },
         {
@@ -403,22 +399,6 @@
         {
           "date": "2024-12-16",
           "value": "2.87"
-        },
-        {
-          "date": "2024-12-17",
-          "value": "2.85"
-        },
-        {
-          "date": "2024-12-18",
-          "value": "3.01"
-        },
-        {
-          "date": "2024-12-19",
-          "value": "3.15"
-        },
-        {
-          "date": "2024-12-20",
-          "value": "3.1"
         },
         {
           "date": "2024-12-23",
@@ -2395,21 +2375,41 @@
         {
           "date": "2026-12-15",
           "value": "3.29"
+        },
+        {
+          "date": "2026-12-16",
+          "value": "3.55"
+        },
+        {
+          "date": "2026-12-17",
+          "value": "3.26"
+        },
+        {
+          "date": "2026-12-18",
+          "value": "3.22"
+        },
+        {
+          "date": "2026-12-21",
+          "value": "2.99"
+        },
+        {
+          "date": "2026-12-22",
+          "value": "2.7"
         }
       ],
       "latest": {
-        "date": "2026-12-15",
-        "value": "3.29"
+        "date": "2026-12-22",
+        "value": "2.7"
       },
       "context": "The U.S. benchmark natural-gas price ($/MMBtu) \u2014 it drives home heating bills and a large share of electricity generation cost.",
-      "read": "Natural gas costs are down 16% over the past year.",
+      "read": "Natural gas costs have fallen 26% over the past year \u2014 relief for households.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 82.0,
+        "p": 38.1,
         "since": 2023
       },
-      "scale_now": -15.641
+      "scale_now": -26.4305
     },
     {
       "id": "gas-storage",
@@ -2419,10 +2419,6 @@
       "color": "#38BDF8",
       "series_id": "NW2_EPG0_SWO_R48_BCF",
       "observations": [
-        {
-          "date": "2016-12-30",
-          "value": "3311"
-        },
         {
           "date": "2017-01-06",
           "value": "3160"
@@ -2662,10 +2658,6 @@
         {
           "date": "2021-12-03",
           "value": "3505"
-        },
-        {
-          "date": "2021-12-17",
-          "value": "3362"
         },
         {
           "date": "2021-12-24",
@@ -3706,19 +3698,23 @@
         {
           "date": "2026-12-11",
           "value": "3756"
+        },
+        {
+          "date": "2026-12-18",
+          "value": "3655"
         }
       ],
       "latest": {
-        "date": "2026-12-11",
-        "value": "3756"
+        "date": "2026-12-18",
+        "value": "3655"
       },
       "context": "Working natural gas held in underground storage (Bcf) \u2014 the cushion that buffers winter demand; low storage means price risk.",
-      "read": "Gas in storage is little changed from a year ago, now 3,756.",
+      "read": "Gas in storage is little changed from a year ago, now 3,655.",
       "signal_status": "info",
       "value_format": "thousands",
       "percentile": {
-        "p": 92.3,
-        "since": 2016
+        "p": 88.8,
+        "since": 2017
       },
       "no_severity_reason": "A physical supply-and-demand reading, not a household cost \u2014 this lens's verdict comes from the price indicators."
     },

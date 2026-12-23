@@ -2,7 +2,7 @@
   "id": "consumer-spending",
   "title": "Consumer Spending",
   "accent": "#34D399",
-  "last_updated": "2026-12-16T16:35:06Z",
+  "last_updated": "2026-12-23T19:31:18Z",
   "status": "ok",
   "headline_read": "Consumers are still spending at a healthy pace.",
   "recessions": [
@@ -1132,7 +1132,7 @@
       "series_id": "PCEC96",
       "observations": [
         {
-          "date": "2006-11-01",
+          "date": "2006-12-01",
           "value": "."
         },
         {
@@ -1921,34 +1921,38 @@
         },
         {
           "date": "2026-07-01",
-          "value": "2.37945"
+          "value": "2.33700"
         },
         {
           "date": "2026-08-01",
-          "value": "2.78226"
+          "value": "2.72177"
         },
         {
           "date": "2026-09-01",
-          "value": "2.72503"
+          "value": "2.66826"
         },
         {
           "date": "2026-10-01",
-          "value": "2.50366"
+          "value": "2.36561"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "2.54162"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "2.50366"
+        "date": "2026-11-01",
+        "value": "2.54162"
       },
       "context": "Total household consumption adjusted for inflation \u2014 the cleanest read on whether people are actually buying more, or just paying more.",
       "read": "Real consumer spending is up 2.5% from a year ago \u2014 a steady pace.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 59.3,
+        "p": 61.2,
         "since": 2008
       },
-      "scale_now": 2.5037
+      "scale_now": 2.5416
     },
     {
       "id": "auto-sales",
@@ -3256,22 +3260,22 @@
         },
         {
           "date": "2026-11-01",
-          "value": "16.213"
+          "value": "16.205"
         }
       ],
       "latest": {
         "date": "2026-11-01",
-        "value": "16.213"
+        "value": "16.205"
       },
       "context": "Light-vehicle sales in millions at an annual rate \u2014 the classic big-ticket purchase. Households delay new cars first when budgets tighten.",
       "read": "Vehicle sales are at 16.2 million a year \u2014 a healthy big-ticket pace.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 62.7,
+        "p": 62.5,
         "since": 1976
       },
-      "scale_now": 16.213
+      "scale_now": 16.205
     }
   ]
 }

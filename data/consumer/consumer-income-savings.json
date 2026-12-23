@@ -2,7 +2,7 @@
   "id": "consumer-income-savings",
   "title": "Household Income & Savings",
   "accent": "#FBBF24",
-  "last_updated": "2026-12-10T21:40:30Z",
+  "last_updated": "2026-12-23T19:31:18Z",
   "status": "watch",
   "headline_read": "Household finances are tightening \u2014 cushions are shrinking.",
   "recessions": [
@@ -1618,34 +1618,38 @@
         },
         {
           "date": "2026-07-01",
-          "value": "4.4"
+          "value": "4.5"
         },
         {
           "date": "2026-08-01",
-          "value": "3.9"
+          "value": "4"
         },
         {
           "date": "2026-09-01",
-          "value": "3.6"
+          "value": "3.7"
         },
         {
           "date": "2026-10-01",
-          "value": "4.1"
+          "value": "4.3"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "4.2"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "4.1"
+        "date": "2026-11-01",
+        "value": "4.2"
       },
       "context": "The share of after-tax income households save each month. A thin saving rate means no shock absorber \u2014 the historical norm is 5-8%.",
-      "read": "The saving rate is 4.1% \u2014 thinner than the historical norm.",
+      "read": "The saving rate is 4.2% \u2014 thinner than the historical norm.",
       "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 7.9,
+        "p": 8.5,
         "since": 1959
       },
-      "scale_now": 4.1
+      "scale_now": 4.2
     },
     {
       "id": "real-income",
@@ -3209,34 +3213,38 @@
         },
         {
           "date": "2026-07-01",
-          "value": "1.37563"
+          "value": "1.42303"
         },
         {
           "date": "2026-08-01",
-          "value": "1.25179"
+          "value": "1.30681"
         },
         {
           "date": "2026-09-01",
-          "value": "0.96082"
+          "value": "0.96247"
         },
         {
           "date": "2026-10-01",
-          "value": "1.60664"
+          "value": "1.57691"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "1.68942"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "1.60664"
+        "date": "2026-11-01",
+        "value": "1.68942"
       },
       "context": "After-tax household income adjusted for inflation. When it falls, spending can only be sustained by savings or debt \u2014 and both run out.",
-      "read": "Real income is up 1.6% from a year ago \u2014 purchasing power is growing.",
+      "read": "Real income is up 1.7% from a year ago \u2014 purchasing power is growing.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 20.6,
+        "p": 22.0,
         "since": 1960
       },
-      "scale_now": 1.6066
+      "scale_now": 1.6894
     },
     {
       "id": "net-worth",

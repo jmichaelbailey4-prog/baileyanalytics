@@ -2,7 +2,7 @@
   "id": "cost-of-living",
   "title": "The Cost of Living",
   "accent": "#FBBF24",
-  "last_updated": "2026-12-10T21:39:25Z",
+  "last_updated": "2026-12-23T19:30:01Z",
   "status": "watch",
   "headline_read": "Inflation has cooled but isn't beaten \u2014 still above target.",
   "recessions": [
@@ -5008,34 +5008,38 @@
         },
         {
           "date": "2026-07-01",
-          "value": "3.37179"
+          "value": "3.37651"
         },
         {
           "date": "2026-08-01",
-          "value": "3.45519"
+          "value": "3.46305"
         },
         {
           "date": "2026-09-01",
-          "value": "3.66925"
+          "value": "3.70373"
         },
         {
           "date": "2026-10-01",
-          "value": "3.84459"
+          "value": "3.89937"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "3.75024"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "3.84459"
+        "date": "2026-11-01",
+        "value": "3.75024"
       },
       "context": "The Personal Consumption Expenditures price index \u2014 the inflation gauge the Federal Reserve watches most closely when setting interest rates.",
       "read": "Running at 3.8% a year \u2014 still above the Fed's 2% goal.",
       "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 70.7,
+        "p": 69.1,
         "since": 1960
       },
-      "scale_now": 3.8446
+      "scale_now": 3.7502
     },
     {
       "id": "core-pce",
@@ -6599,34 +6603,38 @@
         },
         {
           "date": "2026-07-01",
-          "value": "2.99534"
+          "value": "2.99930"
         },
         {
           "date": "2026-08-01",
-          "value": "3.04708"
+          "value": "3.05576"
         },
         {
           "date": "2026-09-01",
-          "value": "3.14243"
+          "value": "3.18024"
         },
         {
           "date": "2026-10-01",
-          "value": "3.26112"
+          "value": "3.32010"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "3.41308"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "3.26112"
+        "date": "2026-11-01",
+        "value": "3.41308"
       },
       "context": "PCE excluding food and energy \u2014 the measure the Fed's 2% target is actually stated in. When policymakers say \u201cinflation,\u201d this is the number they mean.",
-      "read": "Running at 3.3% a year \u2014 still above the Fed's 2% goal.",
+      "read": "Running at 3.4% a year \u2014 still above the Fed's 2% goal.",
       "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 62.5,
+        "p": 63.8,
         "since": 1960
       },
-      "scale_now": 3.2611
+      "scale_now": 3.4131
     },
     {
       "id": "real-wages",

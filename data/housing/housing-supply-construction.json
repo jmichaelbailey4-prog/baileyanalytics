@@ -2,9 +2,9 @@
   "id": "housing-supply-construction",
   "title": "Supply & Construction",
   "accent": "#34D399",
-  "last_updated": "2026-12-17T18:18:33Z",
-  "status": "watch",
-  "headline_read": "Housing supply is shifting \u2014 construction and inventory bear watching.",
+  "last_updated": "2026-12-23T19:31:14Z",
+  "status": "alert",
+  "headline_read": "Housing supply is at an extreme \u2014 construction or inventory is flashing red.",
   "recessions": [
     {
       "start": "1948-12-01",
@@ -65,8 +65,8 @@
       "series_id": "MSACSR",
       "observations": [
         {
-          "date": "1963-07-01",
-          "value": "4.6"
+          "date": "1963-08-01",
+          "value": "5.6"
         },
         {
           "date": "1963-10-01",
@@ -1550,7 +1550,7 @@
         },
         {
           "date": "2026-08-01",
-          "value": "8.5"
+          "value": "8.6"
         },
         {
           "date": "2026-09-01",
@@ -1558,22 +1558,26 @@
         },
         {
           "date": "2026-10-01",
-          "value": "8"
+          "value": "8.9"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "10.1"
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": "8"
+        "date": "2026-11-01",
+        "value": "10.1"
       },
       "context": "How many months it would take to sell every new home on the market at the current sales pace. Roughly 4-6 months is balanced; more is a glut, less is a squeeze.",
-      "read": "8.0 months of new-home supply \u2014 inventory is building up.",
-      "signal_status": "watch",
+      "read": "10.1 months of new-home supply \u2014 a severe glut.",
+      "signal_status": "alert",
       "value_format": "decimal",
       "percentile": {
-        "p": 82.6,
+        "p": 97.0,
         "since": 1963
       },
-      "scale_now": 8.0
+      "scale_now": 10.1
     },
     {
       "id": "housing-starts",
@@ -4716,22 +4720,22 @@
         },
         {
           "date": "2026-11-01",
-          "value": "1191"
+          "value": "1214"
         }
       ],
       "latest": {
         "date": "2026-11-01",
-        "value": "1191"
+        "value": "1214"
       },
       "context": "Permits pulled for new housing units, in thousands at an annual rate \u2014 the step before starts, so it leads the rest of the construction pipeline.",
-      "read": "Permitting: down 16% from a year ago \u2014 cooling.",
+      "read": "Permitting: down 14% from a year ago \u2014 cooling.",
       "signal_status": "watch",
       "value_format": "thousands",
       "percentile": {
-        "p": 28.9,
+        "p": 31.0,
         "since": 1961
       },
-      "scale_now": -15.7709
+      "scale_now": -14.1443
     },
     {
       "id": "active-listings",

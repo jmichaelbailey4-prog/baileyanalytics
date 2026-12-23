@@ -2,7 +2,7 @@
   "id": "market-risk-sentiment",
   "title": "Risk Sentiment",
   "accent": "#FB7185",
-  "last_updated": "2026-12-22T19:51:04Z",
+  "last_updated": "2026-12-23T19:30:21Z",
   "status": "ok",
   "headline_read": "Markets are calm \u2014 volatility and credit stress are low.",
   "recessions": [
@@ -65,8 +65,8 @@
       "series_id": "VIXCLS",
       "observations": [
         {
-          "date": "1990-07-24",
-          "value": "21.79"
+          "date": "1990-07-25",
+          "value": "20.19"
         },
         {
           "date": "1990-10-01",
@@ -409,8 +409,8 @@
           "value": "45.45"
         },
         {
-          "date": "2011-12-21",
-          "value": "21.43"
+          "date": "2011-12-22",
+          "value": "21.16"
         },
         {
           "date": "2012-01-02",
@@ -893,8 +893,8 @@
           "value": "31.12"
         },
         {
-          "date": "2021-12-21",
-          "value": "21.01"
+          "date": "2021-12-22",
+          "value": "18.63"
         },
         {
           "date": "2021-12-27",
@@ -3603,21 +3603,25 @@
         {
           "date": "2026-12-21",
           "value": "17"
+        },
+        {
+          "date": "2026-12-22",
+          "value": "17.35"
         }
       ],
       "latest": {
-        "date": "2026-12-21",
-        "value": "17"
+        "date": "2026-12-22",
+        "value": "17.35"
       },
       "context": "The market's 'fear gauge' \u2014 the expected volatility of the S&P 500 over the coming month. It spikes when investors are scared and falls when calm.",
-      "read": "The VIX is at 17.0 \u2014 markets are calm.",
+      "read": "The VIX is at 17.4 \u2014 markets are calm.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 46.8,
+        "p": 49.0,
         "since": 1990
       },
-      "scale_now": 17.0
+      "scale_now": 17.35
     },
     {
       "id": "hy-spread",
@@ -6042,21 +6046,25 @@
         {
           "date": "2026-12-21",
           "value": "3.57"
+        },
+        {
+          "date": "2026-12-22",
+          "value": "3.58"
         }
       ],
       "latest": {
-        "date": "2026-12-21",
-        "value": "3.57"
+        "date": "2026-12-22",
+        "value": "3.58"
       },
       "context": "The extra yield investors demand to hold risky 'junk' corporate bonds over Treasuries. It widens when markets fear defaults \u2014 an early stress signal. Note: FRED serves only a rolling ~3-year window of this ICE BofA series, so its chart history is shorter than the other indicators here.",
-      "read": "The high-yield spread is 3.57% \u2014 tight, signaling calm credit conditions.",
+      "read": "The high-yield spread is 3.58% \u2014 tight, signaling calm credit conditions.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 90.2,
+        "p": 90.4,
         "since": 2023
       },
-      "scale_now": 3.57
+      "scale_now": 3.58
     },
     {
       "id": "ig-spread",
@@ -8481,21 +8489,25 @@
         {
           "date": "2026-12-21",
           "value": "0.96"
+        },
+        {
+          "date": "2026-12-22",
+          "value": "0.97"
         }
       ],
       "latest": {
-        "date": "2026-12-21",
-        "value": "0.96"
+        "date": "2026-12-22",
+        "value": "0.97"
       },
       "context": "The same risk premium for higher-quality corporate bonds. Because these borrowers are safer, widening here signals stress reaching the core of credit. Note: FRED serves only a rolling ~3-year window of this ICE BofA series, so its chart history is shorter than the other indicators here.",
-      "read": "The investment-grade spread is 0.96% \u2014 tight, signaling calm credit conditions.",
+      "read": "The investment-grade spread is 0.97% \u2014 tight, signaling calm credit conditions.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 78.6,
+        "p": 82.0,
         "since": 2023
       },
-      "scale_now": 0.96
+      "scale_now": 0.97
     },
     {
       "id": "nfci",
@@ -8506,12 +8518,12 @@
       "series_id": "NFCI",
       "observations": [
         {
-          "date": "1971-05-21",
-          "value": "1.459"
+          "date": "1971-05-28",
+          "value": "1.407"
         },
         {
           "date": "1971-07-02",
-          "value": "0.987"
+          "value": "0.988"
         },
         {
           "date": "1971-10-01",
@@ -8523,7 +8535,7 @@
         },
         {
           "date": "1972-04-07",
-          "value": "0.3"
+          "value": "0.301"
         },
         {
           "date": "1972-07-07",
@@ -8531,11 +8543,11 @@
         },
         {
           "date": "1972-10-06",
-          "value": "-0.131"
+          "value": "-0.13"
         },
         {
           "date": "1973-01-05",
-          "value": "-0.13"
+          "value": "-0.129"
         },
         {
           "date": "1973-04-06",
@@ -8543,11 +8555,11 @@
         },
         {
           "date": "1973-07-06",
-          "value": "1.382"
+          "value": "1.383"
         },
         {
           "date": "1973-10-05",
-          "value": "2.393"
+          "value": "2.394"
         },
         {
           "date": "1974-01-04",
@@ -8559,11 +8571,11 @@
         },
         {
           "date": "1974-07-05",
-          "value": "5.062"
+          "value": "5.063"
         },
         {
           "date": "1974-10-04",
-          "value": "3.844"
+          "value": "3.845"
         },
         {
           "date": "1975-01-03",
@@ -8571,7 +8583,7 @@
         },
         {
           "date": "1975-04-04",
-          "value": "0.594"
+          "value": "0.595"
         },
         {
           "date": "1975-07-04",
@@ -8595,7 +8607,7 @@
         },
         {
           "date": "1976-10-01",
-          "value": "-0.717"
+          "value": "-0.716"
         },
         {
           "date": "1977-01-07",
@@ -8611,7 +8623,7 @@
         },
         {
           "date": "1977-10-07",
-          "value": "-0.344"
+          "value": "-0.343"
         },
         {
           "date": "1978-01-06",
@@ -8651,7 +8663,7 @@
         },
         {
           "date": "1980-04-04",
-          "value": "3.924"
+          "value": "3.925"
         },
         {
           "date": "1980-07-04",
@@ -8659,7 +8671,7 @@
         },
         {
           "date": "1980-10-03",
-          "value": "1.341"
+          "value": "1.342"
         },
         {
           "date": "1981-01-02",
@@ -8667,15 +8679,15 @@
         },
         {
           "date": "1981-04-03",
-          "value": "1.691"
+          "value": "1.692"
         },
         {
           "date": "1981-07-03",
-          "value": "3.428"
+          "value": "3.429"
         },
         {
           "date": "1981-10-02",
-          "value": "2.945"
+          "value": "2.946"
         },
         {
           "date": "1982-01-01",
@@ -8683,7 +8695,7 @@
         },
         {
           "date": "1982-04-02",
-          "value": "2.135"
+          "value": "2.136"
         },
         {
           "date": "1982-07-02",
@@ -8695,7 +8707,7 @@
         },
         {
           "date": "1983-01-07",
-          "value": "0.459"
+          "value": "0.46"
         },
         {
           "date": "1983-04-01",
@@ -8703,7 +8715,7 @@
         },
         {
           "date": "1983-07-01",
-          "value": "-0.151"
+          "value": "-0.15"
         },
         {
           "date": "1983-10-07",
@@ -8783,7 +8795,7 @@
         },
         {
           "date": "1988-07-01",
-          "value": "0.334"
+          "value": "0.335"
         },
         {
           "date": "1988-10-07",
@@ -8815,7 +8827,7 @@
         },
         {
           "date": "1990-07-06",
-          "value": "-0.15"
+          "value": "-0.149"
         },
         {
           "date": "1990-10-05",
@@ -8971,7 +8983,7 @@
         },
         {
           "date": "2000-04-07",
-          "value": "-0.072"
+          "value": "-0.071"
         },
         {
           "date": "2000-07-07",
@@ -9019,11 +9031,11 @@
         },
         {
           "date": "2003-04-04",
-          "value": "-0.607"
+          "value": "-0.606"
         },
         {
           "date": "2003-07-04",
-          "value": "-0.711"
+          "value": "-0.71"
         },
         {
           "date": "2003-10-03",
@@ -9051,7 +9063,7 @@
         },
         {
           "date": "2005-04-01",
-          "value": "-0.649"
+          "value": "-0.648"
         },
         {
           "date": "2005-07-01",
@@ -9095,7 +9107,7 @@
         },
         {
           "date": "2008-01-04",
-          "value": "0.478"
+          "value": "0.477"
         },
         {
           "date": "2008-04-04",
@@ -9111,7 +9123,7 @@
         },
         {
           "date": "2009-01-02",
-          "value": "2.58"
+          "value": "2.581"
         },
         {
           "date": "2009-04-03",
@@ -9123,7 +9135,7 @@
         },
         {
           "date": "2009-10-02",
-          "value": "0.09"
+          "value": "0.091"
         },
         {
           "date": "2010-01-01",
@@ -9158,8 +9170,8 @@
           "value": "-0.045"
         },
         {
-          "date": "2011-12-16",
-          "value": "-0.086"
+          "date": "2011-12-23",
+          "value": "-0.11"
         },
         {
           "date": "2012-01-06",
@@ -9539,7 +9551,7 @@
         },
         {
           "date": "2019-11-01",
-          "value": "-0.561"
+          "value": "-0.56"
         },
         {
           "date": "2019-12-06",
@@ -9642,10 +9654,6 @@
           "value": "-0.541"
         },
         {
-          "date": "2021-12-17",
-          "value": "-0.541"
-        },
-        {
           "date": "2021-12-24",
           "value": "-0.548"
         },
@@ -9691,7 +9699,7 @@
         },
         {
           "date": "2022-03-11",
-          "value": "-0.392"
+          "value": "-0.391"
         },
         {
           "date": "2022-03-18",
@@ -9891,7 +9899,7 @@
         },
         {
           "date": "2023-02-24",
-          "value": "-0.27"
+          "value": "-0.269"
         },
         {
           "date": "2023-03-03",
@@ -9931,7 +9939,7 @@
         },
         {
           "date": "2023-05-05",
-          "value": "-0.198"
+          "value": "-0.197"
         },
         {
           "date": "2023-05-12",
@@ -10079,7 +10087,7 @@
         },
         {
           "date": "2024-01-19",
-          "value": "-0.389"
+          "value": "-0.388"
         },
         {
           "date": "2024-01-26",
@@ -10203,7 +10211,7 @@
         },
         {
           "date": "2024-08-23",
-          "value": "-0.381"
+          "value": "-0.38"
         },
         {
           "date": "2024-08-30",
@@ -10215,7 +10223,7 @@
         },
         {
           "date": "2024-09-13",
-          "value": "-0.414"
+          "value": "-0.413"
         },
         {
           "date": "2024-09-20",
@@ -10263,7 +10271,7 @@
         },
         {
           "date": "2024-12-06",
-          "value": "-0.479"
+          "value": "-0.478"
         },
         {
           "date": "2024-12-13",
@@ -10271,7 +10279,7 @@
         },
         {
           "date": "2024-12-20",
-          "value": "-0.482"
+          "value": "-0.481"
         },
         {
           "date": "2024-12-27",
@@ -10407,7 +10415,7 @@
         },
         {
           "date": "2025-08-15",
-          "value": "-0.525"
+          "value": "-0.524"
         },
         {
           "date": "2025-08-22",
@@ -10419,7 +10427,7 @@
         },
         {
           "date": "2025-09-05",
-          "value": "-0.527"
+          "value": "-0.526"
         },
         {
           "date": "2025-09-12",
@@ -10519,7 +10527,7 @@
         },
         {
           "date": "2026-02-27",
-          "value": "-0.508"
+          "value": "-0.507"
         },
         {
           "date": "2026-03-06",
@@ -10635,7 +10643,7 @@
         },
         {
           "date": "2026-09-18",
-          "value": "-0.521"
+          "value": "-0.52"
         },
         {
           "date": "2026-09-25",
@@ -10684,21 +10692,25 @@
         {
           "date": "2026-12-11",
           "value": "-0.433"
+        },
+        {
+          "date": "2026-12-18",
+          "value": "-0.438"
         }
       ],
       "latest": {
-        "date": "2026-12-11",
-        "value": "-0.433"
+        "date": "2026-12-18",
+        "value": "-0.438"
       },
       "context": "The Chicago Fed's broad gauge of financial conditions across money, debt, and equity markets. Zero is average; positive means tighter (more stressed) than normal.",
-      "read": "The NFCI is -0.43 \u2014 financial conditions are looser than average.",
+      "read": "The NFCI is -0.44 \u2014 financial conditions are looser than average.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 46.2,
+        "p": 45.5,
         "since": 1971
       },
-      "scale_now": -0.433
+      "scale_now": -0.438
     }
   ]
 }

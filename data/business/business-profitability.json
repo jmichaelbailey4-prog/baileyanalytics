@@ -2,7 +2,7 @@
   "id": "business-profitability",
   "title": "Corporate Profits",
   "accent": "#34D399",
-  "last_updated": "2026-11-25T16:33:34Z",
+  "last_updated": "2026-12-23T19:31:23Z",
   "status": "ok",
   "headline_read": "Corporate America is profitable \u2014 earnings are growing.",
   "recessions": [
@@ -1322,22 +1322,22 @@
         },
         {
           "date": "2026-07-01",
-          "value": "23.1"
+          "value": "23.2"
         }
       ],
       "latest": {
         "date": "2026-07-01",
-        "value": "23.1"
+        "value": "23.2"
       },
       "context": "How fast after-tax corporate profits are growing versus a year ago (quarterly, all U.S. corporations \u2014 about $3.9 trillion a year). Falling profits are how downturns reach hiring and investment.",
-      "read": "Corporate profits are growing 23.1% a year.",
+      "read": "Corporate profits are growing 23.2% a year.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
         "p": 85.4,
         "since": 1948
       },
-      "scale_now": 23.1
+      "scale_now": 23.2
     },
     {
       "id": "nonfinancial-profits",
@@ -2605,22 +2605,22 @@
         },
         {
           "date": "2026-07-01",
-          "value": "28.1"
+          "value": "28.5"
         }
       ],
       "latest": {
         "date": "2026-07-01",
-        "value": "28.1"
+        "value": "28.5"
       },
       "context": "The same after-tax profit growth for nonfinancial corporations only \u2014 the 'Main Street corporates' read, with banks stripped out.",
-      "read": "Nonfinancial corporate profits are growing 28.1% a year.",
+      "read": "Nonfinancial corporate profits are growing 28.5% a year.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 83.5,
+        "p": 83.8,
         "since": 1948
       },
-      "scale_now": 28.1
+      "scale_now": 28.5
     },
     {
       "id": "profit-share",
@@ -5187,19 +5187,19 @@
         },
         {
           "date": "2026-07-01",
-          "value": "5.9"
+          "value": "5.5"
         }
       ],
       "latest": {
         "date": "2026-07-01",
-        "value": "5.9"
+        "value": "5.5"
       },
       "context": "Income of unincorporated businesses \u2014 sole proprietors and partnerships. The closest thing to a small-business earnings line.",
-      "read": "Proprietors' income is rising 5.9% a year.",
+      "read": "Proprietors' income is rising 5.5% a year.",
       "signal_status": "info",
       "value_format": "decimal",
       "percentile": {
-        "p": 56.8,
+        "p": 53.3,
         "since": 1948
       },
       "no_severity_reason": "Shown for context \u2014 proprietors' income (which includes farm income) is too volatile to score cleanly."
