@@ -2,7 +2,7 @@
   "id": "recession-watch",
   "title": "Recession Watch",
   "accent": "#F87171",
-  "last_updated": "2026-12-24T12:58:30Z",
+  "last_updated": "2026-12-24T19:26:56Z",
   "status": "ok",
   "headline_read": "The economy looks steady \u2014 no major recession signals right now.",
   "recessions": [
@@ -5434,8 +5434,8 @@
       "series_id": "ICSA",
       "observations": [
         {
-          "date": "1967-07-22",
-          "value": "240000"
+          "date": "1967-07-29",
+          "value": "209000"
         },
         {
           "date": "1967-10-07",
@@ -6146,8 +6146,8 @@
           "value": "405000"
         },
         {
-          "date": "2011-12-17",
-          "value": "368000"
+          "date": "2011-12-24",
+          "value": "386000"
         },
         {
           "date": "2012-01-07",
@@ -6628,10 +6628,6 @@
         {
           "date": "2021-12-04",
           "value": "206000"
-        },
-        {
-          "date": "2021-12-18",
-          "value": "215000"
         },
         {
           "date": "2021-12-25",
@@ -7672,10 +7668,14 @@
         {
           "date": "2026-12-12",
           "value": "181000"
+        },
+        {
+          "date": "2026-12-19",
+          "value": "181000"
         }
       ],
       "latest": {
-        "date": "2026-12-12",
+        "date": "2026-12-19",
         "value": "181000"
       },
       "context": "How many people filed for unemployment benefits last week \u2014 the freshest read on layoffs. A sustained climb is one of the earliest signs of a weakening economy.",

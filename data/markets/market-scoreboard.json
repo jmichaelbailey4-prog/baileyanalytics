@@ -2,7 +2,7 @@
   "id": "market-scoreboard",
   "title": "Asset-Class Scoreboard",
   "accent": "#22D3EE",
-  "last_updated": "2026-12-24T12:58:35Z",
+  "last_updated": "2026-12-24T19:27:02Z",
   "status": "neutral",
   "headline_read": "How the major asset classes are moving right now.",
   "recessions": [
@@ -8912,15 +8912,15 @@
         },
         {
           "date": "2026-12-24",
-          "value": "3653.30"
+          "value": "3646.70"
         }
       ],
       "latest": {
         "date": "2026-12-24",
-        "value": "3653.30"
+        "value": "3646.70"
       },
       "context": "Gold (dollars per troy ounce) \u2014 the classic safe-haven asset investors flee to in times of stress. Sourced from Yahoo Finance (COMEX futures).",
-      "read": "Gold is down 19% over the past year, now 3,653.30.",
+      "read": "Gold is down 19% over the past year, now 3,646.70.",
       "signal_status": "down",
       "value_format": "thousands",
       "percentile": {
