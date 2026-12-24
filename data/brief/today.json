@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-23T19:32:12Z",
-  "transitions": [
-    {
-      "lens_id": "housing-supply-construction",
-      "lens_title": "Supply & Construction",
-      "category": "housing",
-      "href": "/dashboards/housing/supply-construction.html",
-      "from_status": "watch",
-      "to_status": "alert",
-      "direction": "worsening",
-      "headline": "Housing supply is at an extreme \u2014 construction or inventory is flashing red."
-    }
-  ],
+  "generated_at": "2026-12-24T13:01:48Z",
+  "transitions": [],
   "top_moves": [
     {
       "lens_id": "business-investment",
@@ -67,6 +56,61 @@
       "delta": "2.80%",
       "dir": "down",
       "why": "Core capex: its sharpest drop in this view."
+    },
+    {
+      "lens_id": "housing-supply-construction",
+      "lens_title": "Supply & Construction",
+      "category": "housing",
+      "href": "/dashboards/housing/supply-construction.html",
+      "headline": "Housing supply is at an extreme \u2014 construction or inventory is flashing red.",
+      "accent": "#34D399",
+      "sparkline": [
+        8.0,
+        7.7,
+        7.7,
+        8.9,
+        8.6,
+        8.1,
+        8.5,
+        8.2,
+        7.9,
+        8.3,
+        8.2,
+        7.6,
+        8.2,
+        7.9,
+        9.1,
+        8.8,
+        8.4,
+        9.0,
+        9.4,
+        9.3,
+        8.6,
+        9.7,
+        9.0,
+        9.2,
+        8.5,
+        8.2,
+        9.0,
+        7.7,
+        7.9,
+        9.9,
+        9.3,
+        8.7,
+        9.0,
+        9.2,
+        8.5,
+        9.0,
+        8.6,
+        9.3,
+        8.9,
+        10.1
+      ],
+      "stat_label": "Months' supply",
+      "stat_value": "10.10 months",
+      "delta": "1.20 months",
+      "dir": "up",
+      "why": "Months' supply: a fresh high in this view."
     },
     {
       "lens_id": "energy-natural-gas",
@@ -510,7 +554,7 @@
   "verdict": {
     "status": "watch",
     "shape": "contained-pressure",
-    "sentence": "Pressure is real but contained: the housing market is out of balance and the core economy is under real strain; meanwhile banks are solid and markets are calm.",
+    "sentence": "The economy is holding up, but not without strain: the housing market is out of balance and the core economy is under real strain, while banks are solid and markets are calm.",
     "short": "Holding up, but the housing market is out of balance."
   },
   "watching": [
