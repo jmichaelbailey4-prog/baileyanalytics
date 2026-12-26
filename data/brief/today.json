@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:16:04Z",
+  "generated_at": "2026-12-26T12:10:39Z",
   "transitions": [],
   "top_moves": [
     {
@@ -554,7 +554,7 @@
   "verdict": {
     "status": "watch",
     "shape": "contained-pressure",
-    "sentence": "Most of the economy is on solid footing \u2014 banks are solid and markets are calm \u2014 but the housing market is out of balance and the core economy is under real strain.",
+    "sentence": "Pressure is real but contained: the housing market is out of balance and the core economy is under real strain; meanwhile banks are solid and markets are calm.",
     "short": "Holding up, but the housing market is out of balance."
   },
   "watching": [

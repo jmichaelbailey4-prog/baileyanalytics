@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T19:28:54Z",
+  "generated_at": "2026-12-26T12:10:39Z",
   "since": "2026-06-12T14:20:31Z",
-  "graded": 1120,
-  "coverage": 469,
-  "calibration": 0.7839285714285714,
+  "graded": 1122,
+  "coverage": 471,
+  "calibration": 0.7843137254901961,
   "direction": 0.3824884792626728,
   "status": 0.8970814132104454,
   "skill": -0.001268641906903678,
@@ -65,9 +65,9 @@
       "skill": -0.06846499089544
     },
     "markets": {
-      "graded": 327,
-      "coverage": 211,
-      "calibration": 0.7584097859327217,
+      "graded": 329,
+      "coverage": 213,
+      "calibration": 0.7598784194528876,
       "direction": 0.43103448275862066,
       "status": 0.9568965517241379,
       "skill": 0.03507408997237249
