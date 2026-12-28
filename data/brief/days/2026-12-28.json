@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-28T15:12:12Z",
-  "transitions": [],
+  "generated_at": "2026-12-28T23:17:13Z",
+  "transitions": [
+    {
+      "lens_id": "global-dollar-currencies",
+      "lens_title": "The Dollar & Currencies",
+      "category": "global",
+      "href": "/dashboards/global/dollar-currencies.html",
+      "from_status": "ok",
+      "to_status": "watch",
+      "direction": "worsening",
+      "headline": "The dollar is swinging \u2014 a sizable move against world currencies."
+    }
+  ],
   "top_moves": [
     {
       "lens_id": "business-investment",
@@ -221,61 +232,6 @@
       "delta": "0.35%",
       "dir": "down",
       "why": "Risk-based capital: down 6 readings in a row."
-    },
-    {
-      "lens_id": "crypto-structure",
-      "lens_title": "Crypto Market Structure",
-      "category": "markets",
-      "href": "/dashboards/markets/crypto-structure.html",
-      "headline": "How capital is rotating across the crypto market.",
-      "accent": "#818CF8",
-      "sparkline": [
-        57.89246763554904,
-        57.837640585057194,
-        57.9667167407755,
-        58.7501761260077,
-        57.98100555836751,
-        57.83572638002672,
-        57.82490478769532,
-        57.88064984613403,
-        57.72174421471304,
-        57.723108916895846,
-        58.65830059611358,
-        57.58379171876099,
-        57.69628573418475,
-        57.67534507915393,
-        55.97832067620572,
-        54.24623951454256,
-        53.084272077593,
-        54.68863605554341,
-        54.31502840939232,
-        54.34182643914911,
-        55.2591031488457,
-        54.341246656257645,
-        54.08939423954705,
-        54.44151689570735,
-        55.25711438361816,
-        53.96727987518363,
-        54.647030676310806,
-        53.27055257715316,
-        53.412007571674415,
-        53.198160017560504,
-        53.41776400538502,
-        54.29589779379288,
-        53.035971941064645,
-        53.29755740938783,
-        53.75544552039083,
-        54.22297607569183,
-        54.44453630006107,
-        55.34615403433837,
-        55.54358617063894,
-        54.3928093115705
-      ],
-      "stat_label": "BTC dominance",
-      "stat_value": "54.39%",
-      "delta": "1.15%",
-      "dir": "down",
-      "why": ""
     }
   ],
   "lenses": [
@@ -516,8 +472,8 @@
       "lens_title": "The Dollar & Currencies",
       "category": "global",
       "href": "/dashboards/global/dollar-currencies.html",
-      "status": "ok",
-      "headline": "Currency markets are calm \u2014 the dollar is near where it was a year ago."
+      "status": "watch",
+      "headline": "The dollar is swinging \u2014 a sizable move against world currencies."
     },
     {
       "lens_id": "global-growth",
@@ -545,17 +501,17 @@
     }
   ],
   "status_counts": {
-    "ok": 14,
-    "watch": 8,
+    "ok": 13,
+    "watch": 9,
     "elevated": 6,
     "alert": 3,
     "neutral": 2
   },
   "verdict": {
-    "status": "watch",
-    "shape": "contained-pressure",
-    "sentence": "The economy is holding up, but not without strain: the housing market is out of balance and the core economy is under real strain, while banks are solid and markets are calm.",
-    "short": "Holding up, but the housing market is out of balance."
+    "status": "elevated",
+    "shape": "spreading-stress",
+    "sentence": "Stress is spreading: the housing market is out of balance, the core economy is under real strain, and household finances are stretched thin; banks are solid and markets are calm.",
+    "short": "Stress is spreading \u2014 the housing market is out of balance."
   },
   "watching": [
     {
@@ -737,6 +693,14 @@
       "href": "/dashboards/housing/home-prices.html",
       "status": "watch",
       "headline": "The housing market is shifting \u2014 prices or sales are moving off balance."
+    },
+    {
+      "lens_id": "global-dollar-currencies",
+      "lens_title": "The Dollar & Currencies",
+      "category": "global",
+      "href": "/dashboards/global/dollar-currencies.html",
+      "status": "watch",
+      "headline": "The dollar is swinging \u2014 a sizable move against world currencies."
     }
   ],
   "categories": [
@@ -792,9 +756,9 @@
     {
       "category": "global",
       "title": "Global Economy",
-      "status": "watch",
+      "status": "elevated",
       "href": "/dashboards/global/",
-      "sentence": "The global backdrop is mostly quiet, but risks are ticking up."
+      "sentence": "The global backdrop is turning hostile."
     }
   ],
   "synthesis": {

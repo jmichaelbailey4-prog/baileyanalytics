@@ -2,9 +2,9 @@
   "id": "global-dollar-currencies",
   "title": "The Dollar & Currencies",
   "accent": "#38BDF8",
-  "last_updated": "2026-12-21T21:34:23Z",
-  "status": "ok",
-  "headline_read": "Currency markets are calm \u2014 the dollar is near where it was a year ago.",
+  "last_updated": "2026-12-28T23:16:28Z",
+  "status": "watch",
+  "headline_read": "The dollar is swinging \u2014 a sizable move against world currencies.",
   "recessions": [
     {
       "start": "1948-12-01",
@@ -65,8 +65,8 @@
       "series_id": "DTWEXBGS",
       "observations": [
         {
-          "date": "2017-01-02",
-          "value": "."
+          "date": "2017-01-06",
+          "value": "2.90411"
         },
         {
           "date": "2017-02-01",
@@ -305,8 +305,8 @@
           "value": "2.91045"
         },
         {
-          "date": "2021-12-20",
-          "value": "3.63377"
+          "date": "2021-12-24",
+          "value": "."
         },
         {
           "date": "2021-12-27",
@@ -931,18 +931,6 @@
         {
           "date": "2024-12-16",
           "value": "6.13668"
-        },
-        {
-          "date": "2024-12-18",
-          "value": "6.77435"
-        },
-        {
-          "date": "2024-12-19",
-          "value": "7.81097"
-        },
-        {
-          "date": "2024-12-20",
-          "value": "7.41669"
         },
         {
           "date": "2024-12-23",
@@ -3023,21 +3011,37 @@
         {
           "date": "2026-12-18",
           "value": "4.75570"
+        },
+        {
+          "date": "2026-12-21",
+          "value": "4.75377"
+        },
+        {
+          "date": "2026-12-22",
+          "value": "4.97863"
+        },
+        {
+          "date": "2026-12-23",
+          "value": "5.25046"
+        },
+        {
+          "date": "2026-12-24",
+          "value": "."
         }
       ],
       "latest": {
-        "date": "2026-12-18",
-        "value": "4.75570"
+        "date": "2026-12-23",
+        "value": "5.25046"
       },
       "context": "How fast the trade-weighted dollar is rising or falling versus a year ago. Big moves in either direction are destabilizing: a surging dollar squeezes the world's dollar borrowers and crushes emerging markets; a sliding one imports inflation.",
-      "read": "The dollar is up 4.8% against major currencies over the past year \u2014 a normal drift.",
-      "signal_status": "ok",
+      "read": "The dollar is up 5.3% against major currencies over the past year \u2014 a sizable swing.",
+      "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 81.9,
+        "p": 85.3,
         "since": 2017
       },
-      "scale_now": 4.7557
+      "scale_now": 5.2505
     },
     {
       "id": "euro",
@@ -3048,8 +3052,8 @@
       "series_id": "DEXUSEU",
       "observations": [
         {
-          "date": "2017-01-02",
-          "value": "."
+          "date": "2017-01-06",
+          "value": "1.0560"
         },
         {
           "date": "2017-02-01",
@@ -3288,8 +3292,8 @@
           "value": "1.1323"
         },
         {
-          "date": "2021-12-20",
-          "value": "1.1298"
+          "date": "2021-12-24",
+          "value": "."
         },
         {
           "date": "2021-12-27",
@@ -3914,18 +3918,6 @@
         {
           "date": "2024-12-16",
           "value": "1.0512"
-        },
-        {
-          "date": "2024-12-18",
-          "value": "1.0469"
-        },
-        {
-          "date": "2024-12-19",
-          "value": "1.0357"
-        },
-        {
-          "date": "2024-12-20",
-          "value": "1.043"
         },
         {
           "date": "2024-12-23",
@@ -6006,14 +5998,30 @@
         {
           "date": "2026-12-18",
           "value": "1.0693"
+        },
+        {
+          "date": "2026-12-21",
+          "value": "1.0695"
+        },
+        {
+          "date": "2026-12-22",
+          "value": "1.0703"
+        },
+        {
+          "date": "2026-12-23",
+          "value": "1.0673"
+        },
+        {
+          "date": "2026-12-24",
+          "value": "1.0711"
         }
       ],
       "latest": {
-        "date": "2026-12-18",
-        "value": "1.0693"
+        "date": "2026-12-24",
+        "value": "1.0711"
       },
       "context": "How many dollars one euro buys. The world's second currency \u2014 a rising number means a stronger euro (and a weaker dollar) \u2014 and the cleanest mirror on dollar strength.",
-      "read": "The euro has weakened 8.8% against the dollar over the past year.",
+      "read": "The euro has weakened 9.1% against the dollar over the past year.",
       "signal_status": "info",
       "value_format": "decimal",
       "no_severity_reason": "A market price has no inherent good-or-bad level \u2014 higher or lower isn't itself better or worse."
@@ -6027,8 +6035,8 @@
       "series_id": "DEXJPUS",
       "observations": [
         {
-          "date": "2017-01-02",
-          "value": "."
+          "date": "2017-01-06",
+          "value": "116.8500"
         },
         {
           "date": "2017-02-01",
@@ -6267,8 +6275,8 @@
           "value": "112.82"
         },
         {
-          "date": "2021-12-20",
-          "value": "113.45"
+          "date": "2021-12-24",
+          "value": "."
         },
         {
           "date": "2021-12-27",
@@ -6893,18 +6901,6 @@
         {
           "date": "2024-12-16",
           "value": "154.18"
-        },
-        {
-          "date": "2024-12-18",
-          "value": "154.0"
-        },
-        {
-          "date": "2024-12-19",
-          "value": "157.73"
-        },
-        {
-          "date": "2024-12-20",
-          "value": "156.11"
         },
         {
           "date": "2024-12-23",
@@ -8985,11 +8981,27 @@
         {
           "date": "2026-12-18",
           "value": "161.67"
+        },
+        {
+          "date": "2026-12-21",
+          "value": "161.66"
+        },
+        {
+          "date": "2026-12-22",
+          "value": "161.64"
+        },
+        {
+          "date": "2026-12-23",
+          "value": "161.89"
+        },
+        {
+          "date": "2026-12-24",
+          "value": "161.83"
         }
       ],
       "latest": {
-        "date": "2026-12-18",
-        "value": "161.67"
+        "date": "2026-12-24",
+        "value": "161.83"
       },
       "context": "How many yen one dollar buys \u2014 a rising number means a WEAKER yen. Japan's currency anchors Asia's funding markets; a violent yen move tends to ripple through global markets.",
       "read": "The yen has weakened 3.9% against the dollar over the past year.",
@@ -9006,8 +9018,8 @@
       "series_id": "DEXCHUS",
       "observations": [
         {
-          "date": "2017-01-02",
-          "value": "."
+          "date": "2017-01-06",
+          "value": "6.9176"
         },
         {
           "date": "2017-02-01",
@@ -9246,8 +9258,8 @@
           "value": "6.3641"
         },
         {
-          "date": "2021-12-20",
-          "value": "6.3756"
+          "date": "2021-12-24",
+          "value": "."
         },
         {
           "date": "2021-12-27",
@@ -9872,18 +9884,6 @@
         {
           "date": "2024-12-16",
           "value": "7.2836"
-        },
-        {
-          "date": "2024-12-18",
-          "value": "7.2864"
-        },
-        {
-          "date": "2024-12-19",
-          "value": "7.2965"
-        },
-        {
-          "date": "2024-12-20",
-          "value": "7.2953"
         },
         {
           "date": "2024-12-23",
@@ -11964,11 +11964,27 @@
         {
           "date": "2026-12-18",
           "value": "6.703"
+        },
+        {
+          "date": "2026-12-21",
+          "value": "6.706"
+        },
+        {
+          "date": "2026-12-22",
+          "value": "6.7065"
+        },
+        {
+          "date": "2026-12-23",
+          "value": "6.704"
+        },
+        {
+          "date": "2026-12-24",
+          "value": "6.6785"
         }
       ],
       "latest": {
-        "date": "2026-12-18",
-        "value": "6.703"
+        "date": "2026-12-24",
+        "value": "6.6785"
       },
       "context": "How many yuan one dollar buys \u2014 a rising number means a WEAKER yuan. Beijing manages this rate; a deliberate slide makes Chinese exports cheaper and tends to escalate trade tensions.",
       "read": "The yuan has strengthened 4.8% against the dollar over the past year.",

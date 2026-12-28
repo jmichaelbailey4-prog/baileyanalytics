@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-23T19:32:12Z",
+  "captured_at": "2026-12-28T23:17:13Z",
   "statuses": {
     "recession-watch": "ok",
     "cost-of-money": "watch",
@@ -30,7 +30,7 @@
     "housing-affordability": "elevated",
     "housing-supply-construction": "alert",
     "housing-rent-shelter": "ok",
-    "global-dollar-currencies": "ok",
+    "global-dollar-currencies": "watch",
     "global-growth": "ok",
     "global-trade-supply": "elevated",
     "global-uncertainty": "elevated"
