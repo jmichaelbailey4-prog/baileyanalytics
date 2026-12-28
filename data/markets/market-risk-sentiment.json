@@ -2,7 +2,7 @@
   "id": "market-risk-sentiment",
   "title": "Risk Sentiment",
   "accent": "#FB7185",
-  "last_updated": "2026-12-24T19:27:02Z",
+  "last_updated": "2026-12-28T15:10:24Z",
   "status": "ok",
   "headline_read": "Markets are calm \u2014 volatility and credit stress are low.",
   "recessions": [
@@ -65,8 +65,8 @@
       "series_id": "VIXCLS",
       "observations": [
         {
-          "date": "1990-07-26",
-          "value": "20.26"
+          "date": "1990-07-27",
+          "value": "21.12"
         },
         {
           "date": "1990-10-01",
@@ -409,8 +409,8 @@
           "value": "45.45"
         },
         {
-          "date": "2011-12-23",
-          "value": "20.73"
+          "date": "2011-12-26",
+          "value": "."
         },
         {
           "date": "2012-01-02",
@@ -893,8 +893,8 @@
           "value": "31.12"
         },
         {
-          "date": "2021-12-23",
-          "value": "17.96"
+          "date": "2021-12-24",
+          "value": "."
         },
         {
           "date": "2021-12-27",
@@ -3611,21 +3611,25 @@
         {
           "date": "2026-12-23",
           "value": "15.68"
+        },
+        {
+          "date": "2026-12-24",
+          "value": "14.82"
         }
       ],
       "latest": {
-        "date": "2026-12-23",
-        "value": "15.68"
+        "date": "2026-12-24",
+        "value": "14.82"
       },
       "context": "The market's 'fear gauge' \u2014 the expected volatility of the S&P 500 over the coming month. It spikes when investors are scared and falls when calm.",
-      "read": "The VIX is at 15.7 \u2014 markets are calm.",
+      "read": "The VIX is at 14.8 \u2014 markets are calm.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 37.0,
+        "p": 31.0,
         "since": 1990
       },
-      "scale_now": 15.68
+      "scale_now": 14.82
     },
     {
       "id": "hy-spread",
