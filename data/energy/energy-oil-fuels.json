@@ -2,7 +2,7 @@
   "id": "energy-oil-fuels",
   "title": "Oil & Fuels",
   "accent": "#FB923C",
-  "last_updated": "2026-12-23T19:31:08Z",
+  "last_updated": "2026-12-29T20:44:06Z",
   "status": "elevated",
   "headline_read": "Fuel costs are well above last year.",
   "recessions": [
@@ -1358,7 +1358,7 @@
       "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 68.8,
+        "p": 51.1,
         "since": 2017
       },
       "scale_now": 14.8187
@@ -2665,7 +2665,7 @@
       "signal_status": "elevated",
       "value_format": "decimal",
       "percentile": {
-        "p": 84.6,
+        "p": 75.1,
         "since": 2017
       },
       "scale_now": 32.6864
@@ -3972,7 +3972,7 @@
       "signal_status": "info",
       "value_format": "thousands",
       "percentile": {
-        "p": 99.4,
+        "p": 99.1,
         "since": 2017
       },
       "no_severity_reason": "A physical supply-and-demand reading, not a household cost \u2014 this lens's verdict comes from the price indicators."
@@ -5279,7 +5279,7 @@
       "signal_status": "info",
       "value_format": "thousands",
       "percentile": {
-        "p": 25.2,
+        "p": 32.7,
         "since": 2017
       },
       "no_severity_reason": "A physical supply-and-demand reading, not a household cost \u2014 this lens's verdict comes from the price indicators."
