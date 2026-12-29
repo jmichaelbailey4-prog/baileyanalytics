@@ -953,5 +953,10 @@
     "date": "2026-12-28",
     "status": "elevated",
     "sentence": "Stress is spreading: the housing market is out of balance, the core economy is under real strain, and household finances are stretched thin; banks are solid and markets are calm."
+  },
+  {
+    "date": "2026-12-29",
+    "status": "elevated",
+    "sentence": "The strain is no longer contained \u2014 the housing market is out of balance, the core economy is under real strain, and household finances are stretched thin \u2014 and the steady list is getting shorter; for now banks are solid and markets are calm."
   }
 ]

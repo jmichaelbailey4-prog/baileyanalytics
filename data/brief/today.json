@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-28T23:17:13Z",
-  "transitions": [
-    {
-      "lens_id": "global-dollar-currencies",
-      "lens_title": "The Dollar & Currencies",
-      "category": "global",
-      "href": "/dashboards/global/dollar-currencies.html",
-      "from_status": "ok",
-      "to_status": "watch",
-      "direction": "worsening",
-      "headline": "The dollar is swinging \u2014 a sizable move against world currencies."
-    }
-  ],
+  "generated_at": "2026-12-29T14:19:30Z",
+  "transitions": [],
   "top_moves": [
     {
       "lens_id": "business-investment",
@@ -232,6 +221,61 @@
       "delta": "0.35%",
       "dir": "down",
       "why": "Risk-based capital: down 6 readings in a row."
+    },
+    {
+      "lens_id": "housing-rent-shelter",
+      "lens_title": "Rent & Shelter",
+      "category": "housing",
+      "href": "/dashboards/housing/rent-shelter.html",
+      "headline": "The rental market is balanced \u2014 rents are behaving.",
+      "accent": "#A78BFA",
+      "sparkline": [
+        8.3,
+        8.0,
+        7.8,
+        7.4,
+        7.2,
+        6.9,
+        6.5,
+        6.1,
+        5.8,
+        5.7,
+        5.4,
+        5.3,
+        5.1,
+        5.1,
+        5.0,
+        4.8,
+        4.6,
+        4.4,
+        4.3,
+        4.2,
+        4.1,
+        4.0,
+        4.0,
+        3.8,
+        3.8,
+        3.5,
+        3.5,
+        3.4,
+        3.0,
+        2.9,
+        2.8,
+        2.7,
+        2.6,
+        2.8,
+        2.9,
+        2.8,
+        2.9,
+        2.8,
+        2.8,
+        3.0
+      ],
+      "stat_label": "Rent CPI",
+      "stat_value": "3.00%",
+      "delta": "0.20%",
+      "dir": "up",
+      "why": ""
     }
   ],
   "lenses": [
@@ -510,7 +554,7 @@
   "verdict": {
     "status": "elevated",
     "shape": "spreading-stress",
-    "sentence": "Stress is spreading: the housing market is out of balance, the core economy is under real strain, and household finances are stretched thin; banks are solid and markets are calm.",
+    "sentence": "The strain is no longer contained \u2014 the housing market is out of balance, the core economy is under real strain, and household finances are stretched thin \u2014 and the steady list is getting shorter; for now banks are solid and markets are calm.",
     "short": "Stress is spreading \u2014 the housing market is out of balance."
   },
   "watching": [
