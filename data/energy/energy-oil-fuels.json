@@ -2,7 +2,7 @@
   "id": "energy-oil-fuels",
   "title": "Oil & Fuels",
   "accent": "#FB923C",
-  "last_updated": "2026-12-30T13:29:41Z",
+  "last_updated": "2026-12-30T20:10:00Z",
   "status": "elevated",
   "headline_read": "Fuel costs are well above last year.",
   "recessions": [
@@ -2665,7 +2665,7 @@
       "signal_status": "elevated",
       "value_format": "decimal",
       "percentile": {
-        "p": 84.2,
+        "p": 74.5,
         "since": 2017
       },
       "scale_now": 32.8442
@@ -2679,8 +2679,8 @@
       "series_id": "WCRFPUS2",
       "observations": [
         {
-          "date": "2017-01-06",
-          "value": "8946"
+          "date": "2017-01-13",
+          "value": "8944"
         },
         {
           "date": "2017-02-03",
@@ -2917,10 +2917,6 @@
         {
           "date": "2021-12-03",
           "value": "11700"
-        },
-        {
-          "date": "2021-12-24",
-          "value": "11800"
         },
         {
           "date": "2021-12-31",
@@ -3961,18 +3957,22 @@
         {
           "date": "2026-12-18",
           "value": "14194"
+        },
+        {
+          "date": "2026-12-25",
+          "value": "14156"
         }
       ],
       "latest": {
-        "date": "2026-12-18",
-        "value": "14194"
+        "date": "2026-12-25",
+        "value": "14156"
       },
       "context": "U.S. field production of crude oil (thousand barrels per day) \u2014 the supply side that, with demand, sets the price of oil.",
-      "read": "U.S. crude production is little changed from a year ago, now 14,194.",
+      "read": "U.S. crude production is little changed from a year ago, now 14,156.",
       "signal_status": "info",
       "value_format": "thousands",
       "percentile": {
-        "p": 99.1,
+        "p": 99.2,
         "since": 2017
       },
       "no_severity_reason": "A physical supply-and-demand reading, not a household cost \u2014 this lens's verdict comes from the price indicators."
@@ -3986,8 +3986,8 @@
       "series_id": "WCESTUS1",
       "observations": [
         {
-          "date": "2017-01-06",
-          "value": "483109"
+          "date": "2017-01-13",
+          "value": "485456"
         },
         {
           "date": "2017-02-03",
@@ -4224,10 +4224,6 @@
         {
           "date": "2021-12-03",
           "value": "432870"
-        },
-        {
-          "date": "2021-12-24",
-          "value": "419995"
         },
         {
           "date": "2021-12-31",
@@ -5268,18 +5264,22 @@
         {
           "date": "2026-12-18",
           "value": "423309"
+        },
+        {
+          "date": "2026-12-25",
+          "value": "428269"
         }
       ],
       "latest": {
-        "date": "2026-12-18",
-        "value": "423309"
+        "date": "2026-12-25",
+        "value": "428269"
       },
       "context": "Commercial crude oil inventories (thousand barrels, excluding the Strategic Petroleum Reserve) \u2014 low stocks point to upward price pressure.",
-      "read": "Crude inventories is little changed from a year ago, now 423,309.",
+      "read": "Crude inventories is little changed from a year ago, now 428,269.",
       "signal_status": "info",
       "value_format": "thousands",
       "percentile": {
-        "p": 32.7,
+        "p": 36.3,
         "since": 2017
       },
       "no_severity_reason": "A physical supply-and-demand reading, not a household cost \u2014 this lens's verdict comes from the price indicators."
