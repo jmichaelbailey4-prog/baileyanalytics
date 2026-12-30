@@ -2,7 +2,7 @@
   "id": "energy-oil-fuels",
   "title": "Oil & Fuels",
   "accent": "#FB923C",
-  "last_updated": "2026-12-29T20:44:06Z",
+  "last_updated": "2026-12-30T13:29:41Z",
   "status": "elevated",
   "headline_read": "Fuel costs are well above last year.",
   "recessions": [
@@ -65,8 +65,8 @@
       "series_id": "EMM_EPMR_PTE_NUS_DPG",
       "observations": [
         {
-          "date": "2017-01-09",
-          "value": "2.388"
+          "date": "2017-01-16",
+          "value": "2.358"
         },
         {
           "date": "2017-02-06",
@@ -303,10 +303,6 @@
         {
           "date": "2021-12-06",
           "value": "3.341"
-        },
-        {
-          "date": "2021-12-27",
-          "value": "3.275"
         },
         {
           "date": "2022-01-03",
@@ -1347,21 +1343,25 @@
         {
           "date": "2026-12-21",
           "value": "3.324"
+        },
+        {
+          "date": "2026-12-28",
+          "value": "3.318"
         }
       ],
       "latest": {
-        "date": "2026-12-21",
-        "value": "3.324"
+        "date": "2026-12-28",
+        "value": "3.318"
       },
       "context": "The U.S. average retail price for a gallon of regular gasoline \u2014 the energy cost households feel most directly.",
-      "read": "Gasoline costs are up 15% over the past year \u2014 climbing.",
+      "read": "Gasoline costs are up 17% over the past year \u2014 climbing.",
       "signal_status": "watch",
       "value_format": "decimal",
       "percentile": {
-        "p": 51.1,
+        "p": 68.3,
         "since": 2017
       },
-      "scale_now": 14.8187
+      "scale_now": 16.7899
     },
     {
       "id": "diesel",
@@ -1372,8 +1372,8 @@
       "series_id": "EMD_EPD2D_PTE_NUS_DPG",
       "observations": [
         {
-          "date": "2017-01-09",
-          "value": "2.597"
+          "date": "2017-01-16",
+          "value": "2.585"
         },
         {
           "date": "2017-02-06",
@@ -1610,10 +1610,6 @@
         {
           "date": "2021-12-06",
           "value": "3.674"
-        },
-        {
-          "date": "2021-12-27",
-          "value": "3.615"
         },
         {
           "date": "2022-01-03",
@@ -2654,21 +2650,25 @@
         {
           "date": "2026-12-21",
           "value": "4.786"
+        },
+        {
+          "date": "2026-12-28",
+          "value": "4.708"
         }
       ],
       "latest": {
-        "date": "2026-12-21",
-        "value": "4.786"
+        "date": "2026-12-28",
+        "value": "4.708"
       },
       "context": "The U.S. average on-highway diesel price \u2014 the fuel that moves freight, so it feeds into the price of nearly everything.",
       "read": "Diesel costs are up 33% over the past year \u2014 a real squeeze.",
       "signal_status": "elevated",
       "value_format": "decimal",
       "percentile": {
-        "p": 75.1,
+        "p": 84.2,
         "since": 2017
       },
-      "scale_now": 32.6864
+      "scale_now": 32.8442
     },
     {
       "id": "crude-production",

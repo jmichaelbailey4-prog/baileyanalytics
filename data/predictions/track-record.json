@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T20:46:36Z",
+  "generated_at": "2026-12-30T13:33:32Z",
   "since": "2026-06-12T14:20:31Z",
-  "graded": 1134,
-  "coverage": 476,
-  "calibration": 0.7865961199294532,
-  "direction": 0.38145896656534956,
-  "status": 0.898176291793313,
-  "skill": -0.0012694750161306168,
+  "graded": 1137,
+  "coverage": 477,
+  "calibration": 0.7871591908531222,
+  "direction": 0.3803030303030303,
+  "status": 0.8984848484848484,
+  "skill": -0.0012694748885984097,
   "categories": {
     "banking": {
       "graded": 18,
@@ -33,12 +33,12 @@
       "skill": 0.02259649344621728
     },
     "economic": {
-      "graded": 230,
-      "coverage": 40,
-      "calibration": 0.7913043478260869,
-      "direction": 0.23684210526315788,
-      "status": 0.9,
-      "skill": 3.3211222427720344e-07
+      "graded": 233,
+      "coverage": 41,
+      "calibration": 0.7939914163090128,
+      "direction": 0.234375,
+      "status": 0.9010416666666666,
+      "skill": 3.321121903043789e-07
     },
     "energy": {
       "graded": 206,
