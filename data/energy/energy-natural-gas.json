@@ -2,7 +2,7 @@
   "id": "energy-natural-gas",
   "title": "Natural Gas",
   "accent": "#60A5FA",
-  "last_updated": "2026-12-30T20:10:00Z",
+  "last_updated": "2026-12-31T13:42:31Z",
   "status": "ok",
   "headline_read": "Natural gas costs are stable or easing.",
   "recessions": [
@@ -65,12 +65,8 @@
       "series_id": "RNGWHHD",
       "observations": [
         {
-          "date": "2023-05-17",
-          "value": "2.25"
-        },
-        {
-          "date": "2023-05-22",
-          "value": "2.3"
+          "date": "2023-05-23",
+          "value": "2.22"
         },
         {
           "date": "2023-05-30",
@@ -403,18 +399,6 @@
         {
           "date": "2024-12-23",
           "value": "2.89"
-        },
-        {
-          "date": "2024-12-24",
-          "value": "2.95"
-        },
-        {
-          "date": "2024-12-26",
-          "value": "2.96"
-        },
-        {
-          "date": "2024-12-27",
-          "value": "2.91"
         },
         {
           "date": "2024-12-30",
@@ -2395,21 +2379,37 @@
         {
           "date": "2026-12-22",
           "value": "2.7"
+        },
+        {
+          "date": "2026-12-23",
+          "value": "3"
+        },
+        {
+          "date": "2026-12-24",
+          "value": "2.99"
+        },
+        {
+          "date": "2026-12-28",
+          "value": "2.7"
+        },
+        {
+          "date": "2026-12-29",
+          "value": "2.62"
         }
       ],
       "latest": {
-        "date": "2026-12-22",
-        "value": "2.7"
+        "date": "2026-12-29",
+        "value": "2.62"
       },
       "context": "The U.S. benchmark natural-gas price ($/MMBtu) \u2014 it drives home heating bills and a large share of electricity generation cost.",
-      "read": "Natural gas costs have fallen 26% over the past year \u2014 relief for households.",
+      "read": "Natural gas costs have fallen 40% over the past year \u2014 relief for households.",
       "signal_status": "ok",
       "value_format": "decimal",
       "percentile": {
-        "p": 17.0,
+        "p": 33.8,
         "since": 2023
       },
-      "scale_now": -26.4305
+      "scale_now": -39.7701
     },
     {
       "id": "gas-storage",

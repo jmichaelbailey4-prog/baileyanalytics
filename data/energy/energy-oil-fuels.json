@@ -2,7 +2,7 @@
   "id": "energy-oil-fuels",
   "title": "Oil & Fuels",
   "accent": "#FB923C",
-  "last_updated": "2026-12-30T20:10:00Z",
+  "last_updated": "2026-12-31T13:42:31Z",
   "status": "elevated",
   "headline_read": "Fuel costs are well above last year.",
   "recessions": [
@@ -2665,7 +2665,7 @@
       "signal_status": "elevated",
       "value_format": "decimal",
       "percentile": {
-        "p": 74.5,
+        "p": 84.2,
         "since": 2017
       },
       "scale_now": 32.8442
