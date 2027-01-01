@@ -2,7 +2,7 @@
   "id": "market-scoreboard",
   "title": "Asset-Class Scoreboard",
   "accent": "#22D3EE",
-  "last_updated": "2026-12-31T20:27:52Z",
+  "last_updated": "2027-01-01T14:13:11Z",
   "status": "neutral",
   "headline_read": "How the major asset classes are moving right now.",
   "recessions": [
@@ -8912,19 +8912,19 @@
         },
         {
           "date": "2026-12-31",
-          "value": "3587.80"
+          "value": "3596.70"
         }
       ],
       "latest": {
         "date": "2026-12-31",
-        "value": "3587.80"
+        "value": "3596.70"
       },
       "context": "Gold (dollars per troy ounce) \u2014 the classic safe-haven asset investors flee to in times of stress. Sourced from Yahoo Finance (COMEX futures).",
-      "read": "Gold is down 17% over the past year, now 3,587.80.",
+      "read": "Gold is down 17% over the past year, now 3,596.70.",
       "signal_status": "down",
       "value_format": "thousands",
       "percentile": {
-        "p": 86.8,
+        "p": 86.9,
         "since": 2017
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."
@@ -8938,8 +8938,8 @@
       "series_id": "CBBTCUSD",
       "observations": [
         {
-          "date": "2019-11-18",
-          "value": "8160.73"
+          "date": "2019-11-19",
+          "value": "8123.36"
         },
         {
           "date": "2019-12-01",
@@ -9042,8 +9042,8 @@
           "value": "57228.47"
         },
         {
-          "date": "2021-12-30",
-          "value": "47097.85"
+          "date": "2021-12-31",
+          "value": "46244.63"
         },
         {
           "date": "2022-01-03",
@@ -12591,19 +12591,23 @@
         },
         {
           "date": "2026-12-30",
-          "value": "51487.33"
+          "value": "49315.76"
+        },
+        {
+          "date": "2026-12-31",
+          "value": "49181.15"
         }
       ],
       "latest": {
-        "date": "2026-12-30",
-        "value": "51487.33"
+        "date": "2026-12-31",
+        "value": "49181.15"
       },
       "context": "The price of Bitcoin in U.S. dollars (Coinbase) \u2014 the largest cryptocurrency and a barometer of risk appetite in digital assets.",
-      "read": "Bitcoin is down 42% over the past year, now 51,487.33.",
+      "read": "Bitcoin is down 44% over the past year, now 49,181.15.",
       "signal_status": "down",
       "value_format": "thousands",
       "percentile": {
-        "p": 55.7,
+        "p": 54.1,
         "since": 2019
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."
@@ -12617,8 +12621,8 @@
       "series_id": "CBETHUSD",
       "observations": [
         {
-          "date": "2019-11-18",
-          "value": "177.65"
+          "date": "2019-11-19",
+          "value": "175.62"
         },
         {
           "date": "2019-12-01",
@@ -12721,8 +12725,8 @@
           "value": "4589.23"
         },
         {
-          "date": "2021-12-30",
-          "value": "3706.97"
+          "date": "2021-12-31",
+          "value": "3683.47"
         },
         {
           "date": "2022-01-03",
@@ -16270,19 +16274,23 @@
         },
         {
           "date": "2026-12-30",
-          "value": "1649.23"
+          "value": "1597.38"
+        },
+        {
+          "date": "2026-12-31",
+          "value": "1591.78"
         }
       ],
       "latest": {
-        "date": "2026-12-30",
-        "value": "1649.23"
+        "date": "2026-12-31",
+        "value": "1591.78"
       },
       "context": "The price of Ether in U.S. dollars (Coinbase) \u2014 the second-largest cryptocurrency and the backbone of most decentralized applications.",
-      "read": "Ethereum is down 44% over the past year, now 1,649.23.",
+      "read": "Ethereum is down 47% over the past year, now 1,591.78.",
       "signal_status": "down",
       "value_format": "thousands",
       "percentile": {
-        "p": 30.7,
+        "p": 27.3,
         "since": 2019
       },
       "no_severity_reason": "Part of a neutral scoreboard \u2014 it shows which way the price is moving, not whether that's good or bad."

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T23:16:29Z",
+  "last_updated": "2027-01-01T14:15:11Z",
   "status": "elevated",
   "lenses": [
     {
@@ -69,13 +69,13 @@
       "id": "global-growth",
       "title": "Global Growth",
       "accent": "#34D399",
-      "status": "ok",
-      "headline_read": "The world economy is growing around its long-run trend.",
+      "status": "watch",
+      "headline_read": "Global growth is running below trend.",
       "key_stats": [
         {
           "k": "World growth",
-          "v": "3.50%",
-          "d": "0.03%",
+          "v": "3.06%",
+          "d": "0.44%",
           "dir": "down"
         },
         {
@@ -86,7 +86,6 @@
         }
       ],
       "sparkline": [
-        3.371098,
         3.947896,
         4.529614,
         3.729437,
@@ -125,7 +124,8 @@
         3.769546,
         3.341657,
         3.530256,
-        3.504572
+        3.504572,
+        3.061181
       ]
     },
     {
