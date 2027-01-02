@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:45:52Z",
+  "generated_at": "2027-01-02T12:51:08Z",
   "transitions": [],
   "top_moves": [
     {
@@ -554,7 +554,7 @@
   "verdict": {
     "status": "elevated",
     "shape": "spreading-stress",
-    "sentence": "More of the economy is under strain than not: the housing market is out of balance, the core economy is under real strain, and household finances are stretched thin; the relative bright spots: banks are solid and markets are calm.",
+    "sentence": "Stress is spreading: the housing market is out of balance, the core economy is under real strain, and household finances are stretched thin; banks are solid and markets are calm.",
     "short": "Stress is spreading \u2014 the housing market is out of balance."
   },
   "watching": [

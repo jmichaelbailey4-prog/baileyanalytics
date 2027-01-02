@@ -973,5 +973,10 @@
     "date": "2027-01-01",
     "status": "elevated",
     "sentence": "More of the economy is under strain than not: the housing market is out of balance, the core economy is under real strain, and household finances are stretched thin; the relative bright spots: banks are solid and markets are calm."
+  },
+  {
+    "date": "2027-01-02",
+    "status": "elevated",
+    "sentence": "Stress is spreading: the housing market is out of balance, the core economy is under real strain, and household finances are stretched thin; banks are solid and markets are calm."
   }
 ]
